@@ -1,18 +1,19 @@
 Regressions
 -----------
-- Reinvent release procedure for GitHub
+- Reinvent release procedure for GitHub [Manuel with help of Joost, I hope]
 
 Features
 --------
+- improve ease of 3rdparty lib upgrading [mth]
 
 Issues/bugs
 -----------
-- JoyTest fails for Touchpad/Trackball
+- JoyTest fails for Touchpad/Trackball [Wouter]
 
 Documentation
 -------------
-- Check whether we should update documentation
-- Finalize release notes
+- Check whether we should update documentation [all]
+- Finalize release notes [Manuel]
 
 
 DONE
