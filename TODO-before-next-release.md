@@ -1,5 +1,6 @@
 Regressions
 -----------
+- Reinvent release procedure for GitHub
 
 Features
 --------
