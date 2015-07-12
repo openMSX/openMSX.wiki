@@ -1,0 +1,3 @@
+Welcome to the openMSX wiki!
+
+For now, this wiki is mostly used to keep a list of stuff we have to do before we can do our next release...
