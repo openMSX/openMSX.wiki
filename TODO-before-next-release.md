@@ -8,7 +8,6 @@ Features
 
 Issues/bugs
 -----------
-- JoyTest fails for Touchpad/Trackball [Wouter]
 
 Documentation
 -------------
@@ -18,7 +17,7 @@ Documentation
 
 DONE
 ----
-- (nothing so far)
+- JoyTest fails for Touchpad/Trackball [Wouter]
 
 --------------
 
