@@ -1,7 +1,6 @@
 Regressions
 -----------
 - Reinvent release procedure for GitHub [Manuel with help of Joost, I hope]
-- Bug in OSD menu: error when selecting connectors on e.g. Boosted MSX2 EN (which recently got MIDI connectors with spaces in the name)
 
 Features
 --------
@@ -19,6 +18,7 @@ Documentation
 DONE
 ----
 - JoyTest fails for Touchpad/Trackball [Wouter]
+- Bug in OSD menu: error when selecting connectors on e.g. Boosted MSX2 EN (which recently got MIDI connectors with spaces in the name) [Wouter]
 
 --------------
 
