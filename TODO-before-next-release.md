@@ -1,29 +1,28 @@
 Regressions
 -----------
-- Reinvent release procedure for GitHub [Manuel with help of Joost, I hope]
 
 Features
 --------
-- improve ease of 3rdparty lib upgrading [mth]
 
 Issues/bugs
 -----------
 
 Documentation
 -------------
-- Check whether we should update documentation [all]
-- Finalize release notes [Manuel]
-
 
 DONE
 ----
 - JoyTest fails for Touchpad/Trackball [Wouter]
 - Bug in OSD menu: error when selecting connectors on e.g. Boosted MSX2 EN (which recently got MIDI connectors with spaces in the name) [Wouter]
+- Reinvent release procedure for GitHub [Manuel]
+- Check whether we should update documentation [Wouter, Manuel]
+- Finalize release notes [Manuel]
 
 --------------
 
 Postponed
 ---------
+- improve ease of 3rdparty lib upgrading [mth]
 
 [wouter] All these items have already been postponed one or more
 releases. Why would the next release be any different? How can we make
