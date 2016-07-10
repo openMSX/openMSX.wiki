@@ -9,14 +9,11 @@ Issues/bugs
 
 Documentation
 -------------
+- Check whether we should update documentation
+- Finalize release notes
 
 DONE
 ----
-- JoyTest fails for Touchpad/Trackball [Wouter]
-- Bug in OSD menu: error when selecting connectors on e.g. Boosted MSX2 EN (which recently got MIDI connectors with spaces in the name) [Wouter]
-- Reinvent release procedure for GitHub [Manuel]
-- Check whether we should update documentation [Wouter, Manuel]
-- Finalize release notes [Manuel]
 
 --------------
 
