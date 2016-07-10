@@ -6,12 +6,17 @@ Features
 
 Issues/bugs
 -----------
-- If still applicable: stop building XP compatible binaries, as they do not seem they can be trusted. Also update the Visual Studio project files to build without XP support by default (i.e. how Max committed it a few months ago) [Patrick, Manuel can help]
+- If still applicable: stop building XP compatible binaries, as they do not seem they can be trusted. Also update the Visual Studio project files to build without XP support by default (i.e. revert 7029d63e2ae4329d181b5ddd7b7ccba0cf4cd247) [Patrick, Manuel can help]
 
 Documentation
 -------------
 - Check whether we should update documentation
-- Finalize release notes
+  - type_via_keybuf / default_type_proc ?
+  - Epson Chakkari Copy (how to use) ?
+  - libalsa support for MIDI-out under Linux?
+  - build system improvements in Compilation Guide?
+  - joystickN_deadzone/joystickN_config ?
+- Finalize release notes [Manuel]
 
 DONE
 ----
