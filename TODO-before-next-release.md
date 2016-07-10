@@ -6,6 +6,7 @@ Features
 
 Issues/bugs
 -----------
+- If still applicable: stop building XP compatible binaries, as they do not seem they can be trusted. Also update the Visual Studio project files to build without XP support by default (i.e. how Max committed it a few months ago) [Patrick, Manuel can help]
 
 Documentation
 -------------
