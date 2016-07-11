@@ -13,8 +13,7 @@ Documentation
 - Check whether we should update documentation
   - type_via_keybuf / default_type_proc ?
   - Epson Chakkari Copy (how to use) ?
-  - libalsa support for MIDI-out under Linux?
-  - build system improvements in Compilation Guide?
+  - description of MIDI pluggables under Linux (section 7.2 of User's Manual)
   - joystickN_deadzone/joystickN_config ?
 - Finalize release notes [Manuel]
 
