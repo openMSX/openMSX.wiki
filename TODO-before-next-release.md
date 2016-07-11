@@ -7,6 +7,9 @@ Features
 Issues/bugs
 -----------
 - If still applicable: stop building XP compatible binaries, as they do not seem they can be trusted. Also update the Visual Studio project files to build without XP support by default (i.e. revert 7029d63e2ae4329d181b5ddd7b7ccba0cf4cd247) [Patrick, Manuel can help]
+- Windows MIDI-out code is buggy, for example using global variables for per-pluggable data; try to use the Linux/OSX shared code on Windows too [code: Maarten, test: Manuel]
+- Shared MIDI-out code splits large sysex messages since OSX has a size limit, but this seems to cause problems with MT32 emulation on Linux; maybe the splitting should be done on OSX only [code: Maarten, OSX test: ?]
+- Add GCW Zero to build, replacing Dingoo A320 support (which was unusable anyway because the toolchain's GCC is too old) [Maarten]
 
 Documentation
 -------------
@@ -71,7 +74,6 @@ priority bug reports/feature requests?
 
 ### Mobile Device support (Android/OpenDingux/OpenPandora)
 
--   Add GCW Zero to build (there will be an unofficial build by mth)
 -   Integrate patches from SladeCraven for OpenPandora support (mth has
     the patches)
 -   Move FPS toggle from toys to video menu?
