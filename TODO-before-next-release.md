@@ -36,8 +36,6 @@ priority bug reports/feature requests?
 
 ### Bugs/features
 
--   FiXato will do an attempt to recreate the Mac OS X 10.6 compatible
-    universal build.
 -   On Mac the TAS hotkeys are useless.
 -   Improved VDP timing breaks some software that works on real CIEL MSX2+ Turbo, see
     https://github.com/openMSX/openMSX/issues/865. Workaround: enable the too_fast_vram_access setting
