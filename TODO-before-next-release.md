@@ -17,6 +17,7 @@ Documentation
   - Epson Chakkari Copy (how to use) ?
   - description of MIDI pluggables under Linux (section 7.2 of User's Manual)
   - joystickN_deadzone/joystickN_config ?
+  - Everything Dingoo should be converted for GCW Zero, also check other manuals than Compilation Guide, e.g. key bindings in User's Manual
 - Finalize release notes [Manuel]
 
 DONE
