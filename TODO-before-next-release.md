@@ -8,13 +8,11 @@ Issues/bugs
 -----------
 - Windows MIDI-out code is buggy, for example using global variables for per-pluggable data; try to use the Linux/OSX shared code on Windows too [code: Maarten, test: Manuel]
 - Shared MIDI-out code splits large sysex messages since OSX has a size limit, but this seems to cause problems with MT32 emulation on Linux; maybe the splitting should be done on OSX only [code: Maarten, OSX test: ?]
-- Add GCW Zero to build, replacing Dingoo A320 support (which was unusable anyway because the toolchain's GCC is too old) [Maarten]
 
 Documentation
 -------------
 - Check whether we should update documentation
   - description of MIDI pluggables under Linux (section 7.2 of User's Manual)
-  - Everything Dingoo should be converted for GCW Zero, also check other manuals than Compilation Guide, e.g. key bindings in User's Manual
 - Finalize release notes [Manuel]
 
 DONE
@@ -22,6 +20,8 @@ DONE
 - If still applicable: stop building XP compatible binaries, as they do not seem they can be trusted. Also update the Visual Studio project files to build without XP support by default (i.e. revert 7029d63e2ae4329d181b5ddd7b7ccba0cf4cd247) [Patrick/Manuel]
 - document type_via_keybuf / default_type_proc
 - Epson Chakkari Copy - added some hints in the XML file. Hardly anyone will use it, so I didn't bother to add it to the manual.
+- Add GCW Zero to build, replacing Dingoo A320 support (which was unusable anyway because the toolchain's GCC is too old) [Maarten]
+- Everything Dingoo should be converted for GCW Zero, also check other manuals than Compilation Guide, e.g. key bindings in User's Manual
 
 --------------
 
