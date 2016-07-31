@@ -6,9 +6,6 @@ Features
 
 Issues/bugs
 -----------
-- Fix MIDI-out listing of devices in Catapult on non-Windows systems (see patch in the mail).
-- Windows MIDI-out code is buggy, for example using global variables for per-pluggable data; try to use the Linux/OSX shared code on Windows too [code: Maarten, test: Manuel]
-- Shared MIDI-out code splits large sysex messages since OSX has a size limit, but this seems to cause problems with MT32 emulation on Linux; maybe the splitting should be done on OSX only [code: Maarten, OSX test: ?]
 
 Documentation
 -------------
@@ -21,14 +18,16 @@ DONE
 - Epson Chakkari Copy - added some hints in the XML file. Hardly anyone will use it, so I didn't bother to add it to the manual.
 - Add GCW Zero to build, replacing Dingoo A320 support (which was unusable anyway because the toolchain's GCC is too old) [Maarten]
 - Everything Dingoo should be converted for GCW Zero, also check other manuals than Compilation Guide, e.g. key bindings in User's Manual
-- Check whether we should update documentation
-  - description of MIDI pluggables under Linux (section 7.2 of User's Manual)
+- description of MIDI pluggables under Linux (section 7.2 of User's Manual)
+- Fix MIDI-out listing of devices in Catapult on non-Windows systems (see patch in the mail).
 
 --------------
 
 Postponed
 ---------
 - improve ease of 3rdparty lib upgrading [mth]
+- Windows MIDI-out code is buggy, for example using global variables for per-pluggable data; try to use the Linux/OSX shared code on Windows too [code: Maarten, test: Manuel]
+- Shared MIDI-out code splits large sysex messages since OSX has a size limit, but this seems to cause problems with MT32 emulation on Linux; maybe the splitting should be done on OSX only [code: Maarten, OSX test: ?]
 
 [wouter] All these items have already been postponed one or more
 releases. Why would the next release be any different? How can we make
