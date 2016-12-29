@@ -10,3 +10,8 @@ The following things are currently broken in the SDL2 branch and thus need to be
 * key repeat handling
 * grab input
 * taking screenshots
+
+
+Wouter: is taking screenshots still not working? I though i fixed that. If it's not working, can you specify exactly what is still broken, which renderer, what type of screenshot (raw or with/without osd)?
+
+Wouter: Not a regression compared to SDL1, but I still want to improve full-screen handling (soft-full-screen instead of mode switch).
