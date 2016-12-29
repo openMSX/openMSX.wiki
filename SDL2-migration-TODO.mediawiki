@@ -1,0 +1,11 @@
+The following things are currently broken in the SDL2 branch and thus need to be fixed before we can merge this branch.
+
+* Android support
+** Recreation of on-screen virtual joysticks
+** Replacement of commandergenius shipped libraries with 3rdparty
+** Usage of the WORLD_95 key (see 483811c1ba72c5f07ae2788ec3e3d02031068bd0)
+* KEY mode input is not 100% yet, see many commented out 
+* CHARACTER input mode is completely broken
+* native joystick support
+* key repeat handling
+* grab input
