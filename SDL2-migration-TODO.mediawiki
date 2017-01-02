@@ -7,6 +7,5 @@ The following things are currently broken in the SDL2 branch and thus need to be
 * KEY mode input is not 100% yet, there are still quite some commented out key codes and stuff
 * CHARACTER input mode is completely broken
 * native joystick support
-* key repeat handling
 
 Wouter: Not a regression compared to SDL1, but I still want to improve full-screen handling (soft-full-screen instead of mode switch).
