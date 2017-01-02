@@ -6,6 +6,6 @@ The following things are currently broken in the SDL2 branch and thus need to be
 ** Usage of the WORLD_95 key (see 483811c1ba72c5f07ae2788ec3e3d02031068bd0)
 * KEY mode input is not 100% yet, there are still quite some commented out key codes and stuff
 * CHARACTER input mode is completely broken
-* native joystick support
+* OSD menu response to input (mouse, cursor keys, etc.)
 
 Wouter: Not a regression compared to SDL1, but I still want to improve full-screen handling (soft-full-screen instead of mode switch).
