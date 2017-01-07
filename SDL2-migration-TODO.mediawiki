@@ -7,5 +7,6 @@ The following things are currently broken in the SDL2 branch and thus need to be
 ** Recreation of on-screen virtual joysticks
 *** Also involves replacing the extra virtual joystick buttons that were used to trigger the OSD keyboard, console, etc. These buttons were generating keyboard events with keycode WORLD_9x in commandergenius.
 ** Replacement of commandergenius shipped libraries with 3rdparty
+** Rewrite the build process via our own scripts
 
 Wouter: Not a regression compared to SDL1, but I still want to improve full-screen handling (soft-full-screen instead of mode switch).
