@@ -1,10 +1,11 @@
 The following things are currently broken in the SDL2 branch and thus need to be fixed before we can merge this branch.
 
+* Keyboard input
+** KEY mode input is not 100% yet, there are still quite some commented out key codes and stuff
+** CHARACTER input mode is completely broken
 * Android support
 ** Recreation of on-screen virtual joysticks
+*** Also involves replacing the extra virtual joystick buttons that were used to trigger the OSD keyboard, console, etc. These buttons were generating keyboard events with keycode WORLD_9x in commandergenius.
 ** Replacement of commandergenius shipped libraries with 3rdparty
-** Usage of the WORLD_95 key (see 483811c1ba72c5f07ae2788ec3e3d02031068bd0)
-* KEY mode input is not 100% yet, there are still quite some commented out key codes and stuff
-* CHARACTER input mode is completely broken
 
 Wouter: Not a regression compared to SDL1, but I still want to improve full-screen handling (soft-full-screen instead of mode switch).
