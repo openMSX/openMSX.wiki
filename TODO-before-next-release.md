@@ -11,8 +11,8 @@ Issues/bugs
 
 Documentation
 -------------
-- Write something about new pre-flashed ROM support for MegaFlashROM SCC+ SD?
-- Write something about SVI support in the manual?
+- Write something about new pre-flashed ROM support for MegaFlashROM SCC+ SD? [Manuel]
+- Write something about SVI support in the manual? [Manuel]
 - Finalize release notes [Manuel]
 
 DONE
