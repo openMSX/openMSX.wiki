@@ -7,7 +7,7 @@ Features
 
 Issues/bugs
 -----------
-- Bug in C-BIOS which prevents you from typing some characters (like []{}) in e.g. MSX Logo.
+- Bug in C-BIOS which prevents you from typing some characters (like []{}) in e.g. MSX Logo. [Maarten]
 
 Documentation
 -------------
