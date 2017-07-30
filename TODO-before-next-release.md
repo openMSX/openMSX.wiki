@@ -3,14 +3,12 @@ Regressions
 
 Features
 --------
-- add VGM recorder script by Niek?
 
 Issues/bugs
 -----------
 
 Documentation
 -------------
-- Write something about SVI support in the manual? [Manuel]
 - Finalize release notes [Manuel]
 
 DONE
@@ -18,6 +16,8 @@ DONE
 - Added tiny menu button in the top left to make OSD menu more easily accessible.
 - Write something about new pre-flashed ROM support for MegaFlashROM SCC+ SD [Manuel]
 - Bug in C-BIOS which prevents you from typing some characters (like []{}) in e.g. MSX Logo. [Maarten]
+- add VGM recorder script by Niek
+- Write something about SVI support in the manual? [Manuel] <-- Decided to SKIP for now.
 
 --------------
 
