@@ -7,7 +7,6 @@ Features
 
 Issues/bugs
 -----------
-- Bug in C-BIOS which prevents you from typing some characters (like []{}) in e.g. MSX Logo. [Maarten]
 
 Documentation
 -------------
@@ -18,6 +17,7 @@ DONE
 ----
 - Added tiny menu button in the top left to make OSD menu more easily accessible.
 - Write something about new pre-flashed ROM support for MegaFlashROM SCC+ SD [Manuel]
+- Bug in C-BIOS which prevents you from typing some characters (like []{}) in e.g. MSX Logo. [Maarten]
 
 --------------
 
