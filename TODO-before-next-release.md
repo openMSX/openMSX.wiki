@@ -3,21 +3,18 @@ Regressions
 
 Features
 --------
+- Vampier reported vague reverse issues. Needs clarification.
 
 Issues/bugs
 -----------
+- Android build is broken
 
 Documentation
 -------------
-- Finalize release notes [Manuel]
+- Write release notes [Manuel]
 
 DONE
 ----
-- Added tiny menu button in the top left to make OSD menu more easily accessible.
-- Write something about new pre-flashed ROM support for MegaFlashROM SCC+ SD [Manuel]
-- Bug in C-BIOS which prevents you from typing some characters (like []{}) in e.g. MSX Logo. [Maarten]
-- add VGM recorder script by Niek
-- Write something about SVI support in the manual? [Manuel] <-- Decided to SKIP for now.
 
 --------------
 
