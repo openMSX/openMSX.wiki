@@ -3,6 +3,7 @@ Regressions
 
 Features
 --------
+- Reverse desyncs on Colecovision. E.g. record some gameplay of Atari's Galaxian and replay it. Results are different depending on when you press the reverse hotkey
 - Vampier reported vague reverse issues. Needs clarification.
 
 Issues/bugs
