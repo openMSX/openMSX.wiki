@@ -3,7 +3,6 @@ Regressions
 
 Features
 --------
-- Vampier reported vague reverse issues. Needs clarification.
 
 Issues/bugs
 -----------
@@ -16,6 +15,7 @@ Documentation
 DONE
 ----
 - Reverse desyncs on Colecovision. E.g. record some gameplay of Atari's Galaxian and replay it. Results are different depending on when you press the reverse hotkey --> Fixed until proven otherwise...
+- Vampier reported vague reverse issues. Needs clarification. --> Cannot be reproduced, so rejecting.
 
 --------------
 
