@@ -7,6 +7,7 @@ Features
 Issues/bugs
 -----------
 - Android build is broken
+- Release and integrate a new C-BIOS build :)
 
 Documentation
 -------------
