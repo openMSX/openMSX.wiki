@@ -3,6 +3,7 @@ Regressions
 
 Features
 --------
+- Check OPL4 fixes for regressions (by Meits)
 
 Issues/bugs
 -----------
