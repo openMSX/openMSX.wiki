@@ -4,10 +4,10 @@ Regressions
 Features
 --------
 - Check OPL4 fixes for regressions (by Meits)
+- Update VGM recorder script (by niek)
 
 Issues/bugs
 -----------
-- Release and integrate a new C-BIOS build :)
 
 Documentation
 -------------
@@ -18,6 +18,7 @@ DONE
 - Reverse desyncs on Colecovision. E.g. record some gameplay of Atari's Galaxian and replay it. Results are different depending on when you press the reverse hotkey --> Fixed until proven otherwise...
 - Vampier reported vague reverse issues. Needs clarification. --> Cannot be reproduced, so rejecting.
 - Android build is broken --> Fixed for now, although it's very fragile... let's hope Alex can reproduce the build for the Play Store
+- Release and integrate a new C-BIOS build :)
 
 --------------
 
