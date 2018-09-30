@@ -3,15 +3,15 @@ Regressions
 
 Features
 --------
-- Check OPL4 fixes for regressions (by Meits)
 - Update VGM recorder script (by niek)
 
 Issues/bugs
 -----------
+- eimaster reports on the forum that his OSD buttons don't work anymore in Android. I can't reproduce this.
 
 Documentation
 -------------
-- Write release notes [Manuel]
+- Write final release notes [Manuel]
 
 DONE
 ----
@@ -19,6 +19,7 @@ DONE
 - Vampier reported vague reverse issues. Needs clarification. --> Cannot be reproduced, so rejecting.
 - Android build is broken --> Fixed for now, although it's very fragile... let's hope Alex can reproduce the build for the Play Store
 - Release and integrate a new C-BIOS build :)
+- Check OPL4 fixes for regressions (by Meits)
 
 --------------
 
