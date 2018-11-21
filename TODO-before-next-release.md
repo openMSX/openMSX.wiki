@@ -1,5 +1,7 @@
 Regressions
 -----------
+- Pattern modes do not work on Android: heavy graphics corruption and crashes
+- No graphics on macOS with latest Xcode, see https://www.msx.org/forum/msx-talk/openmsx/openmsx-problems-when-built-with-xcode-101-on-macos-1014
 
 Features
 --------
