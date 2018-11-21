@@ -1,7 +1,7 @@
 Regressions
 -----------
-- Pattern modes do not work on Android: heavy graphics corruption and crashes
 - No graphics on macOS with latest Xcode, see https://www.msx.org/forum/msx-talk/openmsx/openmsx-problems-when-built-with-xcode-101-on-macos-1014
+- On Android, sound seems to be delayed compared to visuals.
 
 Features
 --------
@@ -22,6 +22,7 @@ DONE
 - Android build is broken --> Fixed for now, although it's very fragile... let's hope Alex can reproduce the build for the Play Store
 - Release and integrate a new C-BIOS build :)
 - Check OPL4 fixes for regressions (by Meits)
+- Pattern modes do not work on Android: heavy graphics corruption and crashes -> solved by Wouter by removing the ARM assembler code
 
 --------------
 
