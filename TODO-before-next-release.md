@@ -1,7 +1,6 @@
 Regressions
 -----------
 - No graphics on macOS with latest Xcode, see https://www.msx.org/forum/msx-talk/openmsx/openmsx-problems-when-built-with-xcode-101-on-macos-1014
-- On Android, sound seems to be delayed compared to visuals.
 
 Features
 --------
@@ -9,7 +8,6 @@ Features
 
 Issues/bugs
 -----------
-- eimaster reports on the forum that his OSD buttons don't work anymore in Android. I can't reproduce this.
 
 Documentation
 -------------
@@ -23,6 +21,8 @@ DONE
 - Release and integrate a new C-BIOS build :)
 - Check OPL4 fixes for regressions (by Meits)
 - Pattern modes do not work on Android: heavy graphics corruption and crashes -> solved by Wouter by removing the ARM assembler code
+- On Android, sound seems to be delayed compared to visuals. -> not a regression, same as on openMSX 0.14.0.
+- eimaster reports on the forum that his OSD buttons don't work anymore in Android. I can't reproduce this. -> no response and not reproducible -> not a release issue
 
 --------------
 
