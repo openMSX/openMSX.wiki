@@ -10,5 +10,7 @@ The following things are currently broken in the SDL2 branch and thus need to be
 * Windows port
 ** Update 3rdparty Visual Studio projects and rebuild against those
 ** Typing quickly in the console skips characters. No issues in MSX-BASIC.
+* MacOS port
+** Fix frame judder due to absence of sync (which occurred in SDL1) (both SDL and SDLGL-PP renderers)
 
 Wouter: Not a regression compared to SDL1, but I still want to improve full-screen handling (soft-full-screen instead of mode switch).
