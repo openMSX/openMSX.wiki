@@ -9,7 +9,6 @@ The following things are currently broken in the SDL2 branch and thus need to be
 ** Migrate the apk-building process to the SDL2 way, as described in http://hg.libsdl.org/SDL/file/b2422f30f0a6/docs/README-android.md
 * Windows port
 ** Update 3rdparty Visual Studio projects and rebuild against those
-** Issues with starting from Catapult: no output window. Workaround: switch renderers in Catapult a bit.
 ** Typing quickly in the console skips characters. No issues in MSX-BASIC.
 * At least on Linux: there is no application icon anymore
 
