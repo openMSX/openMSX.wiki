@@ -8,7 +8,6 @@ The following things are currently broken in the SDL2 branch and thus need to be
 *** Also involves replacing the extra virtual joystick buttons that were used to trigger the OSD keyboard, console, etc. These buttons were generating keyboard events with keycode WORLD_9x in commandergenius.
 ** Migrate the apk-building process to the SDL2 way, as described in http://hg.libsdl.org/SDL/file/b2422f30f0a6/docs/README-android.md
 * Windows port
-** Update 3rdparty Visual Studio projects and rebuild against those
 ** Typing quickly in the console skips characters. No issues in MSX-BASIC.
 * MacOS port
 ** Fix frame judder due to absence of sync (which occurred in SDL1) (both SDL and SDLGL-PP renderers)
