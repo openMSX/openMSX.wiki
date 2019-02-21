@@ -3,6 +3,7 @@ The following things are currently broken in the SDL2 branch and thus need to be
 * Keyboard input
 ** KEY mode input is not 100% yet, there are still quite some commented out key codes and stuff
 ** CHARACTER input mode has been attempted to be recreated. May need more testing! Seems to work fine on Linux, but sometimes glitches on Windows. Tried on a turboR with my US QWERTY keyboard: repeatedly type " with and without shift. It should output only " or ', but also outputs sometimes : or *.
+* Scroll wheel (of mouse) doesn't work anymore in the OSD menus. Worked fine in 0.15.0.
 * Android support
 ** Recreation of on-screen virtual joysticks
 *** Also involves replacing the extra virtual joystick buttons that were used to trigger the OSD keyboard, console, etc. These buttons were generating keyboard events with keycode WORLD_9x in commandergenius.
