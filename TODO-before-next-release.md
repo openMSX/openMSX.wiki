@@ -1,6 +1,6 @@
 Regressions
 -----------
-- See SDL2 Migration TODO list.
+- See [[SDL2 migration TODO]]
 
 Features
 --------
