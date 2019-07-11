@@ -1,12 +1,12 @@
 Regressions
 -----------
+- See SDL2 Migration TODO list.
 
 Features
 --------
 
 Issues/bugs
 -----------
-- See SDL2 Migration TODO list.
 
 Documentation
 -------------
