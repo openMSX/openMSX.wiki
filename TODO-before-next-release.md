@@ -1,6 +1,7 @@
 Regressions
 -----------
 - See [[SDL2 migration TODO]]
+- Victor HC-95A machine isn't working anymore due to memory alignment restrictions changes.
 
 Features
 --------
