@@ -2,7 +2,7 @@ Regressions
 -----------
 - See [[SDL2 migration TODO]]
 - Victor HC-95A machine isn't working anymore due to memory alignment restrictions changes. See #1221.
-- Automatic build of Catapult is broken, when migrating to wx3. Can't have people test like this.
+- Automatic build of Catapult is broken, when migrating to wx3.
 
 Features
 --------
