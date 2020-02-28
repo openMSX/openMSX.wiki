@@ -1,11 +1,13 @@
 Regressions
 -----------
 - See [[SDL2 migration TODO]]
-- Victor HC-95A machine isn't working anymore due to memory alignment restrictions changes. See #1221.
+- Victor HC-95A machine isn't working anymore due to memory alignment restrictions changes. See [#1221](https://github.com/openMSX/openMSX/issues/1221).
+- Binding to LALT/RALT/LCTRL/RCTRL broken ([#1202](https://github.com/openMSX/openMSX/issues/1202))
 - Automatic build of Catapult is broken, when migrating to wx3.
 
 Features
 --------
+- Updated YM2413?
 
 Issues/bugs
 -----------
