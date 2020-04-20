@@ -7,7 +7,6 @@ Regressions
 
 Features
 --------
-- Fix handling of files with Tcl-sensitive characters in OSD menu where currently present file in a media slot is shown
 
 Issues/bugs
 -----------
@@ -18,6 +17,7 @@ Documentation
 
 DONE
 ----
+- Fix handling of files with Tcl-sensitive characters in OSD menu where currently present file in a media slot is shown
 
 --------------
 
