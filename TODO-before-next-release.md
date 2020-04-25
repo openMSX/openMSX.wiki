@@ -1,7 +1,7 @@
 Regressions
 -----------
 - See [[SDL2 migration TODO]]
-- CPU usage regression with SDLGL-PP [#1245]
+- CPU usage regression with SDLGL-PP ([#1245](https://github.com/openMSX/openMSX/issues/1245))
 - Binding to LALT/RALT/LCTRL/RCTRL broken ([#1202](https://github.com/openMSX/openMSX/issues/1202))
 - Automatic build of Catapult is broken, when migrating to wx3.
 
