@@ -1,7 +1,6 @@
 Regressions
 -----------
 - See [[SDL2 migration TODO]]
-- CPU usage regression with SDLGL-PP ([#1245](https://github.com/openMSX/openMSX/issues/1245))
 - Automatic build of Catapult is broken, when migrating to wx3.
 
 Features
@@ -19,6 +18,7 @@ DONE
 - Fix handling of files with Tcl-sensitive characters in OSD menu where currently present file in a media slot is shown
 - Victor HC-95A machine isn't working anymore due to memory alignment restrictions changes. See [#1221](https://github.com/openMSX/openMSX/issues/1221).
 - Binding to LALT/RALT/LCTRL/RCTRL broken ([#1202](https://github.com/openMSX/openMSX/issues/1202))
+- CPU usage regression with SDLGL-PP ([#1245](https://github.com/openMSX/openMSX/issues/1245))
 --------------
 
 Postponed
