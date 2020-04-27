@@ -1,6 +1,7 @@
 Regressions
 -----------
 - See [[SDL2 migration TODO]]
+- Migrate user directory on Windows and macOS to location more suitable for that OS. See [#1246](https://github.com/openMSX/openMSX/issues/1246) and [#1247](https://github.com/openMSX/openMSX/issues/1247).
 - Automatic build of Catapult is broken, when migrating to wx3.
 
 Features
