@@ -1,10 +1,12 @@
 Regressions
 -----------
 - See [[SDL2 migration TODO]]
-- Migrate user directory on Windows and macOS to location more suitable for that OS. See [#1246](https://github.com/openMSX/openMSX/issues/1246) and [#1247](https://github.com/openMSX/openMSX/issues/1247).
+- Key repeat in OSD menu broken, see [#1255](https://github.com/openMSX/openMSX/issues/1255)
 - Automatic build of Catapult is broken, when migrating to wx3.
 - Fix/improve full screen and grab input on Mac and Linux
   - See issue [#764](https://github.com/openMSX/openMSX/issues/764) for the origin. In 4d3d400 we made a workaround for that. But that gave later a problem on Mac and we reverted it in b73b136b7d1c17d966f3f4c7dabcc2c9b279a869. But that made the problem appear on Linux/Windows (IIRC). So after returning from full screen, grab remains active.
+  - Status: works on Linux and macOS. TODO: test on Windows
+
 
 Features
 --------
@@ -22,10 +24,12 @@ DONE
 - Victor HC-95A machine isn't working anymore due to memory alignment restrictions changes. See [#1221](https://github.com/openMSX/openMSX/issues/1221).
 - Binding to LALT/RALT/LCTRL/RCTRL broken ([#1202](https://github.com/openMSX/openMSX/issues/1202))
 - CPU usage regression with SDLGL-PP ([#1245](https://github.com/openMSX/openMSX/issues/1245))
+
 --------------
 
 Postponed
 ---------
+- Migrate user directory on Windows and macOS to location more suitable for that OS. See [#1246](https://github.com/openMSX/openMSX/issues/1246) and [#1247](https://github.com/openMSX/openMSX/issues/1247).
 - improve ease of 3rdparty lib upgrading [mth]
 - Windows MIDI-out code is buggy, for example using global variables for per-pluggable data; try to use the Linux/OSX shared code on Windows too [code: Maarten, test: Manuel]
 - Shared MIDI-out code splits large sysex messages since OSX has a size limit, but this seems to cause problems with MT32 emulation on Linux; maybe the splitting should be done on OSX only [code: Maarten, OSX test: ?]
