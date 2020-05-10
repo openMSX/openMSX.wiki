@@ -2,7 +2,6 @@ Regressions
 -----------
 - See [[SDL2 migration TODO]]
 - Automatic build of Catapult is broken, when migrating to wx3.
-- Mouse cursor seems to wrap around when grabbed when making large host mouse movements. See [#764](https://github.com/openMSX/openMSX/issues/764) and [#892](https://github.com/openMSX/openMSX/issues/892). It's not related to grab (#764), but found when testing.
 - Fix/improve full screen and grab input on Mac and Linux
   - See issue [#764](https://github.com/openMSX/openMSX/issues/764) for the origin. In 4d3d400 we made a workaround for that. But that gave later a problem on Mac and we reverted it in b73b136b7d1c17d966f3f4c7dabcc2c9b279a869. But that made the problem appear on Linux/Windows (IIRC). So after returning from full screen, grab remains active.
   - Status: works on Linux and macOS. TODO: test on Windows
@@ -20,6 +19,7 @@ Documentation
 
 DONE
 ----
+- Mouse cursor seems to wrap around when grabbed when making large host mouse movements. See [#764](https://github.com/openMSX/openMSX/issues/764) and [#892](https://github.com/openMSX/openMSX/issues/892). It's not related to grab (#764), but found when testing.
 - Key repeat in OSD menu broken, see [#1255](https://github.com/openMSX/openMSX/issues/1255)
 - Fix handling of files with Tcl-sensitive characters in OSD menu where currently present file in a media slot is shown
 - Victor HC-95A machine isn't working anymore due to memory alignment restrictions changes. See [#1221](https://github.com/openMSX/openMSX/issues/1221).
