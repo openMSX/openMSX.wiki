@@ -11,7 +11,7 @@ Issues/bugs
 
 Documentation
 -------------
-- Write final release notes [Manuel]
+- Review draft release notes [all]
 
 DONE
 ----
