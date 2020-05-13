@@ -1,7 +1,8 @@
 Regressions
 -----------
-- See [[SDL2 migration TODO]]
+- Duplicate entry in the Software DB. To be checked by Patrick.
 - Automatic build of Catapult is broken, when migrating to wx3.
+- See [[SDL2 migration TODO]]
 
 Features
 --------
