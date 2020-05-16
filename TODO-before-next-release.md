@@ -1,6 +1,7 @@
 Regressions
 -----------
 - Duplicate entry in the Software DB. To be checked by Patrick.
+- Font hinting got broken in the console/OSD, see https://msx.retrodb.net/openmsx/issues/20200513-consoleaa/single.html
 - Automatic build of Catapult is broken, when migrating to wx3.
 - See [[SDL2 migration TODO]]
 
