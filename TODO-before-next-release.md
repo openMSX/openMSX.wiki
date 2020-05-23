@@ -1,7 +1,6 @@
 Regressions
 -----------
 - Duplicate entry in the Software DB. To be checked by Patrick.
-- CAPS lock key not released on macOS, see https://github.com/openMSX/openMSX/issues/1261
 - Automatic build of Catapult is broken, when migrating to wx3.
 - See [[SDL2 migration TODO]]
 
@@ -18,6 +17,7 @@ Documentation
 
 DONE
 ----
+- CAPS lock key not released on macOS, see https://github.com/openMSX/openMSX/issues/1261
 - Font hinting got broken in the console/OSD, see https://github.com/openMSX/openMSX/issues/1262
 - Fix/improve full screen and grab input on Mac and Linux
   - See issue [#764](https://github.com/openMSX/openMSX/issues/764) for the origin. In 4d3d400 we made a workaround for that. But that gave later a problem on Mac and we reverted it in b73b136b7d1c17d966f3f4c7dabcc2c9b279a869. But that made the problem appear on Linux/Windows (IIRC). So after returning from full screen, grab remains active.
