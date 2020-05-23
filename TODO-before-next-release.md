@@ -10,6 +10,7 @@ Features
 
 Issues/bugs
 -----------
+- Fix mapper type of 34635bf3518c7b33164f3d96da769c7a01102d28 to Wizardry
 
 Documentation
 -------------
