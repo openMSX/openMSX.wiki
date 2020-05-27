@@ -1,6 +1,5 @@
 Regressions
 -----------
-- Duplicate entry in the Software DB. To be checked by Patrick.
 - Automatic build of Catapult is broken, when migrating to wx3.
 - See [[SDL2 migration TODO]]
 
@@ -9,7 +8,7 @@ Features
 
 Issues/bugs
 -----------
-- Fix mapper type of 34635bf3518c7b33164f3d96da769c7a01102d28 to Wizardry
+- Mapper type of Sammy Lightfoot (Coleco) is wrong. Apparently the database scripts change 0x8000 (which is an alias for Normal8000) to Normal.
 
 Documentation
 -------------
