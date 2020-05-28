@@ -1,6 +1,7 @@
 Regressions
 -----------
 - Automatic build of Catapult is broken, when migrating to wx3.
+- Current Catapult build is broken (W7/64): https://drive.google.com/file/d/129taG_SJk_MRsUDSqoc9g176-bSn3g2M/view
 - See [[SDL2 migration TODO]]
 
 Features
@@ -8,7 +9,6 @@ Features
 
 Issues/bugs
 -----------
-- Mapper type of Sammy Lightfoot (Coleco) is wrong. Apparently the database scripts change 0x8000 (which is an alias for Normal8000) to Normal.
 
 Documentation
 -------------
@@ -16,6 +16,7 @@ Documentation
 
 DONE
 ----
+- Mapper type of Sammy Lightfoot (Coleco) is wrong. Apparently the database scripts change 0x8000 (which is an alias for Normal8000) to Normal. -> fixed manually
 - CAPS lock key not released on macOS, see https://github.com/openMSX/openMSX/issues/1261
 - Font hinting got broken in the console/OSD, see https://github.com/openMSX/openMSX/issues/1262
 - Fix/improve full screen and grab input on Mac and Linux
