@@ -10,9 +10,11 @@ Features
 
 Issues/bugs
 -----------
+- Maybe remove the now obsolete build scripts for Android?
 
 Documentation
 -------------
+- Remove/update Compilation Guide parts on Android, because it's mostly obsolete
 - Review draft release notes [all]
 
 DONE
