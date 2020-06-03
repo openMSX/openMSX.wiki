@@ -10,15 +10,15 @@ Features
 
 Issues/bugs
 -----------
-- Maybe remove the now obsolete build scripts for Android?
 
 Documentation
 -------------
-- Remove/update Compilation Guide parts on Android, because it's mostly obsolete
 - Review draft release notes [all]
 
 DONE
 ----
+- Remove/update Compilation Guide parts on Android, because it's mostly obsolete. --> Marked as 0.15.0 only.
+- Maybe remove the now obsolete build scripts for Android? --> Removed.
 - Mapper type of Sammy Lightfoot (Coleco) is wrong. Apparently the database scripts change 0x8000 (which is an alias for Normal8000) to Normal. -> fixed manually
 - CAPS lock key not released on macOS, see https://github.com/openMSX/openMSX/issues/1261
 - Font hinting got broken in the console/OSD, see https://github.com/openMSX/openMSX/issues/1262
