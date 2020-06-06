@@ -1,6 +1,7 @@
 Regressions
 -----------
 - Change default of sync_to_vblank_mode for different OS, see e.g. https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=26 For macOS it seems that enabling it works much better. mth analyzed the skipping that grauw experienced.
+- TV scaler broken on mth's Radeon hardware (works fine on Manuel's NVIDIA hardware)
 - Automatic build of Catapult is broken, when migrating to wx3.
 - See [[SDL2 migration TODO]]
 
