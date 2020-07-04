@@ -2,6 +2,7 @@ Regressions
 -----------
 - vsync/fastforward related stuff:
   - fix "maxframeskip=0 limits the turbo/fastforward": because of the current formula with the scaling, it goes wrong when the value is 0. Suggested approach by grauw: instead of `turboMultiplier * maxframeskip`, the formula should be `turboMultiplier * (maxframeskip + 1) - 1`. So if sped up x20 with a maxframeskip of 0, it should render every 20th frame, iow be allowed to skip 19 frames.
+  - fix 'no frames rendered at all when reverse bar is off' during full throttle
   - change icons
   - update OSD menu:
     - ~~add turbospeed setting~~
