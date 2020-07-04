@@ -8,11 +8,11 @@ Regressions
     - remove frameskip settings
   - change wxCatapult:
     - ~~setting name change~~
-    - remove frameskip sliders
-    - add fastforwardspeed slider
+    - replace minframeskip slider with fastforwardspeed slider
+    - (remove frameskip sliders )
   - change Python Catapult
-    - setting name change
-    - remove frameskip sliders
+    - ~~setting name change~~
+    - (remove frameskip sliders)
     - add fastforwardspeed slider
 - Automatic build of Catapult is broken, when migrating to wx3.
 - See [[SDL2 migration TODO]]
