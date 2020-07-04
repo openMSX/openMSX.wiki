@@ -1,6 +1,19 @@
 Regressions
 -----------
-- Change default of sync_to_vblank_mode for different OS, see e.g. https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=26 For macOS it seems that enabling it works much better. mth analyzed the skipping that grauw experienced.
+- vsync/fastforward related stuff:
+  - fix "maxframeskip=0 limits the turbo/fastforward": because of the current formula with the scaling, it goes wrong when the value is 0. Suggested approach by grauw: instead of `turboMultiplier * maxframeskip`, the formula should be `turboMultiplier * (maxframeskip + 1) - 1`. So if sped up x20 with a maxframeskip of 0, it should render every 20th frame, iow be allowed to skip 19 frames.
+  - change icons
+  - update OSD menu:
+    - add turbospeed setting
+    - remove frameskip settings
+  - change wxCatapult:
+    - setting name change
+    - remove frameskip sliders
+    - add fastforwardspeed slider
+  - change Python Catapult
+    - setting name change
+    - remove frameskip sliders
+    - add fastforwardspeed slider
 - Automatic build of Catapult is broken, when migrating to wx3.
 - See [[SDL2 migration TODO]]
 
