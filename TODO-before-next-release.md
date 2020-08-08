@@ -1,6 +1,5 @@
 Regressions
 -----------
-- Catapult build for Windows is broken (again): when starting up it complains it cannot load the resources
 - vsync/fastforward related stuff:
   - ~~during recording it's not possible to speedup emulation with fastforward, but it is possible with throttle. This was always like this, but it's a user-experience regression because F9 is now bound to fastforward instead of throttle.~~
   - ~~fix "fastforward affects chip state of OPLL"~~
@@ -35,6 +34,7 @@ Documentation
 
 DONE
 ----
+- Catapult build for Windows is broken (again): when starting up it complains it cannot load the resources
 - Current Catapult build is broken (W7/64): https://drive.google.com/file/d/129taG_SJk_MRsUDSqoc9g176-bSn3g2M/view
 - Remove/update Compilation Guide parts on Android, because it's mostly obsolete. --> Marked as 0.15.0 only.
 - Maybe remove the now obsolete build scripts for Android? --> Removed.
