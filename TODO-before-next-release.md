@@ -1,32 +1,12 @@
 Regressions
 -----------
-- vsync/fastforward related stuff:
-  - ~~during recording it's not possible to speedup emulation with fastforward, but it is possible with throttle. This was always like this, but it's a user-experience regression because F9 is now bound to fastforward instead of throttle.~~
-  - ~~fix "fastforward affects chip state of OPLL"~~
-  - ~~fix "maxframeskip=0 limits the turbo/fastforward": because of the current formula with the scaling, it goes wrong when the value is 0. Suggested approach by grauw: instead of `turboMultiplier * maxframeskip`, the formula should be `turboMultiplier * (maxframeskip + 1) - 1`. So if sped up x20 with a maxframeskip of 0, it should render every 20th frame, iow be allowed to skip 19 frames.~~
-  - ~~fix 'no frames rendered at all when reverse bar is off' during full throttle~~
-  - ~~change icons~~
-  - update OSD menu:
-    - ~~add turbospeed setting~~
-    - (remove frameskip settings)
-  - change wxCatapult:
-    - ~~setting name change~~
-    - ~~replace minframeskip slider with fastforwardspeed slider~~
-    - (remove frameskip sliders)
-    - update screenshot of Misc Control tab in manual
-  - change Python Catapult
-    - ~~setting name change~~
-    - (remove frameskip sliders)
-    - add fastforwardspeed slider
-- Automatic build of Catapult is broken, when migrating to wx3.
-- See [[SDL2 migration TODO]]
+- SDLGL-PP not working on Mac. Just shows garbage or black screens.
 
 Features
 --------
 
 Issues/bugs
 -----------
-- fix "OSD elements like reverse bar limit speed", apparently even fully invisible OSD widgets (like reverse bar) cause page flips, which slow down the speed in fast forward mode.  (Wouter: it's a missed optimization in the rendering code, not a regression. I propose to not fix this before the release)
 
 Documentation
 -------------
@@ -34,22 +14,6 @@ Documentation
 
 DONE
 ----
-- Catapult build for Windows is broken (again): when starting up it complains it cannot load the resources
-- Current Catapult build is broken (W7/64): https://drive.google.com/file/d/129taG_SJk_MRsUDSqoc9g176-bSn3g2M/view
-- Remove/update Compilation Guide parts on Android, because it's mostly obsolete. --> Marked as 0.15.0 only.
-- Maybe remove the now obsolete build scripts for Android? --> Removed.
-- Mapper type of Sammy Lightfoot (Coleco) is wrong. Apparently the database scripts change 0x8000 (which is an alias for Normal8000) to Normal. -> fixed manually
-- CAPS lock key not released on macOS, see https://github.com/openMSX/openMSX/issues/1261
-- Font hinting got broken in the console/OSD, see https://github.com/openMSX/openMSX/issues/1262
-- Fix/improve full screen and grab input on Mac and Linux
-  - See issue [#764](https://github.com/openMSX/openMSX/issues/764) for the origin. In 4d3d400 we made a workaround for that. But that gave later a problem on Mac and we reverted it in b73b136b7d1c17d966f3f4c7dabcc2c9b279a869. But that made the problem appear on Linux/Windows (IIRC). So after returning from full screen, grab remains active.
-  - Status: works on Linux and macOS and Windows
-- Mouse cursor seems to wrap around when grabbed when making large host mouse movements. See [#764](https://github.com/openMSX/openMSX/issues/764) and [#892](https://github.com/openMSX/openMSX/issues/892). It's not related to grab (#764), but found when testing.
-- Key repeat in OSD menu broken, see [#1255](https://github.com/openMSX/openMSX/issues/1255)
-- Fix handling of files with Tcl-sensitive characters in OSD menu where currently present file in a media slot is shown
-- Victor HC-95A machine isn't working anymore due to memory alignment restrictions changes. See [#1221](https://github.com/openMSX/openMSX/issues/1221).
-- Binding to LALT/RALT/LCTRL/RCTRL broken ([#1202](https://github.com/openMSX/openMSX/issues/1202))
-- CPU usage regression with SDLGL-PP ([#1245](https://github.com/openMSX/openMSX/issues/1245))
 
 --------------
 
