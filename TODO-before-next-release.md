@@ -1,7 +1,5 @@
 Regressions
 -----------
-- SDLGL-PP not working on Mac. Just shows garbage or black screens.
-- TAB completion crashes on Windows when the current working dir is not the same as the one where openMSX.exe resides. Happens as of c0fb6a7c9
 
 Features
 --------
@@ -15,6 +13,8 @@ Documentation
 
 DONE
 ----
+- SDLGL-PP not working on Mac. Just shows garbage or black screens.
+- TAB completion crashes on Windows when the current working dir is not the same as the one where openMSX.exe resides. Happens as of c0fb6a7c9
 
 --------------
 
