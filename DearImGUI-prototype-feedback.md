@@ -1,10 +1,11 @@
 # Open
-Remarks from Manuel:
-* [Manuel] make the display user friendly. E.g. not "carta" but "Cartridge slot A". Not "joyporta" but "Joystick Port A". Not "joystick 1" but the actual device name. In other words: please take a look at how this was done in the OSD menu.
 * [Manuel] I had several issues to get focus back on the MSX input with the keyboard, especially when using the console. I had to reopen the console (first attempt on F10 didn't do anything, second attempt opened the console) and close it to get focus back on the MSX.
 * [Manuel] In the debugger the toolbar should just be attached to the disassembly view. That's where you expect it, I think. It's not so comfortable that you have to open it separately.
 
 # Discussion
+* [Manuel] make the display user friendly. E.g. not "carta" but "Cartridge slot A". Not "joyporta" but "Joystick Port A". Not "joystick 1" but the actual device name. In other words: please take a look at how this was done in the OSD menu.
+    * [Wouter] I can understand why it's done like this for the OSD menu. But in ImGui we can make different tradeoffs. I'll take the "Connectors" menu as an example. Currently it indeed shows "joyporta" instead of "Joystick Port A". But when you hover over this name you do get a tool tip with "MSX Joystick Port A". Tool tips were not possible in the OSD menu.
+    * [Wouter] I fully agree we should make the GUI user friendly, but I also want to make it "compact" (see also some other items). Therefor I show the compact name by default, but you can easily obtain the full name when needed. A good example is "magic-key" vs "Dongle used by some Japanese games to enable cheat mode". I think we do want to show the former instead of the latter. And if the user doesn't know what "magic-key" does, he can easily get more info by hovering. I'd also like to avoid that we have to maintain extra string descriptions in the GUI.
 * [Manuel] I think by default, the disassembly view should follow the PC. That's what you normally want, right?
     * [Wouter] You mean the "right-click > Follow PC while running" option, right? The intention is indeed that at all 'relevant' moments (e.g. break, step, backward-step (when the bug below is fixed), ...) the disassembly view indeed scrolls to the PC. The option is only to constantly update the scroll position, also when the MSX is running. Personally I found a constantly scrolling disassembly view too distracting. I can of course close the view when I'm not actively using it. And I don't mind flipping the default, it's just not my personal preference. 
 
