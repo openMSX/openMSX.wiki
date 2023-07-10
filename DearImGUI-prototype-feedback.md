@@ -1,5 +1,4 @@
 # Open
-* [Manuel] In the debugger the toolbar should just be attached to the disassembly view. That's where you expect it, I think. It's not so comfortable that you have to open it separately.
 
 # Discussion
 * [Manuel] I had several issues to get focus back on the MSX input with the keyboard, especially when using the console. I had to reopen the console (first attempt on F10 didn't do anything, second attempt opened the console) and close it to get focus back on the MSX.
@@ -11,7 +10,20 @@
     * [Wouter] I fully agree we should make the GUI user friendly, but I also want to make it "compact" (see also some other items). Therefor I show the compact name by default, but you can easily obtain the full name when needed. A good example is "magic-key" vs "Dongle used by some Japanese games to enable cheat mode". I think we do want to show the former instead of the latter. And if the user doesn't know what "magic-key" does, he can easily get more info by hovering. I'd also like to avoid that we have to maintain extra string descriptions in the GUI.
 * [Manuel] I think by default, the disassembly view should follow the PC. That's what you normally want, right?
     * [Wouter] You mean the "right-click > Follow PC while running" option, right? The intention is indeed that at all 'relevant' moments (e.g. break, step, backward-step (when the bug below is fixed), ...) the disassembly view indeed scrolls to the PC. The option is only to constantly update the scroll position, also when the MSX is running. Personally I found a constantly scrolling disassembly view too distracting. I can of course close the view when I'm not actively using it. And I don't mind flipping the default, it's just not my personal preference. 
-
+* [Manuel] In the debugger the toolbar should just be attached to the disassembly view. That's where you expect it, I think. It's not so comfortable that you have to open it separately.
+    * [Wouter] I agree this is where you'd expect those buttons initially. Though I think we have to make a tradeoff here. I explicitly made it a separate widget for the following reasons:
+        * During a debugging session you typically need to see a lot of information.
+        * I don't have a 4k monitor. So screen-real-estate is scarce.
+        * Therefor I find it important to represent information in a compact way, and reducing unneeded clutter.
+    * [Wouter] Here's an [example image](https://user-images.githubusercontent.com/6695233/252324472-4307fcd3-4f1c-4d6d-add6-5ed5920af6de.png) of how I've arranged (one window of) my debugging session.
+        * I've docked many widgets into a single window. This way I can move and hide them all at once.
+        * I've hidden the widget titles. For beginners the titles are valuable, but once you're familiar with the UI, they only take up valuable space.
+        * I've hidden the 'X' and 'Y' CPU flags. Most often you're not interested in them.
+        * The disassembly view is the most important part of this window. Therefor I want to maximize the vertical space for that part.
+        * And to achieve this I've chosen to dock the debugger toolbar **next** to the disassembly view instead of **on top** of it.
+    * [Wouter] I do understand the conflict of interest here. Beginner friendly vs flexible for advanced users. Maybe this tension can be solved via documentation.
+    * [Wouter] It **might** be possible to have some widgets pre-docked when you first start openMSX, but I'm not sure. I'd also like to postpone investigating this possibility (give it low priority).
+        
 # Confirmed, to be fixed
 * [Manuel] I had follow PC enabled, but after a step back with a big jump backwards, the PC wasn't shown in the window. So, follow isn't always working properly.
 
