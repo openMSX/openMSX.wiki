@@ -21,6 +21,7 @@
         * I've hidden the 'X' and 'Y' CPU flags. Most often you're not interested in them.
         * The disassembly view is the most important part of this window. Therefor I want to maximize the vertical space for that part.
         * And to achieve this I've chosen to dock the debugger toolbar **next** to the disassembly view instead of **on top** of it.
+        * I can also imagine that more experienced users will prefer to use keyboard shortcuts (key bindings) instead of clicking in the toolbar. And then remove this widget altogether.
     * [Wouter] I do understand the conflict of interest here. Beginner friendly vs flexible for advanced users. Maybe this tension can be solved via documentation.
     * [Wouter] It **might** be possible to have some widgets pre-docked when you first start openMSX, but I'm not sure. I'd also like to postpone investigating this possibility (give it low priority).
         
