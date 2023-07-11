@@ -28,6 +28,21 @@
         * I can also imagine that more experienced users will prefer to use keyboard shortcuts (key bindings) instead of clicking in the toolbar. And then remove this widget altogether.
     * [Wouter] I do understand the conflict of interest here. Beginner friendly vs flexible for advanced users. Maybe this tension can be solved via documentation.
     * [Wouter] It **might** be possible to have some widgets pre-docked when you first start openMSX, but I'm not sure. I'd also like to postpone investigating this possibility (give it low priority).
+
+# Missing features, ideas
+* Menu to insert extensions
+    * Ideally I'd like to unify this with inserting cartridges. So insert either a cartridge or an extension in a (specific) MSX slot. Though I don't know how that should look. I also don't know how to deal with extensions that only use IO ports (they don't occupy a slot in openMSX).
+* Help menu
+    * I had a wild idea to convert our manuals to markdown and then show them in openMSX itself. Unfortunately the 'ImGuiMarkdown' widget I'm currently using is not yet advanced enough for that use case (e.g. links to different sections in the same document aren't supported). We could extend that, but it's probably not the most efficient use of our time. Linking to the existing HTML pages is good enough (external links are already supported, they start the systems default HTML viewer).
+    * The text in the 'about' menu should be replaced with something more meaningful.
+    * Maybe we need a (mini) tutorial on how to use "Dear ImGui", especially the docking part (e.g. search and link to an existing tutorial). Or we could record a small video ourselves where we show how to customize a [debugger layout](https://user-images.githubusercontent.com/6695233/252324472-4307fcd3-4f1c-4d6d-add6-5ed5920af6de.png). That way we bypass the need to program a default layout ourselves.
+        * [Programmatically pre-docking windows](https://github.com/ocornut/imgui/issues/5778) seems possible. There is example code, but it requires using 'unstable' parts of the Dear ImGui API. The main Dear ImGui developer also advises against it. 
+
+# Tweaking
+* Tweak initial size, position of the windows:
+    * From one session to the next, 'Dear ImGui' is very good in remembering the size, position, docking, ... status of the different windows. Or the width of the columns in a table, etc. This is a very nice feature.
+    * Though a disadvantage is that, when you're still developing a new window, so changing the layout, adding new sub-widgets etc, you're typically not testing against the initial state but against the previous saved state.
+    * From time to time we should delete our 'imgui.ini' file and tweak the initial parameters of the windows.
         
 # Confirmed, to be fixed
 * [Manuel] I had follow PC enabled, but after a step back with a big jump backwards, the PC wasn't shown in the window. So, follow isn't always working properly.
