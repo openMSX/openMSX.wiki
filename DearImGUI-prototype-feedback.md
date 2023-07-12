@@ -3,8 +3,10 @@
 # Discussion
 * [Manuel] I had several issues to get focus back on the MSX input with the keyboard, especially when using the console. I had to reopen the console (first attempt on F10 didn't do anything, second attempt opened the console) and close it to get focus back on the MSX.
     * [Wouter] Can you elaborate? How did the the MSX loose focus? I assume it's because you were interacting with an ImGui widget, thus via the mouse. The normal way to give focus back to the MSX is to click in the MSX window.
+      * [Manuel] One way is: open the console with F10 then close the console by closing the window with the X-icon on the top right.
     * [Wouter] Alternatively we give focus back to the MSX when the console widget is closed (so typically by pressing F10 once or twice). The use case I had in mind here was to be compatible with the interaction use-cases of older openMSX versions: you're playing an MSX game, you open the console (e.g. to insert a different disk), you close the console, and then you expect the MSX to regain focus.
     * [Wouter] Can you make a suggestion for how we can improve the focus?
+      * [Manuel] we'll have to play with some options. One idea: always focus on the MSX, unless you activated a GUI window (e.g. by clicking on it). But for the main menu bar, focus should be there when you hover it...
 * [Manuel] I think by default, the disassembly view should follow the PC. That's what you normally want, right?
     * [Wouter] You mean the "right-click > Follow PC while running" option, right? The intention is indeed that at all 'relevant' moments (e.g. break, step, backward-step (when the bug below is fixed), ...) the disassembly view indeed scrolls to the PC. The option is only to constantly update the scroll position, also when the MSX is running. Personally I found a constantly scrolling disassembly view too distracting. I can of course close the view when I'm not actively using it. And I don't mind flipping the default, it's just not my personal preference. 
 * [Manuel] In the debugger the toolbar should just be attached to the disassembly view. That's where you expect it, I think. It's not so comfortable that you have to open it separately.
@@ -19,12 +21,14 @@
         * The disassembly view is the most important part of this window. Therefor I want to maximize the vertical space for that part.
         * And to achieve this I've chosen to dock the debugger toolbar **next** to the disassembly view instead of **on top** of it.
         * I can also imagine that more experienced users will prefer to use keyboard shortcuts (key bindings) instead of clicking in the toolbar. And then remove this widget altogether.
+          * [Manuel] this view looks very good. Can we make it default?
     * [Wouter] I do understand the conflict of interest here. Beginner friendly vs flexible for advanced users. Maybe this tension can be solved via documentation.
     * [Wouter] It **might** be possible to have some widgets pre-docked when you first start openMSX, but I'm not sure. I'd also like to postpone investigating this possibility (give it low priority).
 
 # Missing features, ideas
 * Menu to insert extensions
     * Ideally I'd like to unify this with inserting cartridges. So insert either a cartridge or an extension in a (specific) MSX slot. Though I don't know how that should look. I also don't know how to deal with extensions that only use IO ports (they don't occupy a slot in openMSX).
+      * [Manuel] Please take a look at how I solved this with the OSD menu. The improvements I made there have one base idea: look at a real MSX and go from there. A real MSX has a cartridge slot, so the menu offers what you can put in it if you select the slot. It also shows what is already in. And there's also a way to get an overview of all slots and what's in them, I/O only cartridges included.
 * Help menu
     * I had a wild idea to convert our manuals to markdown and then show them in openMSX itself. Unfortunately the 'ImGuiMarkdown' widget I'm currently using is not yet advanced enough for that use case (e.g. links to different sections in the same document aren't supported). We could extend that, but it's probably not the most efficient use of our time. Linking to the existing HTML pages is good enough (external links are already supported, they start the systems default HTML viewer).
     * The text in the 'about' menu should be replaced with something more meaningful.
