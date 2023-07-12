@@ -38,6 +38,14 @@
     * E.g. to simultaneously look at two different memory regions. 
 * [David] Define multiple "modes" for the GUI. E.g. "beginner" and "advanced". In beginner-mode stuff like the debugger will be hidden from the GUI.
     * To keep the implementation manageable the advanced mode will be a strict super-sets of the beginner mode. We will only hide items, but keep the layout otherwise identical. That way we don't have to design, and test, multiple GUI's.
+    * The beginner mode should also show some extra labels with info that only beginners might need. These labels should be hidden for advanced users. For instance, an extra label in the media menu that states something like 
+      > "Available media depend on the select MSX machine. For instance most MSX1 do not use disks, while MSX2 or higher all have diskdrives. Change the MSX machine if the media you're looking for isn't present"
+* [David] Add location indicator in background of memory viewer.
+    * When you edit data in the memory viewer or enter an address directly it is clear which byte you're looking at. However, if you continue debugging your program the memory viewer looses focus, and you do not have any indication anymore of the byte you were monitoring. So simply have the background of this byte in a slightly different color will help tremendously in finding the byte you're interested in during a debug session. 
+* [David] Add extra _this-is-interactive_ indicator for text fields.
+    * The flat UI design that imgui uses doesn't realy show that a text field can be edited. The only indication now is that the cursor changes to an I-beam during a hover over of the mouse. If the background would change color like buttons do, or an extra rectangle around the textfield would apear this would highlight to possibility to interact.
+* [David] Have textfields used for numerical input understand decimal and hexadecimal inputs
+    * mostly spoiled from other programs, but it would be nice if entering 100 or 0x64 or #64 would be allowed in the memory viewer. I'm even more spoiled and would like it if I could enter '2*12+0x8000' as address...
 
 # Tweaking
 * Tweak initial size, position of the windows:
