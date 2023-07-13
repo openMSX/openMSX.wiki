@@ -72,3 +72,5 @@
 * [Wouter] The (ImGui) OSD icons were broken (when starting openMSX for the first time):
     * They happened to work fine for me because I had the correct settings in my 'imgui.ini'.
     * Also many tweaks to the default appearance and to the OSD-icon-configuration-window. 
+* [David] Allow to open multiple debug windows of the same type.
+    * [Wouter] Implemented for the hex-editors, not yet for the other debugger-widgets (disassembly, bitmap viewer, ...).
