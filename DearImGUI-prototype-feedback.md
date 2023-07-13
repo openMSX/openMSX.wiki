@@ -69,3 +69,6 @@
     * [Wouter] Done for the "Connectors" menu.
 * [David] Symbol file needs lower case _equ_ and currently doesn't recognize _EQU_ in uppercase as produced by sjasm(plus)
 * [David] In the disassembly window the mnemonics column doesn't  work well with long labels. I got lines like **ld (debugenemy** and that's it, no 'ld (debugenemy_previous_gravity_value),hl' even after resizing the window to make it fit.
+* [Wouter] The (ImGui) OSD icons were broken (when starting openMSX for the first time):
+    * They happened to work fine for me because I had the correct settings in my 'imgui.ini'.
+    * Also many tweaks to the default appearance and to the OSD-icon-configuration-window. 
