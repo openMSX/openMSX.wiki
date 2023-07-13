@@ -44,8 +44,10 @@
     * When you edit data in the memory viewer or enter an address directly it is clear which byte you're looking at. However, if you continue debugging your program the memory viewer looses focus, and you do not have any indication anymore of the byte you were monitoring. So simply have the background of this byte in a slightly different color will help tremendously in finding the byte you're interested in during a debug session. 
 * [David] Add extra _this-is-interactive_ indicator for text fields.
     * The flat UI design that imgui uses doesn't realy show that a text field can be edited. The only indication now is that the cursor changes to an I-beam during a hover over of the mouse. If the background would change color like buttons do, or an extra rectangle around the textfield would apear this would highlight to possibility to interact.
+        * [Wouter] (I think) the idea is that editable text has a blue background, while static text has a black background. (I think this applies in general to interactive vs static widgets). Can you point to an example where this isn't the case?
 * [David] Have textfields used for numerical input understand decimal and hexadecimal inputs
     * mostly spoiled from other programs, but it would be nice if entering 100 or 0x64 or #64 would be allowed in the memory viewer. I'm even more spoiled and would like it if I could enter '2*12+0x8000' as address...
+        * [Wouter] Good idea. And we do already follow this rule a bit, e.g. a breakpoint address can be entered as `0x5f`, `95` or `CHMOD` (when the appropriate symbol file is loaded). It would be good to give a list of locations where we don't yet do this.
 
 # Tweaking
 * Tweak initial size, position of the windows:
