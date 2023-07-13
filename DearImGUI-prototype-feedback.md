@@ -61,6 +61,11 @@
 * [Manuel] make the display user friendly. E.g. not "carta" but "Cartridge slot A". Not "joyporta" but "Joystick Port A". Not "joystick 1" but the actual device name. In other words: please take a look at how this was done in the OSD menu.
     * [Wouter] We had a discussion about this (feel free to look it up in the wiki history).
         * We will do this for "carta -> Cartridge slot A", "joyporta -> MSX Joystick Port A", etc. But not for pluggable names.
+* [Wouter] There's still something wrong with (repeated?) keyboard event handling. To reproduce:
+    * Open an ImGui widget which needs keyboard input. For example the 'Debugger > memory' widget.
+    * Click on a byte, and then keep holding down a key (e.g. '1' to edit, or 'cursor down' to scroll).
+    * In some cases this event is (also?) passed to the emulated MSX.
+    * The correct behavior should be that ImGui fully consumes this keyboard event.
 
 # Fixed
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
