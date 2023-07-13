@@ -66,3 +66,5 @@
     * [Wouter] Fixed in [3a5a0622](https://github.com/openMSX/openMSX/commit/3a5a062258342736ff2bbd652200beb1ac4224db). See commit message for details.
 * [Manuel] make the display user friendly. E.g. not "carta" but "Cartridge slot A". Not "joyporta" but "Joystick Port A". Not "joystick 1" but the actual device name. In other words: please take a look at how this was done in the OSD menu.
     * [Wouter] Done for the "Connectors" menu.
+* [David] Sjasm symbol files can not be read, e.g. `setscreen2: EQU 0x0000435F`
+    * [Wouter] Fixed. Problem was 'equ' vs 'EQU' (is now a case-insensitive check).
