@@ -42,6 +42,7 @@
       > "Available media depend on the select MSX machine. For instance most MSX1 do not use disks, while MSX2 or higher all have diskdrives. Change the MSX machine if the media you're looking for isn't present"
 * [David] Add location indicator in background of memory viewer.
     * When you edit data in the memory viewer or enter an address directly it is clear which byte you're looking at. However, if you continue debugging your program the memory viewer looses focus, and you do not have any indication anymore of the byte you were monitoring. So simply have the background of this byte in a slightly different color will help tremendously in finding the byte you're interested in during a debug session. 
+        * [Wouter] I agree with the suggestion. Though one complication is that this is a 3rd-party widget. We do have the source code, but if we start changing it, it will make upgrading to the new version more difficult. OTOH it does already provide a customizable `HighlightFn` callback. I don't (yet) know what this does, but _maybe_ this can be used?
 * [David] Add extra _this-is-interactive_ indicator for text fields.
     * The flat UI design that imgui uses doesn't realy show that a text field can be edited. The only indication now is that the cursor changes to an I-beam during a hover over of the mouse. If the background would change color like buttons do, or an extra rectangle around the textfield would apear this would highlight to possibility to interact.
         * [Wouter] (I think) the idea is that editable text has a blue background, while static text has a black background. (I think this applies in general to interactive vs static widgets). Can you point to an example where this isn't the case?
@@ -56,7 +57,6 @@
     * From time to time we should delete our 'imgui.ini' file and tweak the initial parameters of the windows.
         
 # Confirmed, to be fixed
-* [David] Symbol file needs lower case _equ_ and currently doesn't recognize _EQU_ in uppercase as produced by sjasm(plus)
 * [David] In the disassembly window the mnemonics column doesn't  work well with long labels. I got lines like **ld (debugenemy** and that's it, no 'ld (debugenemy_previous_gravity_value),hl' even after resizing the window to make it fit.
 * [Manuel] I had follow PC enabled, but after a step back with a big jump backwards, the PC wasn't shown in the window. So, follow isn't always working properly.
 * [Manuel] make the display user friendly. E.g. not "carta" but "Cartridge slot A". Not "joyporta" but "Joystick Port A". Not "joystick 1" but the actual device name. In other words: please take a look at how this was done in the OSD menu.
@@ -68,5 +68,4 @@
     * [Wouter] Fixed in [3a5a0622](https://github.com/openMSX/openMSX/commit/3a5a062258342736ff2bbd652200beb1ac4224db). See commit message for details.
 * [Manuel] make the display user friendly. E.g. not "carta" but "Cartridge slot A". Not "joyporta" but "Joystick Port A". Not "joystick 1" but the actual device name. In other words: please take a look at how this was done in the OSD menu.
     * [Wouter] Done for the "Connectors" menu.
-* [David] Sjasm symbol files can not be read, e.g. `setscreen2: EQU 0x0000435F`
-    * [Wouter] Fixed. Problem was 'equ' vs 'EQU' (is now a case-insensitive check).
+* [David] Symbol file needs lower case _equ_ and currently doesn't recognize _EQU_ in uppercase as produced by sjasm(plus)
