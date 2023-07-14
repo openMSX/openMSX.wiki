@@ -60,7 +60,7 @@
     * Though a disadvantage is that, when you're still developing a new window, so changing the layout, adding new sub-widgets etc, you're typically not testing against the initial state but against the previous saved state.
     * From time to time we should delete our 'imgui.ini' file and tweak the initial parameters of the windows.
         
-# Confirmed, to be fixed
+# Bugs, to be fixed
 * [Manuel] I had follow PC enabled, but after a step back with a big jump backwards, the PC wasn't shown in the window. So, follow isn't always working properly.
 * [Manuel] make the display user friendly. E.g. not "carta" but "Cartridge slot A". Not "joyporta" but "Joystick Port A". Not "joystick 1" but the actual device name. In other words: please take a look at how this was done in the OSD menu.
     * [Wouter] We had a discussion about this (feel free to look it up in the wiki history).
@@ -70,6 +70,9 @@
     * Click on a byte, and then keep holding down a key (e.g. '1' to edit, or 'cursor down' to scroll).
     * In some cases this event is (also?) passed to the emulated MSX.
     * The correct behavior should be that ImGui fully consumes this keyboard event.
+* [Wouter] Properly reinitialize(?) ImGui after changing the `scale_factor` setting.
+    * For example the images (textures) for the OSD icons are wrong.
+    * Alternative: now that we only support openGL, maybe it becomes possible to simplify the (re)initialization after changing resolution? That would also be a good step to make a freely resizable main window possible.
 
 # Fixed
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
