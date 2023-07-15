@@ -1,5 +1,4 @@
 # Open
-* [Manuel] Partially blurry fonts on Manuel's PC. Already visible in the very first version. Unclear when fonts are blurry and when not.
 * [Manuel] Focus issue with console. One way to trigger: open the console with F10 then close the console by closing the window with the X-icon on the top right. Then no focus on the MSX will be retrieved until opening/closing console again.
   * [Manuel] One idea for focus: always focus on the MSX, unless you activated a GUI window (e.g. by clicking on it). But for the main menu bar, focus should be there when you hover it...
 * [Manuel] Suggest to make a default layout for the debugger widgets as was demonstrated by Wouter. That really looked good and useful. Or perhaps we can even have several presets, to get going quickly. So feature request: save/load window setups...
@@ -86,3 +85,5 @@
     * Also many tweaks to the default appearance and to the OSD-icon-configuration-window. 
 * [David] Allow to open multiple debug windows of the same type.
     * [Wouter] Implemented for the hex-editors, not yet for the other debugger-widgets (disassembly, bitmap viewer, ...).
+* [Manuel] Partially blurry fonts on Manuel's PC. Already visible in the very first version. Unclear when fonts are blurry and when not.
+    * [Wouter] Fixed in `imgui_impl_opengl3.cc`. I opened an [upstream issue](https://github.com/ocornut/imgui/issues/6606) . I'll keep an eye on how it gets fixed upstream (and then adjust our code).
