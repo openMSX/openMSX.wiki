@@ -27,6 +27,8 @@
           * [Manuel] this view looks very good. Can we make it default?
     * [Wouter] I do understand the conflict of interest here. Beginner friendly vs flexible for advanced users. Maybe this tension can be solved via documentation.
     * [Wouter] It **might** be possible to have some widgets pre-docked when you first start openMSX, but I'm not sure. I'd also like to postpone investigating this possibility (give it low priority).
+* [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
+    * I don't know what a good solution could be.
 
 # Missing features, ideas
 * Menu to insert extensions
