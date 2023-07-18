@@ -54,6 +54,7 @@
 * [David] Have textfields used for numerical input understand decimal and hexadecimal inputs
     * mostly spoiled from other programs, but it would be nice if entering 100 or 0x64 or #64 would be allowed in the memory viewer. I'm even more spoiled and would like it if I could enter '2*12+0x8000' as address...
         * [Wouter] Good idea. And we do already follow this rule a bit, e.g. a breakpoint address can be entered as `0x5f`, `95` or `CHMOD` (when the appropriate symbol file is loaded). It would be good to give a list of locations where we don't yet do this.
+* Add support for missing symbol file formats (HiTech-C, asmsx, VASM).
 
 # Tweaking
 * Tweak initial size, position of the windows:
