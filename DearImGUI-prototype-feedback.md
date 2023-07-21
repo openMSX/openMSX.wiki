@@ -61,12 +61,12 @@
     * From one session to the next, 'Dear ImGui' is very good in remembering the size, position, docking, ... status of the different windows. Or the width of the columns in a table, etc. This is a very nice feature.
     * Though a disadvantage is that, when you're still developing a new window, so changing the layout, adding new sub-widgets etc, you're typically not testing against the initial state but against the previous saved state.
     * From time to time we should delete our 'imgui.ini' file and tweak the initial parameters of the windows.
-        
-# Bugs, to be fixed
-* [Manuel] I had follow PC enabled, but after a step back with a big jump backwards, the PC wasn't shown in the window. So, follow isn't always working properly.
 * [Manuel] make the display user friendly. E.g. not "carta" but "Cartridge slot A". Not "joyporta" but "Joystick Port A". Not "joystick 1" but the actual device name. In other words: please take a look at how this was done in the OSD menu.
     * [Wouter] We had a discussion about this (feel free to look it up in the wiki history).
         * We will do this for "carta -> Cartridge slot A", "joyporta -> MSX Joystick Port A", etc. But not for pluggable names.
+        
+# Bugs, to be fixed
+* [Manuel] I had follow PC enabled, but after a step back with a big jump backwards, the PC wasn't shown in the window. So, follow isn't always working properly.
 * [Wouter] There's still something wrong with (repeated?) keyboard event handling. To reproduce:
     * Open an ImGui widget which needs keyboard input. For example the 'Debugger > memory' widget.
     * Click on a byte, and then keep holding down a key (e.g. '1' to edit, or 'cursor down' to scroll).
