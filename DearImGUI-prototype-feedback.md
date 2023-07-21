@@ -72,9 +72,6 @@
     * Click on a byte, and then keep holding down a key (e.g. '1' to edit, or 'cursor down' to scroll).
     * In some cases this event is (also?) passed to the emulated MSX.
     * The correct behavior should be that ImGui fully consumes this keyboard event.
-* [Wouter] Properly reinitialize(?) ImGui after changing the `scale_factor` setting.
-    * For example the images (textures) for the OSD icons are wrong.
-    * Alternative: now that we only support openGL, maybe it becomes possible to simplify the (re)initialization after changing resolution? That would also be a good step to make a freely resizable main window possible.
 
 # Fixed
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
@@ -90,3 +87,5 @@
     * [Wouter] Implemented for the hex-editors, not yet for the other debugger-widgets (disassembly, bitmap viewer, ...).
 * [Manuel] Partially blurry fonts on Manuel's PC. Already visible in the very first version. Unclear when fonts are blurry and when not.
     * [Wouter] Fixed in `imgui_impl_opengl3.cc`. I opened an [upstream issue](https://github.com/ocornut/imgui/issues/6606) . I'll keep an eye on how it gets fixed upstream (and then adjust our code).
+* [Wouter] OSD icons are wrong after changing the `scale_factor` setting.
+    * Fixed by reusing the same openGL context when resizing the window (so that e.g. textures remain valid).
