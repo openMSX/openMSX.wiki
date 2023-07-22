@@ -66,11 +66,6 @@
         * We will do this for "carta -> Cartridge slot A", "joyporta -> MSX Joystick Port A", etc. But not for pluggable names.
         
 # Bugs, to be fixed
-* [Wouter] There's still something wrong with (repeated?) keyboard event handling. To reproduce:
-    * Open an ImGui widget which needs keyboard input. For example the 'Debugger > memory' widget.
-    * Click on a byte, and then keep holding down a key (e.g. '1' to edit, or 'cursor down' to scroll).
-    * In some cases this event is (also?) passed to the emulated MSX.
-    * The correct behavior should be that ImGui fully consumes this keyboard event.
 
 # Fixed
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
@@ -90,3 +85,11 @@
     * Fixed by reusing the same openGL context when resizing the window (so that e.g. textures remain valid).
 * [Manuel] I had follow PC enabled, but after a step back with a big jump backwards, the PC wasn't shown in the window. So, follow isn't always working properly.
     * [Wouter] Fixed in [efb98fb9](https://github.com/openMSX/openMSX/commit/efb98fb9047fffcadc9a825ab7479f2ca043b5ae).
+* [Wouter] There's still something wrong with (repeated?) keyboard event handling.
+    * To reproduce:
+        * Open an ImGui widget which needs keyboard input. For example the 'Debugger > memory' widget.
+        * Click on a byte, and then keep holding down a key (e.g. '1' to edit, or 'cursor down' to scroll).
+        * In some cases this event is (also?) passed to the emulated MSX.
+        * The correct behavior should be that ImGui fully consumes this keyboard event.
+        *
+    * Fixed in [56499b29](https://github.com/openMSX/openMSX/commit/56499b291371551f96ef34b70f9e0cd85786f0c2).
