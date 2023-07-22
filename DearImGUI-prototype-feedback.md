@@ -66,7 +66,6 @@
         * We will do this for "carta -> Cartridge slot A", "joyporta -> MSX Joystick Port A", etc. But not for pluggable names.
         
 # Bugs, to be fixed
-* [Manuel] I had follow PC enabled, but after a step back with a big jump backwards, the PC wasn't shown in the window. So, follow isn't always working properly.
 * [Wouter] There's still something wrong with (repeated?) keyboard event handling. To reproduce:
     * Open an ImGui widget which needs keyboard input. For example the 'Debugger > memory' widget.
     * Click on a byte, and then keep holding down a key (e.g. '1' to edit, or 'cursor down' to scroll).
@@ -89,3 +88,5 @@
     * [Wouter] Fixed in `imgui_impl_opengl3.cc`. I opened an [upstream issue](https://github.com/ocornut/imgui/issues/6606) . I'll keep an eye on how it gets fixed upstream (and then adjust our code).
 * [Wouter] OSD icons are wrong after changing the `scale_factor` setting.
     * Fixed by reusing the same openGL context when resizing the window (so that e.g. textures remain valid).
+* [Manuel] I had follow PC enabled, but after a step back with a big jump backwards, the PC wasn't shown in the window. So, follow isn't always working properly.
+    * [Wouter] Fixed in [efb98fb9](https://github.com/openMSX/openMSX/commit/efb98fb9047fffcadc9a825ab7479f2ca043b5ae).
