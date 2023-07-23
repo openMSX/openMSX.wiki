@@ -45,9 +45,6 @@
     * To keep the implementation manageable the advanced mode will be a strict super-sets of the beginner mode. We will only hide items, but keep the layout otherwise identical. That way we don't have to design, and test, multiple GUI's.
     * The beginner mode should also show some extra labels with info that only beginners might need. These labels should be hidden for advanced users. For instance, an extra label in the media menu that states something like 
       > "Available media depend on the select MSX machine. For instance most MSX1 do not use disks, while MSX2 or higher all have diskdrives. Change the MSX machine if the media you're looking for isn't present"
-* [David] Add location indicator in background of memory viewer.
-    * When you edit data in the memory viewer or enter an address directly it is clear which byte you're looking at. However, if you continue debugging your program the memory viewer looses focus, and you do not have any indication anymore of the byte you were monitoring. So simply have the background of this byte in a slightly different color will help tremendously in finding the byte you're interested in during a debug session. 
-        * [Wouter] I agree with the suggestion. Though one complication is that this is a 3rd-party widget. We do have the source code, but if we start changing it, it will make upgrading to the new version more difficult. OTOH it does already provide a customizable `HighlightFn` callback. I don't (yet) know what this does, but _maybe_ this can be used?
 * [David] Add extra _this-is-interactive_ indicator for text fields.
     * The flat UI design that imgui uses doesn't realy show that a text field can be edited. The only indication now is that the cursor changes to an I-beam during a hover over of the mouse. If the background would change color like buttons do, or an extra rectangle around the textfield would apear this would highlight to possibility to interact.
         * [Wouter] (I think) the idea is that editable text has a blue background, while static text has a black background. (I think this applies in general to interactive vs static widgets). Can you point to an example where this isn't the case?
@@ -93,3 +90,6 @@
         * The correct behavior should be that ImGui fully consumes this keyboard event.
         *
     * Fixed in [56499b29](https://github.com/openMSX/openMSX/commit/56499b291371551f96ef34b70f9e0cd85786f0c2).
+* [David] Add location indicator in background of memory viewer.
+    * When you edit data in the memory viewer or enter an address directly it is clear which byte you're looking at. However, if you continue debugging your program the memory viewer looses focus, and you do not have any indication anymore of the byte you were monitoring. So simply have the background of this byte in a slightly different color will help tremendously in finding the byte you're interested in during a debug session. 
+        * [Wouter] Implemented in [7b4c7330](https://github.com/openMSX/openMSX/commit/7b4c73304447490d2c9301b33004cd133cfc7ae5).
