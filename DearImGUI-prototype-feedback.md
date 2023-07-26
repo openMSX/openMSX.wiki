@@ -62,6 +62,21 @@
     * [Wouter] We had a discussion about this (feel free to look it up in the wiki history).
         * We will do this for "carta -> Cartridge slot A", "joyporta -> MSX Joystick Port A", etc. But not for pluggable names.
         
+# Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
+* quick overview of all media slots and what's in them
+  * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
+* shows the current machine, as we're operating on that one (e.g. when changing media, extensions, pluggables etc.)
+* user friendly display of things (see elsewhere on this page), for slots, etc.
+* contains a user friendly way to reassign the joystick mapping
+* save states with preview
+* access to specific toys (toggle_* scripts)
+* quick access to reset button
+
+
+
+# Strong points Catapult has, which we might want to have
+* lots of control (e.g. media, some settings) in another window outside of the openMSX window. Some streamers liked it, so they don't have to show the menus on their stream (they only show the MSX screen).
+
 # Bugs, to be fixed
 
 # Fixed
