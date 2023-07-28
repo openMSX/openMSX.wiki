@@ -34,6 +34,7 @@
 * Menu to insert extensions
     * Ideally I'd like to unify this with inserting cartridges. So insert either a cartridge or an extension in a (specific) MSX slot. Though I don't know how that should look. I also don't know how to deal with extensions that only use IO ports (they don't occupy a slot in openMSX).
       * [Manuel] Please take a look at how I solved this with the OSD menu. The improvements I made there have one base idea: look at a real MSX and go from there. A real MSX has a cartridge slot, so the menu offers what you can put in it if you select the slot. It also shows what is already in. And there's also a way to get an overview of all slots and what's in them, I/O only cartridges included.
+* Dir-as-disk is missing in the Media -> drives menu.
 * Help menu
     * I had a wild idea to convert our manuals to markdown and then show them in openMSX itself. Unfortunately the 'ImGuiMarkdown' widget I'm currently using is not yet advanced enough for that use case (e.g. links to different sections in the same document aren't supported). We could extend that, but it's probably not the most efficient use of our time. Linking to the existing HTML pages is good enough (external links are already supported, they start the systems default HTML viewer).
     * The text in the 'about' menu should be replaced with something more meaningful.
@@ -73,7 +74,6 @@
 * quick access to reset button
 * all lists allow a quick select/search by pressing the first letter. E.g. if I press "P" the list scrolls to the first item that starts with "P".
 * when selecting machines or extensions, a lot of info is immediately shown (while selecting) about the item so you know which one you want. This makes it very quick to find the right machine/extension.
-* supports adding/removing IPS patches for ROMs
 * long items are automatically scrolled.
 * paths are showing the last part, so you can easily find the proper disk image (the disk number is often at the end of the filename)
 * file browser for media has quick-access options to special places (e.g. file pools for that media, and dir-as-disk for disk media slots) and open in the folder where you left it last time (very useful to swap disks between 1 and 2)
@@ -115,3 +115,6 @@
 * [David] Add location indicator in background of memory viewer.
     * When you edit data in the memory viewer or enter an address directly it is clear which byte you're looking at. However, if you continue debugging your program the memory viewer looses focus, and you do not have any indication anymore of the byte you were monitoring. So simply have the background of this byte in a slightly different color will help tremendously in finding the byte you're interested in during a debug session. 
         * [Wouter] Implemented in [7b4c7330](https://github.com/openMSX/openMSX/commit/7b4c73304447490d2c9301b33004cd133cfc7ae5).
+
+# Features from OSD menu already implemented
+* supports adding/removing IPS patches for ROMs
