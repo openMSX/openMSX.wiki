@@ -37,6 +37,10 @@
 * Dir-as-disk is missing in the Media -> drives menu.
 * Hard disk images cannot be changed in the Media menu yet
 * Cassette player GUI: show cassette status and controls, like we do in the PyQt Catapult. That looks really neat.
+* Add all settings/features that are also present in the old Catapult, which are still relevant:
+  * CPU frequency tweaking/display
+  * FPS display
+* Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
 * Help menu
     * I had a wild idea to convert our manuals to markdown and then show them in openMSX itself. Unfortunately the 'ImGuiMarkdown' widget I'm currently using is not yet advanced enough for that use case (e.g. links to different sections in the same document aren't supported). We could extend that, but it's probably not the most efficient use of our time. Linking to the existing HTML pages is good enough (external links are already supported, they start the systems default HTML viewer).
     * The text in the 'about' menu should be replaced with something more meaningful.
@@ -63,9 +67,11 @@
     * From one session to the next, 'Dear ImGui' is very good in remembering the size, position, docking, ... status of the different windows. Or the width of the columns in a table, etc. This is a very nice feature.
     * Though a disadvantage is that, when you're still developing a new window, so changing the layout, adding new sub-widgets etc, you're typically not testing against the initial state but against the previous saved state.
     * From time to time we should delete our 'imgui.ini' file and tweak the initial parameters of the windows.
-* [Manuel] make the display user friendly. E.g. not "carta" but "Cartridge slot A". Not "joyporta" but "Joystick Port A". Not "joystick 1" but the actual device name. In other words: please take a look at how this was done in the OSD menu.
-    * [Wouter] We had a discussion about this (feel free to look it up in the wiki history).
-        * We will do this for "carta -> Cartridge slot A", "joyporta -> MSX Joystick Port A", etc. But not for pluggable names.
+* [Manuel] make the display user friendly:
+  * in the machine list (and later for extensions as well), do not show the XML names, but show the names using the metadata. See the machine selection in the OSD menu
+  * do not simply show the tag names in the meta-data display (like "release_year") but actual English text. Please see the OSD menu meta data display.
+  * do not show the console setting names in the settings, but show English short phrases instead. 
+* [Manuel] show the machine info meta-data not after selecting a machine, but *while* you are selecting. So that you get a kind of preview before you actually select. So you can easily run through the list of machines and get info about what you're selecting. See the OSD menu.
         
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * quick overview of all media slots and what's in them
