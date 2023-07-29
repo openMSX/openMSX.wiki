@@ -29,6 +29,7 @@
     * [Wouter] It **might** be possible to have some widgets pre-docked when you first start openMSX, but I'm not sure. I'd also like to postpone investigating this possibility (give it low priority).
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
     * I don't know what a good solution could be.
+    * [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX".
 
 # Missing features, ideas
 * Menu to insert extensions
