@@ -79,9 +79,7 @@
 * shows the current machine, as we're operating on that one (e.g. when changing media, extensions, pluggables etc.)
 * user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), etc.
 * contains a user friendly way to reassign the joystick mapping
-* save states with preview
 * access to specific toys (toggle_* scripts)
-* quick access to reset button
 * all lists allow a quick select/search by pressing the first letter. E.g. if I press "P" the list scrolls to the first item that starts with "P".
 * when selecting machines or extensions, a lot of info is immediately shown (while selecting) about the item so you know which one you want. This makes it very quick to find the right machine/extension.
 * long items are automatically scrolled.
@@ -128,3 +126,5 @@
 
 # Features from OSD menu already implemented
 * supports adding/removing IPS patches for ROMs
+* save states with preview
+* quick access to reset button
