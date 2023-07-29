@@ -35,6 +35,7 @@
     * Ideally I'd like to unify this with inserting cartridges. So insert either a cartridge or an extension in a (specific) MSX slot. Though I don't know how that should look. I also don't know how to deal with extensions that only use IO ports (they don't occupy a slot in openMSX).
       * [Manuel] Please take a look at how I solved this with the OSD menu. The improvements I made there have one base idea: look at a real MSX and go from there. A real MSX has a cartridge slot, so the menu offers what you can put in it if you select the slot. It also shows what is already in. And there's also a way to get an overview of all slots and what's in them, I/O only cartridges included.
 * Dir-as-disk is missing in the Media -> drives menu.
+* Hard disk images cannot be changed in the Media menu yet
 * Help menu
     * I had a wild idea to convert our manuals to markdown and then show them in openMSX itself. Unfortunately the 'ImGuiMarkdown' widget I'm currently using is not yet advanced enough for that use case (e.g. links to different sections in the same document aren't supported). We could extend that, but it's probably not the most efficient use of our time. Linking to the existing HTML pages is good enough (external links are already supported, they start the systems default HTML viewer).
     * The text in the 'about' menu should be replaced with something more meaningful.
