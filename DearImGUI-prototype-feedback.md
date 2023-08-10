@@ -89,6 +89,8 @@
 
 # Strong points Catapult has, which we might want to have
 * lots of control (e.g. media, some settings) in another window outside of the openMSX window. Some streamers liked it, so they don't have to show the menus on their stream (they only show the MSX screen).
+    * [Wouter] Can you name specific items for which this is useful and currently missing? E.g. For switching disks/roms this is already possible via the 'advanced' windows. I don't think this is useful for stuff like changing settings: you typically set these up once before playing a game, not during a game.
+    * Maybe we can make it possible to undock the main menu bar?
 
 # Bugs, to be fixed
 * Missing error handling. E.g. for stuff like insert a non-working extension, a disk image without proper file permissions, ...
