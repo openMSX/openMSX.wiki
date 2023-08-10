@@ -86,9 +86,7 @@
 * when unknown ROMs are selected, you get a list of mappers to select (or AUTO to guess, which is the default selection)
 
 # Strong points Catapult has, which we might want to have
-* lots of control (e.g. media, some settings) in another window outside of the openMSX window. Some streamers liked it, so they don't have to show the menus on their stream (they only show the MSX screen).
-    * [Wouter] Can you name specific items for which this is useful and currently missing? E.g. For switching disks/roms this is already possible via the 'advanced' windows. I don't think this is useful for stuff like changing settings: you typically set these up once before playing a game, not during a game.
-    * Maybe we can make it possible to undock the main menu bar?
+[Wouter] AFAIK all is implemented.
 
 # Bugs, to be fixed
 * Missing error handling. E.g. for stuff like insert a non-working extension, a disk image without proper file permissions, ...
@@ -97,7 +95,7 @@
 * [David] Allow to open multiple debug windows of the same type.
     * [Wouter] Already possible for the hex viewers, not yet for stuff like disassembly view, etc.
 
-# Fixed
+# Fixed or done.
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
     * [Wouter] Fixed in [3a5a0622](https://github.com/openMSX/openMSX/commit/3a5a062258342736ff2bbd652200beb1ac4224db). See commit message for details.
 * [Manuel] make the display user friendly. E.g. not "carta" but "Cartridge slot A". Not "joyporta" but "Joystick Port A". Not "joystick 1" but the actual device name. In other words: please take a look at how this was done in the OSD menu.
@@ -128,6 +126,10 @@
         * [Wouter] Implemented in [7b4c7330](https://github.com/openMSX/openMSX/commit/7b4c73304447490d2c9301b33004cd133cfc7ae5).
 * Menu to insert extensions
     * [Wouter] Implemented but may need some tweaking. (Though that is covered by other items above).
+* lots of control (e.g. media, some settings) in another window outside of the openMSX window. Some streamers liked it, so they don't have to show the menus on their stream (they only show the MSX screen).
+    * [Wouter] Can you name specific items for which this is useful and currently missing? E.g. For switching disks/roms this is already possible via the 'advanced' windows. I don't think this is useful for stuff like changing settings: you typically set these up once before playing a game, not during a game.
+    * Maybe we can make it possible to undock the main menu bar?
+        * Done, it's now possible to have no imgui items at all on the main openMSX window (menu bar, icons, reversebar can all be moved outside).
 
 # Features from OSD menu already implemented
 * supports adding/removing IPS patches for ROMs
