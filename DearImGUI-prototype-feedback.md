@@ -32,9 +32,6 @@
     * [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX".
 
 # Missing features, ideas
-* Menu to insert extensions
-    * Ideally I'd like to unify this with inserting cartridges. So insert either a cartridge or an extension in a (specific) MSX slot. Though I don't know how that should look. I also don't know how to deal with extensions that only use IO ports (they don't occupy a slot in openMSX).
-      * [Manuel] Please take a look at how I solved this with the OSD menu. The improvements I made there have one base idea: look at a real MSX and go from there. A real MSX has a cartridge slot, so the menu offers what you can put in it if you select the slot. It also shows what is already in. And there's also a way to get an overview of all slots and what's in them, I/O only cartridges included.
 * Dir-as-disk is missing in the Media -> drives menu.
 * Hard disk images cannot be changed in the Media menu yet
 * Cassette player GUI: show cassette status and controls, like we do in the PyQt Catapult. That looks really neat.
@@ -94,6 +91,7 @@
 * lots of control (e.g. media, some settings) in another window outside of the openMSX window. Some streamers liked it, so they don't have to show the menus on their stream (they only show the MSX screen).
 
 # Bugs, to be fixed
+* Missing error handling. E.g. for stuff like insert a non-working extension, a disk image without proper file permissions, ...
 
 # Fixed
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
@@ -124,6 +122,8 @@
 * [David] Add location indicator in background of memory viewer.
     * When you edit data in the memory viewer or enter an address directly it is clear which byte you're looking at. However, if you continue debugging your program the memory viewer looses focus, and you do not have any indication anymore of the byte you were monitoring. So simply have the background of this byte in a slightly different color will help tremendously in finding the byte you're interested in during a debug session. 
         * [Wouter] Implemented in [7b4c7330](https://github.com/openMSX/openMSX/commit/7b4c73304447490d2c9301b33004cd133cfc7ae5).
+* Menu to insert extensions
+    * [Wouter] Implemented but may need some tweaking. (Though that is covered by other items above).
 
 # Features from OSD menu already implemented
 * supports adding/removing IPS patches for ROMs
