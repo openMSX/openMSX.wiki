@@ -67,7 +67,6 @@
   * in the machine list (and later for extensions as well), do not show the XML names, but show the names using the metadata. See the machine selection in the OSD menu
   * do not simply show the tag names in the meta-data display (like "release_year") but actual English text. Please see the OSD menu meta data display.
   * do not show the console setting names in the settings, but show English short phrases instead. 
-* [Manuel] show the machine info meta-data not after selecting a machine, but *while* you are selecting. So that you get a kind of preview before you actually select. So you can easily run through the list of machines and get info about what you're selecting. See the OSD menu.
         
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * quick overview of all media slots and what's in them
@@ -130,6 +129,8 @@
     * [Wouter] Can you name specific items for which this is useful and currently missing? E.g. For switching disks/roms this is already possible via the 'advanced' windows. I don't think this is useful for stuff like changing settings: you typically set these up once before playing a game, not during a game.
     * Maybe we can make it possible to undock the main menu bar?
         * Done, it's now possible to have no imgui items at all on the main openMSX window (menu bar, icons, reversebar can all be moved outside).
+* [Manuel] show the machine info meta-data not after selecting a machine, but *while* you are selecting. So that you get a kind of preview before you actually select. So you can easily run through the list of machines and get info about what you're selecting. See the OSD menu.
+    * [Wouter] Done, via tooltip.
 
 # Features from OSD menu already implemented
 * supports adding/removing IPS patches for ROMs
