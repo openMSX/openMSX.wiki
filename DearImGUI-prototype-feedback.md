@@ -44,8 +44,6 @@
     * The text in the 'about' menu should be replaced with something more meaningful.
     * Maybe we need a (mini) tutorial on how to use "Dear ImGui", especially the docking part (e.g. search and link to an existing tutorial). Or we could record a small video ourselves where we show how to customize a [debugger layout](https://user-images.githubusercontent.com/6695233/252324472-4307fcd3-4f1c-4d6d-add6-5ed5920af6de.png). That way we bypass the need to program a default layout ourselves.
         * [Programmatically pre-docking windows](https://github.com/ocornut/imgui/issues/5778) seems possible. There is example code, but it requires using 'unstable' parts of the Dear ImGui API. The main Dear ImGui developer also advises against it.
-* [David] Allow to open multiple debug windows of the same type.
-    * E.g. to simultaneously look at two different memory regions. 
 * [David] Define multiple "modes" for the GUI. E.g. "beginner" and "advanced". In beginner-mode stuff like the debugger will be hidden from the GUI.
     * To keep the implementation manageable the advanced mode will be a strict super-sets of the beginner mode. We will only hide items, but keep the layout otherwise identical. That way we don't have to design, and test, multiple GUI's.
     * The beginner mode should also show some extra labels with info that only beginners might need. These labels should be hidden for advanced users. For instance, an extra label in the media menu that states something like 
@@ -94,6 +92,10 @@
 
 # Bugs, to be fixed
 * Missing error handling. E.g. for stuff like insert a non-working extension, a disk image without proper file permissions, ...
+
+# Useful, but not necessary for a first release
+* [David] Allow to open multiple debug windows of the same type.
+    * [Wouter] Already possible for the hex viewers, not yet for stuff like disassembly view, etc.
 
 # Fixed
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
