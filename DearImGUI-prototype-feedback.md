@@ -33,7 +33,6 @@
 
 # Missing features, ideas
 * Dir-as-disk is missing in the Media -> drives menu.
-* Hard disk images cannot be changed in the Media menu yet
 * Cassette player GUI: show cassette status and controls, like we do in the PyQt Catapult. That looks really neat.
 * Add all settings/features that are also present in the old Catapult, which are still relevant:
   * CPU frequency tweaking/display
@@ -131,6 +130,8 @@
         * Done, it's now possible to have no imgui items at all on the main openMSX window (menu bar, icons, reversebar can all be moved outside).
 * [Manuel] show the machine info meta-data not after selecting a machine, but *while* you are selecting. So that you get a kind of preview before you actually select. So you can easily run through the list of machines and get info about what you're selecting. See the OSD menu.
     * [Wouter] Done, via tooltip.
+* Hard disk images cannot be changed in the Media menu yet
+    * [Wouter] Done. Also CDROM images.
 
 # Features from OSD menu already implemented
 * supports adding/removing IPS patches for ROMs
