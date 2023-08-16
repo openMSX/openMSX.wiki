@@ -56,6 +56,18 @@
 * Add support for missing symbol file formats (HiTech-C, asmsx, VASM).
 * Add support for translation of the GUI to other languages. E.g. Spanish or Japanese would probably be interesting for many users.
 * Add real VU-meters for audio chips (based on the actual sound output). Or even a scope-display. The GUI is fast enough for it.
+* [David] Small msx output in bigger window
+    * Make it possible to have one big window (like entire desktop big), but keep the emulated MSX much smaller (like 320x240) in one of the corners. This will allow to have almost all debugger windows placed in the main window without having them as separate desktop windows. This is especially important for people (like me) who use an alternative desktop/window manager. My tilling window manager will place those windows on 'empty space' thus they tend to appear on different locations each time I launch openMSX depending on the placing and size of my other open windows. Also when moving openMSX to a different virtual desktop I have to hunt each and every one of those imGUI windows and move them one by one to the other virtual desktop.
+* [David] debugger sessions are missing. 
+    * Currently using the debugger requires a large amount of setup each time I launch openMSX
+        1. Load the symbol file
+        2. Re-enter all breakpoints/watchpoints that I want to check
+        3. Have the memory viewer set to the correct address
+    * It would be nice if the debugger would save the used symbol files and reload them automatically when openMSX is launched. Specifying them on the CLI could be a sufficient first step for me. Now I created a softlink called 'aaaa.asm' to my sym file just to open it faster in the filebrowser...
+    * The breakpoints that I enter use the symbols from the symbol file, when saving the breakpoints these names should be used, since after a recompile from the program I'm testing these labels could have new addresses.
+* [David] Symbols depending on current memory layout/slot selection/active rompage in cartridge. I'm currently working on a bigger project, and several routines have the same address but in different rompages, having the correct symbol name would be nice. At the moment if multiple symbols have the same value you're never sure if you see the correct name.
+* [David] Extra wizard for most common breakpoint conditions. Now you can enter any TCL string, but even a simply dropdown list with some common expressions that you can alter would be nice, stuff like "[reg A] == 0" and the other examples currently in the manual.
+
 
 # Tweaking
 * Tweak initial size, position of the windows:
