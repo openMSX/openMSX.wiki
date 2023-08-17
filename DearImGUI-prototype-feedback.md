@@ -70,14 +70,14 @@
 * [David] Extra wizard for most common breakpoint conditions. Now you can enter any TCL string, but even a simply dropdown list with some common expressions that you can alter would be nice, stuff like "[reg A] == 0" and the other examples currently in the manual.
 * [David] a simple table like the breakpoint table where you can enter arbitrary symbolnames/address and get the values of those. This way you can have a quick overview of variables you are monitoring in your code in a central place with easssy names, instead of picking the values from several memory views. If it could be fancy, I propose a table with columns like:
 
-|symbol or address | size | optionally slot and  mapperpage | value display column |
-|------------------|------|---------------------------------|----------------------|
+|symbol or address | size | optionally slot and  mapperpage | value display column   |
+|------------------|------|---------------------------------|------------------------|
 |inputbyte         |  1   |                                 | 0x41       65      'A' |
 |playerlife        |  1   |                                 | 0x03        3       -  |
 |shipspeed         |  2   |                                 | 0x4241   16961     'AB'|
 |inputstring       |  10  |                                 |           'big string' |
 
-
+* [David] Some compilers can create not only a symbol file but a file that contains both input source and the addresses + bytes code generated. Use this as input for the disassembler would make debugging much eassier since this file will include the correct labels, the comments etc etc. Only problem is that one address can run over multiple ascii lines..
 
 
 # Tweaking
