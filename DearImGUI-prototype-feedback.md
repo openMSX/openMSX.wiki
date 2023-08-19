@@ -96,7 +96,11 @@
 * contains a user friendly way to reassign the joystick mapping
 * access to specific toys (toggle_* scripts)
 * all lists allow a quick select/search by pressing the first letter. E.g. if I press "P" the list scrolls to the first item that starts with "P".
-* when selecting machines or extensions, a lot of info is immediately shown (while selecting) about the item so you know which one you want. This makes it very quick to find the right machine/extension.
+* when selecting machines or extensions, a lot of info is immediately shown (while selecting) about the item so you know which one you want. This makes it very quick to find the right machine/extension. Most of this is added already (the meta-data), but the following are still missing: 
+  * amount of RAM
+  * amount of VRAM
+  * VDP type
+  * number of cartridge slots
 * long items are automatically scrolled.
 * paths are showing the last part, so you can easily find the proper disk image (the disk number is often at the end of the filename)
 * file browser for media has quick-access options to special places (e.g. file pools for that media, and dir-as-disk for disk media slots) and open in the folder where you left it last time (very useful to swap disks between 1 and 2)
