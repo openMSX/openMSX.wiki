@@ -1,6 +1,4 @@
 # Open
-* [Manuel] Focus issue with console. One way to trigger: open the console with F10 then close the console by closing the window with the X-icon on the top right. Then no focus on the MSX will be retrieved until opening/closing console again.
-  * [Manuel] One idea for focus: always focus on the MSX, unless you activated a GUI window (e.g. by clicking on it). But for the main menu bar, focus should be there when you hover it...
 * [Manuel] Suggest to make a default layout for the debugger widgets as was demonstrated by Wouter. That really looked good and useful. Or perhaps we can even have several presets, to get going quickly. So feature request: save/load window setups...
 
 # Discussion
@@ -155,6 +153,8 @@
     * [Wouter] Done, via tooltip.
 * Hard disk images cannot be changed in the Media menu yet
     * [Wouter] Done. Also CDROM images.
+* [Manuel] Focus issue with console. One way to trigger: open the console with F10 then close the console by closing the window with the X-icon on the top right. Then no focus on the MSX will be retrieved until opening/closing console again.
+  * [Manuel] One idea for focus: always focus on the MSX, unless you activated a GUI window (e.g. by clicking on it). But for the main menu bar, focus should be there when you hover it...
 
 # Features from OSD menu already implemented
 * supports adding/removing IPS patches for ROMs
