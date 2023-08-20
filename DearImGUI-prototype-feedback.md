@@ -1,3 +1,5 @@
+# Bugs, to be fixed
+
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * quick overview of all media slots and what's in them
   * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
@@ -5,7 +7,6 @@
 * user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), etc.
 * contains a user friendly way to reassign the joystick mapping
 * access to specific toys (toggle_* scripts)
-* all lists allow a quick select/search by pressing the first letter. E.g. if I press "P" the list scrolls to the first item that starts with "P".
 * when selecting machines or extensions, a lot of info is immediately shown (while selecting) about the item so you know which one you want. This makes it very quick to find the right machine/extension. Most of this is added already (the meta-data), but the following are still missing: 
   * amount of RAM
   * amount of VRAM
@@ -107,11 +108,15 @@
 # Strong points Catapult has, which we might want to have
 [Wouter] AFAIK all is implemented.
 
-# Bugs, to be fixed
-
 # Useful, but not necessary for a first release
 * [David] Allow to open multiple debug windows of the same type.
     * [Wouter] Already possible for the hex viewers, not yet for stuff like disassembly view, etc.
+
+# Good ideas, but not easily implementable in (the current version of) Dear ImGui
+* all lists allow a quick select/search by pressing the first letter. E.g. if I press "P" the list scrolls to the first item that starts with "P".
+    * [Wouter] I tried, but currently it's not easy to customize ImGui widgets with extra keyboard functionality. There is work being done (in upstream Dear ImGui) to improve this, but it seems it progressing slowly. This [issue](https://github.com/ocornut/imgui/issues/2637) talks about it.
+    * The reason why this isn't part of the standard Dear ImGui ListBox/ComboBox is that those widgets don't need to contain (only) text (and also not necessarily sorted). So in general ImGui can't always know what keyboard input should do.
+    * Some 3rd-party widgets, for example the FileDialog, **do** support this behavior. Including some 3rdparty [ComboBox widgets](https://github.com/ocornut/imgui/issues/1658), though these are highly specific, we need something more general. We could modify that code, but it's basically a re-implementation of the internal ImGui ComboBox. It makes heavy use of internal/private ImGui stuff, and thus may break when upgrading to a newer ImGui version. For now I prefer to not go in this direction.
 
 # Fixed or done.
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
