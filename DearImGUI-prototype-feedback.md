@@ -11,11 +11,8 @@
   * amount of VRAM
   * VDP type
   * number of cartridge slots
-* long items are automatically scrolled.
 * paths are showing the last part, so you can easily find the proper disk image (the disk number is often at the end of the filename)
-* file browser for media has quick-access options to special places (e.g. file pools for that media, and dir-as-disk for disk media slots) and open in the folder where you left it last time (very useful to swap disks between 1 and 2)
 * slot display shows also the MSX slot number
-* keyboard shortcuts to quickly go to the start of a selection list
 * when unknown ROMs are selected, you get a list of mappers to select (or AUTO to guess, which is the default selection)
 
 # Open
@@ -98,7 +95,15 @@
   * in the machine list (and later for extensions as well), do not show the XML names, but show the names using the metadata. See the machine selection in the OSD menu
   * do not simply show the tag names in the meta-data display (like "release_year") but actual English text. Please see the OSD menu meta data display.
   * do not show the console setting names in the settings, but show English short phrases instead. 
-        
+
+# Strong points the OSD menu had, which we will not (or should not) recreate
+* long items are automatically scrolled.
+    * Was a hack for the OSD infrastructure, would be weird in a 'real' GUI. If a long item isn't readable then point it out specifically, and then we can add scroll bars.
+* file browser for media has quick-access options to special places (e.g. file pools for that media, and dir-as-disk for disk media slots) and open in the folder where you left it last time (very useful to swap disks between 1 and 2)
+    * Solved in two different ways:
+        * The file dialog has an option to create bookmarks for directories (and name them). These are remembered over openMSX sessions. That's a more general solution.
+        * There's a sub-menu with recently used items. That's even easier to swap between disk 1 and 2.
+
 # Strong points Catapult has, which we might want to have
 [Wouter] AFAIK all is implemented.
 
@@ -164,3 +169,5 @@
 * supports adding/removing IPS patches for ROMs
 * save states with preview
 * quick access to reset button
+* keyboard shortcuts to quickly go to the start of a selection list
+    * [Wouter] The HOME and END keys work as expected. But I expect most people will use the mouse to drag the scrollbar to the top/bottom.
