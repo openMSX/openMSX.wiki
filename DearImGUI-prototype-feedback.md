@@ -1,3 +1,23 @@
+# Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
+* quick overview of all media slots and what's in them
+  * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
+* shows the current machine, as we're operating on that one (e.g. when changing media, extensions, pluggables etc.)
+* user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), etc.
+* contains a user friendly way to reassign the joystick mapping
+* access to specific toys (toggle_* scripts)
+* all lists allow a quick select/search by pressing the first letter. E.g. if I press "P" the list scrolls to the first item that starts with "P".
+* when selecting machines or extensions, a lot of info is immediately shown (while selecting) about the item so you know which one you want. This makes it very quick to find the right machine/extension. Most of this is added already (the meta-data), but the following are still missing: 
+  * amount of RAM
+  * amount of VRAM
+  * VDP type
+  * number of cartridge slots
+* long items are automatically scrolled.
+* paths are showing the last part, so you can easily find the proper disk image (the disk number is often at the end of the filename)
+* file browser for media has quick-access options to special places (e.g. file pools for that media, and dir-as-disk for disk media slots) and open in the folder where you left it last time (very useful to swap disks between 1 and 2)
+* slot display shows also the MSX slot number
+* keyboard shortcuts to quickly go to the start of a selection list
+* when unknown ROMs are selected, you get a list of mappers to select (or AUTO to guess, which is the default selection)
+
 # Open
 * [Manuel] Suggest to make a default layout for the debugger widgets as was demonstrated by Wouter. That really looked good and useful. Or perhaps we can even have several presets, to get going quickly. So feature request: save/load window setups...
 
@@ -79,26 +99,6 @@
   * do not simply show the tag names in the meta-data display (like "release_year") but actual English text. Please see the OSD menu meta data display.
   * do not show the console setting names in the settings, but show English short phrases instead. 
         
-# Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
-* quick overview of all media slots and what's in them
-  * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
-* shows the current machine, as we're operating on that one (e.g. when changing media, extensions, pluggables etc.)
-* user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), etc.
-* contains a user friendly way to reassign the joystick mapping
-* access to specific toys (toggle_* scripts)
-* all lists allow a quick select/search by pressing the first letter. E.g. if I press "P" the list scrolls to the first item that starts with "P".
-* when selecting machines or extensions, a lot of info is immediately shown (while selecting) about the item so you know which one you want. This makes it very quick to find the right machine/extension. Most of this is added already (the meta-data), but the following are still missing: 
-  * amount of RAM
-  * amount of VRAM
-  * VDP type
-  * number of cartridge slots
-* long items are automatically scrolled.
-* paths are showing the last part, so you can easily find the proper disk image (the disk number is often at the end of the filename)
-* file browser for media has quick-access options to special places (e.g. file pools for that media, and dir-as-disk for disk media slots) and open in the folder where you left it last time (very useful to swap disks between 1 and 2)
-* slot display shows also the MSX slot number
-* keyboard shortcuts to quickly go to the start of a selection list
-* when unknown ROMs are selected, you get a list of mappers to select (or AUTO to guess, which is the default selection)
-
 # Strong points Catapult has, which we might want to have
 [Wouter] AFAIK all is implemented.
 
