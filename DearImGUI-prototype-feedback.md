@@ -112,7 +112,6 @@
 [Wouter] AFAIK all is implemented.
 
 # Bugs, to be fixed
-* Missing error handling. E.g. for stuff like insert a non-working extension, a disk image without proper file permissions, ...
 
 # Useful, but not necessary for a first release
 * [David] Allow to open multiple debug windows of the same type.
@@ -159,6 +158,7 @@
     * [Wouter] Done. Also CDROM images.
 * [Manuel] Focus issue with console. One way to trigger: open the console with F10 then close the console by closing the window with the X-icon on the top right. Then no focus on the MSX will be retrieved until opening/closing console again.
   * [Manuel] One idea for focus: always focus on the MSX, unless you activated a GUI window (e.g. by clicking on it). But for the main menu bar, focus should be there when you hover it...
+* Missing error handling. E.g. for stuff like insert a non-working extension, a disk image without proper file permissions, ...
 
 # Features from OSD menu already implemented
 * supports adding/removing IPS patches for ROMs
