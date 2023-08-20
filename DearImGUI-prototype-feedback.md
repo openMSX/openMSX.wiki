@@ -1,20 +1,28 @@
 # Bugs, to be fixed
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
-* quick overview of all media slots and what's in them
-  * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
-* shows the current machine, as we're operating on that one (e.g. when changing media, extensions, pluggables etc.)
-* user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), etc.
-* contains a user friendly way to reassign the joystick mapping
-* access to specific toys (toggle_* scripts)
 * when selecting machines or extensions, a lot of info is immediately shown (while selecting) about the item so you know which one you want. This makes it very quick to find the right machine/extension. Most of this is added already (the meta-data), but the following are still missing: 
   * amount of RAM
   * amount of VRAM
   * VDP type
   * number of cartridge slots
+* quick overview of all media slots and what's in them
+  * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
+  * [Wouter] When hovering over the "Media > Disk Drive A" menu entry, a new sub-menu fold open and at the top this shows the currently inserted disk. Without any clicks, just moving the mouse down, you can see the same for the cartridge slots and the IO extensions. Isn't that sufficient? If not then please make a prototype/mock-up for how the media/extension stuff should be organized. 
+* shows the current machine, as we're operating on that one (e.g. when changing media, extensions, pluggables etc.)
+    * Current machine is shown at the top in the 'Select MSX Machine' (fold open the 'Current machine' tree-node to see all details). Isn't that sufficient? If not then please create a mock-up for how it should look.
+* user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), etc.
+    * [Wouter] Agreed. But please make an explicit enumeration for where this stuff can still be improved.
+* contains a user friendly way to reassign the joystick mapping
+    * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
+* access to specific toys (toggle_* scripts)
+    * [Wouter] Probably not difficult, but is this needed?
 * paths are showing the last part, so you can easily find the proper disk image (the disk number is often at the end of the filename)
+    * This was necessary in the OSD menu because it used a huge font. It's much less a problem in ImGui. If it still is a problem then please give specific examples.
 * slot display shows also the MSX slot number
+    * [Wouter] Can you make a suggestion for where to show the slot number in the current Gui?
 * when unknown ROMs are selected, you get a list of mappers to select (or AUTO to guess, which is the default selection)
+    * This is possible with the 'advanced' "Cartridge Slot X" window. Isn't auto-detect sufficient for the quick "Media > Cartridge Slot X > Select ROM file ..." menu entry?
 
 # Open
 * [Manuel] Suggest to make a default layout for the debugger widgets as was demonstrated by Wouter. That really looked good and useful. Or perhaps we can even have several presets, to get going quickly. So feature request: save/load window setups...
