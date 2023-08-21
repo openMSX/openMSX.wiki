@@ -60,7 +60,6 @@
     * mostly spoiled from other programs, but it would be nice if entering 100 or 0x64 or #64 would be allowed in the memory viewer. I'm even more spoiled and would like it if I could enter '2*12+0x8000' as address...
         * [Wouter] Good idea. And we do already follow this rule a bit, e.g. a breakpoint address can be entered as `0x5f`, `95` or `CHMOD` (when the appropriate symbol file is loaded). It would be good to give a list of locations where we don't yet do this.
 * Add support for missing symbol file formats (HiTech-C, asmsx, VASM).
-* Add support for translation of the GUI to other languages. E.g. Spanish or Japanese would probably be interesting for many users.
 * Add real VU-meters for audio chips (based on the actual sound output). Or even a scope-display. The GUI is fast enough for it.
 * [David] Small msx output in bigger window
     * Make it possible to have one big window (like entire desktop big), but keep the emulated MSX much smaller (like 320x240) in one of the corners. This will allow to have almost all debugger windows placed in the main window without having them as separate desktop windows. This is especially important for people (like me) who use an alternative desktop/window manager. My tilling window manager will place those windows on 'empty space' thus they tend to appear on different locations each time I launch openMSX depending on the placing and size of my other open windows. Also when moving openMSX to a different virtual desktop I have to hunt each and every one of those imGUI windows and move them one by one to the other virtual desktop.
@@ -101,6 +100,7 @@
 # Useful, but not necessary for a first release
 * [David] Allow to open multiple debug windows of the same type.
     * [Wouter] Already possible for the hex viewers, not yet for stuff like disassembly view, etc.
+* Add support for translation of the GUI to other languages. E.g. Spanish or Japanese would probably be interesting for many users.
 
 # Good ideas, but not easily implementable in (the current version of) Dear ImGui
 * all lists allow a quick select/search by pressing the first letter. E.g. if I press "P" the list scrolls to the first item that starts with "P".
