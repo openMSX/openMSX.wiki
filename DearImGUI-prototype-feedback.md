@@ -86,10 +86,6 @@
 # Strong points the OSD menu had, which we will not (or should not) recreate
 * long items are automatically scrolled.
     * Was a hack for the OSD infrastructure, would be weird in a 'real' GUI. If a long item isn't readable then point it out specifically, and then we can add scroll bars.
-* file browser for media has quick-access options to special places (e.g. file pools for that media, and dir-as-disk for disk media slots) and open in the folder where you left it last time (very useful to swap disks between 1 and 2)
-    * Solved in two different ways:
-        * The file dialog has an option to create bookmarks for directories (and name them). These are remembered over openMSX sessions. That's a more general solution.
-        * There's a sub-menu with recently used items. That's even easier to swap between disk 1 and 2.
 
 # Strong points Catapult has, which we might want to have
 [Wouter] AFAIK all is implemented.
@@ -159,6 +155,7 @@
 |shipspeed         |  2   |                                 | 0x4241   16961     'AB'|
 |inputstring       |  10  |                                 |           'big string' |
 * [Wouter] Implemented the above via the 'Watch expression' debug window. Not exactly the same as requested, but also more general.
+* File browser for media starts in the directory of that inserted media (if any).
 
 # Features from OSD menu already implemented
 * supports adding/removing IPS patches for ROMs
