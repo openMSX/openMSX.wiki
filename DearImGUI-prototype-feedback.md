@@ -12,8 +12,11 @@
 * shows the current machine, as we're operating on that one (e.g. when changing media, extensions, pluggables etc.)
     * Current machine is shown at the top in the 'Select MSX Machine' (fold open the 'Current machine' tree-node to see all details). Isn't that sufficient? If not then please create a mock-up for how it should look.
 * user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), etc.
-    * [Wouter] Agreed. But please make an explicit enumeration for where this stuff can still be improved.
-* contains a user friendly way to reassign the joystick mapping
+  * Contents of a cartridge slot is displayed by the human readable extension name (manufacturer name + type + name) or the human readable name from the softwaredb in case of ROM files
+  * In the machine list and extension list, we do not show the extension file names primarily, but the manufacturer name + type + name.
+  * In the ROM mapper list, show the ROM names (Konami with SCC instead of KonamiSCC), these can be queried (see OSD menu)
+  * In the info about the machines or extensions, don't show the XML keys or Tcl dict keys, but English (e.g. release_year must be Release year, see mapping in OSD-menu).
+* contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
     * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
 * access to specific toys (toggle_* scripts)
     * [Wouter] Probably not difficult, but is this needed?
