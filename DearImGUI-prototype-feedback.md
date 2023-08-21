@@ -25,9 +25,6 @@
     * This is possible with the 'advanced' "Cartridge Slot X" window. Isn't auto-detect sufficient for the quick "Media > Cartridge Slot X > Select ROM file ..." menu entry?
 
 # Open
-* [Manuel] Suggest to make a default layout for the debugger widgets as was demonstrated by Wouter. That really looked good and useful. Or perhaps we can even have several presets, to get going quickly. So feature request: save/load window setups...
-
-# Discussion
 * [Manuel] I had several issues to get focus back on the MSX input with the keyboard, especially when using the console. I had to reopen the console (first attempt on F10 didn't do anything, second attempt opened the console) and close it to get focus back on the MSX.
     * [Wouter] Can you elaborate? How did the the MSX loose focus? I assume it's because you were interacting with an ImGui widget, thus via the mouse. The normal way to give focus back to the MSX is to click in the MSX window.
       * [Manuel] One way is: open the console with F10 then close the console by closing the window with the X-icon on the top right.
@@ -36,21 +33,6 @@
       * [Manuel] we'll have to play with some options. One idea: always focus on the MSX, unless you activated a GUI window (e.g. by clicking on it). But for the main menu bar, focus should be there when you hover it...
 * [Manuel] I think by default, the disassembly view should follow the PC. That's what you normally want, right?
     * [Wouter] You mean the "right-click > Follow PC while running" option, right? The intention is indeed that at all 'relevant' moments (e.g. break, step, backward-step (when the bug below is fixed), ...) the disassembly view indeed scrolls to the PC. The option is only to constantly update the scroll position, also when the MSX is running. Personally I found a constantly scrolling disassembly view too distracting. I can of course close the view when I'm not actively using it. And I don't mind flipping the default, it's just not my personal preference. 
-* [Manuel] In the debugger the toolbar should just be attached to the disassembly view. That's where you expect it, I think. It's not so comfortable that you have to open it separately.
-    * [Wouter] I agree this is where you'd expect those buttons initially. Though I think we have to make a tradeoff here. I explicitly made it a separate widget for the following reasons:
-        * During a debugging session you typically need to see a lot of information.
-        * I don't have a 4k monitor. So screen-real-estate is scarce.
-        * Therefor I find it important to represent information in a compact way, and reducing unneeded clutter.
-    * [Wouter] Here's an [example image](https://user-images.githubusercontent.com/6695233/252324472-4307fcd3-4f1c-4d6d-add6-5ed5920af6de.png) of how I've arranged (one window of) my debugging session.
-        * I've docked many widgets into a single window. This way I can move and hide them all at once.
-        * I've hidden the widget titles. For beginners the titles are valuable, but once you're familiar with the UI, they only take up valuable space.
-        * I've hidden the 'X' and 'Y' CPU flags. Most often you're not interested in them.
-        * The disassembly view is the most important part of this window. Therefor I want to maximize the vertical space for that part.
-        * And to achieve this I've chosen to dock the debugger toolbar **next** to the disassembly view instead of **on top** of it.
-        * I can also imagine that more experienced users will prefer to use keyboard shortcuts (key bindings) instead of clicking in the toolbar. And then remove this widget altogether.
-          * [Manuel] this view looks very good. Can we make it default?
-    * [Wouter] I do understand the conflict of interest here. Beginner friendly vs flexible for advanced users. Maybe this tension can be solved via documentation.
-    * [Wouter] It **might** be possible to have some widgets pre-docked when you first start openMSX, but I'm not sure. I'd also like to postpone investigating this possibility (give it low priority).
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
     * I don't know what a good solution could be.
     * [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX".
@@ -125,6 +107,9 @@
     * [Wouter] I tried, but currently it's not easy to customize ImGui widgets with extra keyboard functionality. There is work being done (in upstream Dear ImGui) to improve this, but it seems it progressing slowly. This [issue](https://github.com/ocornut/imgui/issues/2637) talks about it.
     * The reason why this isn't part of the standard Dear ImGui ListBox/ComboBox is that those widgets don't need to contain (only) text (and also not necessarily sorted). So in general ImGui can't always know what keyboard input should do.
     * Some 3rd-party widgets, for example the FileDialog, **do** support this behavior. Including some 3rdparty [ComboBox widgets](https://github.com/ocornut/imgui/issues/1658), though these are highly specific, we need something more general. We could modify that code, but it's basically a re-implementation of the internal ImGui ComboBox. It makes heavy use of internal/private ImGui stuff, and thus may break when upgrading to a newer ImGui version. For now I prefer to not go in this direction.
+* Various items refer to a pre-defined layouts, for example for the debugger (pre-docking the debugger toolbar on the disassembly view etc). Here's an [example image](https://user-images.githubusercontent.com/6695233/252324472-4307fcd3-4f1c-4d6d-add6-5ed5920af6de.png).
+    * Technically this might be possible, though the main Dear ImGui developer advises against it. See [this thread](https://github.com/ocornut/imgui/issues/5778).
+    * Maybe we can instead solve this via examples and documentation. Maybe even a screen-capture-video of how to construct the layout in the previous example image (and ideally more than one example, to show that people can really customize the layout for their specific use case).
 
 # Fixed or done.
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
