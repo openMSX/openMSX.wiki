@@ -61,9 +61,6 @@
         * [Wouter] Good idea. And we do already follow this rule a bit, e.g. a breakpoint address can be entered as `0x5f`, `95` or `CHMOD` (when the appropriate symbol file is loaded). It would be good to give a list of locations where we don't yet do this.
 * Add support for missing symbol file formats (HiTech-C, asmsx, VASM).
 * Add real VU-meters for audio chips (based on the actual sound output). Or even a scope-display. The GUI is fast enough for it.
-* [David] Small msx output in bigger window
-    * Make it possible to have one big window (like entire desktop big), but keep the emulated MSX much smaller (like 320x240) in one of the corners. This will allow to have almost all debugger windows placed in the main window without having them as separate desktop windows. This is especially important for people (like me) who use an alternative desktop/window manager. My tilling window manager will place those windows on 'empty space' thus they tend to appear on different locations each time I launch openMSX depending on the placing and size of my other open windows. Also when moving openMSX to a different virtual desktop I have to hunt each and every one of those imGUI windows and move them one by one to the other virtual desktop.
-    * Partially solved already: Currently you can undock the main menu bar, and expand it's size and then dock all debugger windows in it, this way you will end up two windows: the emulated MSX and then all debugger stuff in the menu-bar window.
 * [David] debugger sessions are missing. 
     * Currently using the debugger requires a large amount of setup each time I launch openMSX
         1. Load the symbol file
