@@ -74,6 +74,20 @@
 * [David] Symbols depending on current memory layout/slot selection/active rompage in cartridge. I'm currently working on a bigger project, and several routines have the same address but in different rompages, having the correct symbol name would be nice. At the moment if multiple symbols have the same value you're never sure if you see the correct name. Of course, if there are multiple rompages that have routines at the same address, you are never sure if you display the correct label especially if you have some interslot call routines (Remember the MSX BIOS :RST #30,DB destslot,DW destaddress). But otherwise when stepping through your code that you are debugging using the symbolnames with regards to the current slotlayout should be "close enough".
 * [David] Extra wizard for most common breakpoint conditions. Now you can enter any TCL string, but even a simply dropdown list with some common expressions that you can alter would be nice, stuff like "[reg A] == 0" and the other examples currently in the manual.
 * [David] Some compilers can create not only a symbol file but a file that contains both input source and the addresses + bytes code generated. Use this as input for the disassembler would make debugging much eassier since this file will include the correct labels, the comments etc etc. Only problem is that one address can run over multiple ascii lines..
+* Add tools to the menu:
+  * Video recording tool
+  * Audio recording tool (channel recorder)
+  * (Partial) disk manipulator GUI, e.g. to import files, save as dsk, create empty disk image, etc.
+  * TAS tools (see TAS mode)
+  * Screen shot
+  * slot map
+  * iomap
+  * Trainer
+* Add special settings:
+  * file pools
+  * PSG profile
+* Explicit save/load settings?
+
 
 
 # Tweaking
@@ -81,17 +95,19 @@
     * From one session to the next, 'Dear ImGui' is very good in remembering the size, position, docking, ... status of the different windows. Or the width of the columns in a table, etc. This is a very nice feature.
     * Though a disadvantage is that, when you're still developing a new window, so changing the layout, adding new sub-widgets etc, you're typically not testing against the initial state but against the previous saved state.
     * From time to time we should delete our 'imgui.ini' file and tweak the initial parameters of the windows.
-* [Manuel] make the display user friendly:
-  * in the machine list (and later for extensions as well), do not show the XML names, but show the names using the metadata. See the machine selection in the OSD menu
-  * do not simply show the tag names in the meta-data display (like "release_year") but actual English text. Please see the OSD menu meta data display.
-  * do not show the console setting names in the settings, but show English short phrases instead. 
 
 # Strong points the OSD menu had, which we will not (or should not) recreate
 * long items are automatically scrolled.
     * Was a hack for the OSD infrastructure, would be weird in a 'real' GUI. If a long item isn't readable then point it out specifically, and then we can add scroll bars.
 
-# Strong points Catapult has, which we might want to have
-[Wouter] AFAIK all is implemented.
+# Features Catapult has, which we might want to have
+* FPS indicator in status bar
+* power button
+* Ren-Sha Turbo control
+* Setting of printer log file
+* MIDI in and out setting (including input and log files, but I guess that is not too useful)
+* Sample in setting (including input file)
+* Show overview which machines are working and which are not
 
 # Useful, but not necessary for a first release
 * [David] Allow to open multiple debug windows of the same type.
