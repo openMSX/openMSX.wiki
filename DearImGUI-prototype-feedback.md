@@ -28,21 +28,12 @@
     * This is possible with the 'advanced' "Cartridge Slot X" window. Isn't auto-detect sufficient for the quick "Media > Cartridge Slot X > Select ROM file ..." menu entry?
 
 # Open
-* [Manuel] I had several issues to get focus back on the MSX input with the keyboard, especially when using the console. I had to reopen the console (first attempt on F10 didn't do anything, second attempt opened the console) and close it to get focus back on the MSX.
-    * [Wouter] Can you elaborate? How did the the MSX loose focus? I assume it's because you were interacting with an ImGui widget, thus via the mouse. The normal way to give focus back to the MSX is to click in the MSX window.
-      * [Manuel] One way is: open the console with F10 then close the console by closing the window with the X-icon on the top right.
-    * [Wouter] Alternatively we give focus back to the MSX when the console widget is closed (so typically by pressing F10 once or twice). The use case I had in mind here was to be compatible with the interaction use-cases of older openMSX versions: you're playing an MSX game, you open the console (e.g. to insert a different disk), you close the console, and then you expect the MSX to regain focus.
-    * [Wouter] Can you make a suggestion for how we can improve the focus?
-      * [Manuel] we'll have to play with some options. One idea: always focus on the MSX, unless you activated a GUI window (e.g. by clicking on it). But for the main menu bar, focus should be there when you hover it...
-* [Manuel] I think by default, the disassembly view should follow the PC. That's what you normally want, right?
-    * [Wouter] You mean the "right-click > Follow PC while running" option, right? The intention is indeed that at all 'relevant' moments (e.g. break, step, backward-step (when the bug below is fixed), ...) the disassembly view indeed scrolls to the PC. The option is only to constantly update the scroll position, also when the MSX is running. Personally I found a constantly scrolling disassembly view too distracting. I can of course close the view when I'm not actively using it. And I don't mind flipping the default, it's just not my personal preference. 
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
     * I don't know what a good solution could be.
     * [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX".
 
 # Missing features, ideas
 * Dir-as-disk is missing in the Media -> drives menu.
-* Cassette player GUI: show cassette status and controls, like we do in the PyQt Catapult. That looks really neat.
 * Add all settings/features that are also present in the old Catapult, which are still relevant:
   * CPU frequency tweaking/display
   * FPS display
@@ -108,6 +99,14 @@
 * MIDI in and out setting (including input and log files, but I guess that is not too useful)
 * Sample in setting (including input file)
 * Show overview which machines are working and which are not
+* Z80/R800 speed setting
+
+# Features the PyQt Catapult has, which we might want to have
+* Tape deck controls with time counter (current/length).
+* Z80/R800 speed setting
+* Disk manipulator GUI
+* Cheat finder GUI
+* Trainer selection GUI
 
 # Useful, but not necessary for a first release
 * [David] Allow to open multiple debug windows of the same type.
@@ -175,6 +174,14 @@
 |inputstring       |  10  |                                 |           'big string' |
 * [Wouter] Implemented the above via the 'Watch expression' debug window. Not exactly the same as requested, but also more general.
 * File browser for media starts in the directory of that inserted media (if any).
+* [Manuel] I had several issues to get focus back on the MSX input with the keyboard, especially when using the console. I had to reopen the console (first attempt on F10 didn't do anything, second attempt opened the console) and close it to get focus back on the MSX.
+    * [Wouter] Can you elaborate? How did the the MSX loose focus? I assume it's because you were interacting with an ImGui widget, thus via the mouse. The normal way to give focus back to the MSX is to click in the MSX window.
+      * [Manuel] One way is: open the console with F10 then close the console by closing the window with the X-icon on the top right.
+    * [Wouter] Alternatively we give focus back to the MSX when the console widget is closed (so typically by pressing F10 once or twice). The use case I had in mind here was to be compatible with the interaction use-cases of older openMSX versions: you're playing an MSX game, you open the console (e.g. to insert a different disk), you close the console, and then you expect the MSX to regain focus.
+    * [Wouter] Can you make a suggestion for how we can improve the focus?
+      * [Manuel] we'll have to play with some options. One idea: always focus on the MSX, unless you activated a GUI window (e.g. by clicking on it). But for the main menu bar, focus should be there when you hover it...
+* [Manuel] I think by default, the disassembly view should follow the PC. That's what you normally want, right?
+    * [Wouter] You mean the "right-click > Follow PC while running" option, right? The intention is indeed that at all 'relevant' moments (e.g. break, step, backward-step (when the bug below is fixed), ...) the disassembly view indeed scrolls to the PC. The option is only to constantly update the scroll position, also when the MSX is running. Personally I found a constantly scrolling disassembly view too distracting. I can of course close the view when I'm not actively using it. And I don't mind flipping the default, it's just not my personal preference. 
 
 # Features from OSD menu already implemented
 * supports adding/removing IPS patches for ROMs
