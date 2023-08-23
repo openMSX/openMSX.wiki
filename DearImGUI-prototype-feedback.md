@@ -1,4 +1,5 @@
 # Bugs, to be fixed
+* When selecting an extension in the "Cartridge Slot X" window, the extension name is shown twice near the top of the window.
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * when selecting machines or extensions, a lot of info is immediately shown (while selecting) about the item so you know which one you want. This makes it very quick to find the right machine/extension. Most of this is added already (the meta-data), but the following are still missing: 
@@ -9,23 +10,20 @@
 * quick overview of all media slots and what's in them
   * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
   * [Wouter] When hovering over the "Media > Disk Drive A" menu entry, a new sub-menu fold open and at the top this shows the currently inserted disk. Without any clicks, just moving the mouse down, you can see the same for the cartridge slots and the IO extensions. Isn't that sufficient? If not then please make a prototype/mock-up for how the media/extension stuff should be organized. 
-* shows the current machine, as we're operating on that one (e.g. when changing media, extensions, pluggables etc.)
-    * Current machine is shown at the top in the 'Select MSX Machine' (fold open the 'Current machine' tree-node to see all details). Isn't that sufficient? If not then please create a mock-up for how it should look.
 * user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), etc.
   * Contents of a cartridge slot is displayed by the human readable extension name (manufacturer name + type + name) or the human readable name from the softwaredb in case of ROM files
   * In the machine list and extension list, we do not show the extension file names primarily, but the manufacturer name + type + name.
-  * In the ROM mapper list, show the ROM names (Konami with SCC instead of KonamiSCC), these can be queried (see OSD menu)
   * In the info about the machines or extensions, don't show the XML keys or Tcl dict keys, but English (e.g. release_year must be Release year, see mapping in OSD-menu).
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
     * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
+    * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
 * access to specific toys (toggle_* scripts)
-    * [Wouter] Probably not difficult, but is this needed?
-* paths are showing the last part, so you can easily find the proper disk image (the disk number is often at the end of the filename)
-    * This was necessary in the OSD menu because it used a huge font. It's much less a problem in ImGui. If it still is a problem then please give specific examples.
+  * Suggest to add them to a Tools menu entry (either reimplemented in DearImGui or the Tcl version): toggle_fps, toggle_frame_counter/toggle_lag_counter (or TAS mdoe switch), toggle_sprite_locator (or perhaps add to debugger, if not already there?), toggle_vu_meters (but I'd really like to reimplement that properly in Dear ImGUI with actual sound output data) and perhaps move some non-settings from Settings->Misc like OSD keyboard and perhaps the audio channel recorder (looks strange under sound settings).
+* paths are showing the last part, so you can easily find the proper disk image (the disk number is often at the end of the filename). You don't want to resize GUI windows because you can only read the first part of a path... which is the least descriptive.
 * slot display shows also the MSX slot number
     * [Wouter] Can you make a suggestion for where to show the slot number in the current Gui?
 * when unknown ROMs are selected, you get a list of mappers to select (or AUTO to guess, which is the default selection)
-    * This is possible with the 'advanced' "Cartridge Slot X" window. Isn't auto-detect sufficient for the quick "Media > Cartridge Slot X > Select ROM file ..." menu entry?
+* Dir-as-disk support (now missing in the Media -> drives menu)
 
 # Open
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
@@ -33,10 +31,8 @@
     * [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX".
 
 # Missing features, ideas
-* Dir-as-disk is missing in the Media -> drives menu.
-* Add all settings/features that are also present in the old Catapult, which are still relevant:
-  * CPU frequency tweaking/display
-  * FPS display
+* Change order of media to what is available on most machines: cartridge slots, tape deck, disk drives, hard drives, laserdisc
+* Add all settings/features that are also present in the old and less old (PyQt) Catapult, which are still relevant, see lists elsewhere
 * Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
 * Help menu
     * I had a wild idea to convert our manuals to markdown and then show them in openMSX itself. Unfortunately the 'ImGuiMarkdown' widget I'm currently using is not yet advanced enough for that use case (e.g. links to different sections in the same document aren't supported). We could extend that, but it's probably not the most efficient use of our time. Linking to the existing HTML pages is good enough (external links are already supported, they start the systems default HTML viewer).
@@ -65,10 +61,10 @@
 * [David] Symbols depending on current memory layout/slot selection/active rompage in cartridge. I'm currently working on a bigger project, and several routines have the same address but in different rompages, having the correct symbol name would be nice. At the moment if multiple symbols have the same value you're never sure if you see the correct name. Of course, if there are multiple rompages that have routines at the same address, you are never sure if you display the correct label especially if you have some interslot call routines (Remember the MSX BIOS :RST #30,DB destslot,DW destaddress). But otherwise when stepping through your code that you are debugging using the symbolnames with regards to the current slotlayout should be "close enough".
 * [David] Extra wizard for most common breakpoint conditions. Now you can enter any TCL string, but even a simply dropdown list with some common expressions that you can alter would be nice, stuff like "[reg A] == 0" and the other examples currently in the manual.
 * [David] Some compilers can create not only a symbol file but a file that contains both input source and the addresses + bytes code generated. Use this as input for the disassembler would make debugging much eassier since this file will include the correct labels, the comments etc etc. Only problem is that one address can run over multiple ascii lines..
-* Add tools to the menu:
+* Add (more) tools to the menu:
   * Video recording tool
   * Audio recording tool (channel recorder)
-  * (Partial) disk manipulator GUI, e.g. to import files, save as dsk, create empty disk image, etc.
+  * (Partial) disk manipulator GUI, e.g. to import files, save as dsk, create empty disk image, etc. - as already present in the PyQt Catapult
   * TAS tools (see TAS mode)
   * Screen shot
   * slot map
@@ -79,8 +75,6 @@
   * PSG profile
 * Explicit save/load settings?
 
-
-
 # Tweaking
 * Tweak initial size, position of the windows:
     * From one session to the next, 'Dear ImGui' is very good in remembering the size, position, docking, ... status of the different windows. Or the width of the columns in a table, etc. This is a very nice feature.
@@ -90,8 +84,11 @@
 # Strong points the OSD menu had, which we will not (or should not) recreate
 * long items are automatically scrolled.
     * Was a hack for the OSD infrastructure, would be weird in a 'real' GUI. If a long item isn't readable then point it out specifically, and then we can add scroll bars.
+* shows the current machine, as we're operating on that one (e.g. when changing media, extensions, pluggables etc.)
+    * Current machine is shown at the top in the 'Select MSX Machine' (fold open the 'Current machine' tree-node to see all details). Isn't that sufficient? If not then please create a mock-up for how it should look.
+      * The only viable solution I see is to put all machine-specific stuff under a single top-level 'machine' menu, containing Media and Connectors (at least). But that's probably going to hinder very common use cases elsewhere. I guess we should skip this.
 
-# Features Catapult has, which we might want to have
+# Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
 * power button
 * Ren-Sha Turbo control
@@ -99,9 +96,9 @@
 * MIDI in and out setting (including input and log files, but I guess that is not too useful)
 * Sample in setting (including input file)
 * Show overview which machines are working and which are not
-* Z80/R800 speed setting
+* Z80/R800 CPU frequency setting
 
-# Features the PyQt Catapult has, which we might want to have
+# Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
 * Tape deck controls with time counter (current/length).
 * Z80/R800 speed setting
 * Disk manipulator GUI
@@ -121,6 +118,7 @@
 * Various items refer to a pre-defined layouts, for example for the debugger (pre-docking the debugger toolbar on the disassembly view etc). Here's an [example image](https://user-images.githubusercontent.com/6695233/252324472-4307fcd3-4f1c-4d6d-add6-5ed5920af6de.png).
     * Technically this might be possible, though the main Dear ImGui developer advises against it. See [this thread](https://github.com/ocornut/imgui/issues/5778).
     * Maybe we can instead solve this via examples and documentation. Maybe even a screen-capture-video of how to construct the layout in the previous example image (and ideally more than one example, to show that people can really customize the layout for their specific use case).
+      * I don't think this is very easy to set up for most users... Can we help them better? E.g. by some default setups that can be loaded?
 
 # Fixed or done.
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
