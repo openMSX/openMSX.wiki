@@ -75,6 +75,7 @@
   * file pools
   * PSG profile
 * Explicit save/load settings?
+* (As requested by some users): allow users to add a button in a custom buttons panel, define its label and color and a Tcl/console command that must be executed when clicked.
 
 # Tweaking
 * Tweak initial size, position of the windows:
