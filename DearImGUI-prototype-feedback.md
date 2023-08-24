@@ -95,7 +95,6 @@
 * Setting of printer log file
 * MIDI in and out setting (including input and log files, but I guess that is not too useful)
 * Sample in setting (including input file)
-* Show overview which machines are working and which are not
 * Z80/R800 CPU frequency setting
 
 # Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
