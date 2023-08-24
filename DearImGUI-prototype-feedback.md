@@ -7,6 +7,7 @@
   * amount of VRAM
   * VDP type
   * number of cartridge slots
+  * for extensions, it isn't show yet whether it's working or not (for machines it is) - with the possible error
 * quick overview of all media slots and what's in them
   * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
   * [Wouter] When hovering over the "Media > Disk Drive A" menu entry, a new sub-menu fold open and at the top this shows the currently inserted disk. Without any clicks, just moving the mouse down, you can see the same for the cartridge slots and the IO extensions. Isn't that sufficient? If not then please make a prototype/mock-up for how the media/extension stuff should be organized. 
