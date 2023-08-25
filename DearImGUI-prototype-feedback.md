@@ -1,5 +1,4 @@
 # Bugs, to be fixed
-* When selecting an extension in the "Cartridge Slot X" window, the extension name is shown twice near the top of the window.
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * when selecting machines or extensions, a lot of info is immediately shown (while selecting) about the item so you know which one you want. This makes it very quick to find the right machine/extension. Most of this is added already (the meta-data), but the following are still missing: 
@@ -181,6 +180,7 @@
       * [Manuel] we'll have to play with some options. One idea: always focus on the MSX, unless you activated a GUI window (e.g. by clicking on it). But for the main menu bar, focus should be there when you hover it...
 * [Manuel] I think by default, the disassembly view should follow the PC. That's what you normally want, right?
     * [Wouter] You mean the "right-click > Follow PC while running" option, right? The intention is indeed that at all 'relevant' moments (e.g. break, step, backward-step (when the bug below is fixed), ...) the disassembly view indeed scrolls to the PC. The option is only to constantly update the scroll position, also when the MSX is running. Personally I found a constantly scrolling disassembly view too distracting. I can of course close the view when I'm not actively using it. And I don't mind flipping the default, it's just not my personal preference. 
+* When selecting an extension in the "Cartridge Slot X" window, the extension name is shown twice near the top of the window.
 
 # Features from OSD menu already implemented
 * supports adding/removing IPS patches for ROMs
