@@ -1,12 +1,7 @@
 # Bugs, to be fixed
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
-* when selecting machines or extensions, a lot of info is immediately shown (while selecting) about the item so you know which one you want. This makes it very quick to find the right machine/extension. Most of this is added already (the meta-data), but the following are still missing: 
-  * amount of RAM
-  * amount of VRAM
-  * VDP type
-  * number of cartridge slots
-  * for extensions, it isn't show yet whether it's working or not (for machines it is) - with the possible error
+* for extensions, it isn't show yet whether it's working or not (for machines it is) - with the possible error
 * quick overview of all media slots and what's in them
   * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
   * [Wouter] When hovering over the "Media > Disk Drive A" menu entry, a new sub-menu fold open and at the top this shows the currently inserted disk. Without any clicks, just moving the mouse down, you can see the same for the cartridge slots and the IO extensions. Isn't that sufficient? If not then please make a prototype/mock-up for how the media/extension stuff should be organized. 
@@ -181,6 +176,11 @@
 * [Manuel] I think by default, the disassembly view should follow the PC. That's what you normally want, right?
     * [Wouter] You mean the "right-click > Follow PC while running" option, right? The intention is indeed that at all 'relevant' moments (e.g. break, step, backward-step (when the bug below is fixed), ...) the disassembly view indeed scrolls to the PC. The option is only to constantly update the scroll position, also when the MSX is running. Personally I found a constantly scrolling disassembly view too distracting. I can of course close the view when I'm not actively using it. And I don't mind flipping the default, it's just not my personal preference. 
 * When selecting an extension in the "Cartridge Slot X" window, the extension name is shown twice near the top of the window.
+* when selecting machines or extensions, a lot of info is immediately shown (while selecting) about the item so you know which one you want. This makes it very quick to find the right machine/extension. Most of this is added already (the meta-data), but the following are still missing: 
+  * amount of RAM
+  * amount of VRAM
+  * VDP type
+  * number of cartridge slots
 
 # Features from OSD menu already implemented
 * supports adding/removing IPS patches for ROMs
