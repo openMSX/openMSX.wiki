@@ -75,13 +75,6 @@
     * Though a disadvantage is that, when you're still developing a new window, so changing the layout, adding new sub-widgets etc, you're typically not testing against the initial state but against the previous saved state.
     * From time to time we should delete our 'imgui.ini' file and tweak the initial parameters of the windows.
 
-# Strong points the OSD menu had, which we will not (or should not) recreate
-* long items are automatically scrolled.
-    * Was a hack for the OSD infrastructure, would be weird in a 'real' GUI. If a long item isn't readable then point it out specifically, and then we can add scroll bars.
-* shows the current machine, as we're operating on that one (e.g. when changing media, extensions, pluggables etc.)
-    * Current machine is shown at the top in the 'Select MSX Machine' (fold open the 'Current machine' tree-node to see all details). Isn't that sufficient? If not then please create a mock-up for how it should look.
-      * The only viable solution I see is to put all machine-specific stuff under a single top-level 'machine' menu, containing Media and Connectors (at least). But that's probably going to hinder very common use cases elsewhere. I guess we should skip this.
-
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
 * power button
@@ -113,6 +106,13 @@
     * Technically this might be possible, though the main Dear ImGui developer advises against it. See [this thread](https://github.com/ocornut/imgui/issues/5778).
     * Maybe we can instead solve this via examples and documentation. Maybe even a screen-capture-video of how to construct the layout in the previous example image (and ideally more than one example, to show that people can really customize the layout for their specific use case).
       * I don't think this is very easy to set up for most users... Can we help them better? E.g. by some default setups that can be loaded?
+
+# Strong points the OSD menu had, which we will not (or should not) recreate
+* long items are automatically scrolled.
+    * Was a hack for the OSD infrastructure, would be weird in a 'real' GUI. If a long item isn't readable then point it out specifically, and then we can add scroll bars.
+* shows the current machine, as we're operating on that one (e.g. when changing media, extensions, pluggables etc.)
+    * Current machine is shown at the top in the 'Select MSX Machine' (fold open the 'Current machine' tree-node to see all details). Isn't that sufficient? If not then please create a mock-up for how it should look.
+      * The only viable solution I see is to put all machine-specific stuff under a single top-level 'machine' menu, containing Media and Connectors (at least). But that's probably going to hinder very common use cases elsewhere. I guess we should skip this.
 
 # Fixed or done.
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
