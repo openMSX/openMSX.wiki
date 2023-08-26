@@ -24,6 +24,7 @@
 
 # Missing features, ideas
 * Change order of media to what is available on most machines: cartridge slots, tape deck, disk drives, hard drives, laserdisc
+    * Feel free to change the order. But instead of order-of-availability, shouldn't we order them according to most-likely-to-be-needed. I mean so that the most frequently used items are more likely near the top.
 * Add all settings/features that are also present in the old and less old (PyQt) Catapult, which are still relevant, see lists elsewhere
 * Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
 * Help menu
