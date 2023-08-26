@@ -1,7 +1,6 @@
 # Bugs, to be fixed
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
-* for extensions, it isn't show yet whether it's working or not (for machines it is) - with the possible error
 * quick overview of all media slots and what's in them
   * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
   * [Wouter] When hovering over the "Media > Disk Drive A" menu entry, a new sub-menu fold open and at the top this shows the currently inserted disk. Without any clicks, just moving the mouse down, you can see the same for the cartridge slots and the IO extensions. Isn't that sufficient? If not then please make a prototype/mock-up for how the media/extension stuff should be organized. 
@@ -92,6 +91,7 @@
 * MIDI in and out setting (including input and log files, but I guess that is not too useful)
 * Sample in setting (including input file)
 * Z80/R800 CPU frequency setting
+* for extensions, it isn't show yet whether it's working or not (for machines it is) - with the possible error
 
 # Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
 * Tape deck controls with time counter (current/length).
