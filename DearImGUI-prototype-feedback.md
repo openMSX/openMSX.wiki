@@ -11,8 +11,6 @@
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
     * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
     * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
-* access to specific toys (toggle_* scripts)
-  * Suggest to add them to a Tools menu entry (either reimplemented in DearImGui or the Tcl version): toggle_fps, toggle_frame_counter/toggle_lag_counter (or TAS mdoe switch), toggle_sprite_locator (or perhaps add to debugger, if not already there?), toggle_vu_meters (but I'd really like to reimplement that properly in Dear ImGUI with actual sound output data) and perhaps move some non-settings from Settings->Misc like OSD keyboard and perhaps the audio channel recorder (looks strange under sound settings).
 * paths are showing the last part, so you can easily find the proper disk image (the disk number is often at the end of the filename). You don't want to resize GUI windows because you can only read the first part of a path... which is the least descriptive.
 * slot display shows also the MSX slot number
     * [Wouter] Can you make a suggestion for where to show the slot number in the current Gui?
@@ -69,6 +67,7 @@
   * PSG profile
 * Explicit save/load settings?
 * (As requested by some users): allow users to add a button in a custom buttons panel, define its label and color and a Tcl/console command that must be executed when clicked.
+* Re-implement some of the 'toggle_*' Tcl scripts in ImGui.
 
 # Tweaking
 * Tweak initial size, position of the windows:
@@ -181,10 +180,8 @@
   * amount of VRAM
   * VDP type
   * number of cartridge slots
-
-# Features from OSD menu already implemented
+* access to specific toys (toggle_* scripts)
 * supports adding/removing IPS patches for ROMs
 * save states with preview
 * quick access to reset button
 * keyboard shortcuts to quickly go to the start of a selection list
-    * [Wouter] The HOME and END keys work as expected. But I expect most people will use the mouse to drag the scrollbar to the top/bottom.
