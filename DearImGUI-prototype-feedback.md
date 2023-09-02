@@ -3,6 +3,7 @@
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * quick overview of all media slots and what's in them
   * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
+  * idea: show in the Media menu also the content of the slots (that drop down list already gives a good overview...) - with limited length to prevent a huge menu item.
 * user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), etc.
   * Contents of a cartridge slot is displayed by the human readable extension name (manufacturer name + type + name) or the human readable name from the softwaredb in case of ROM files
   * In the machine list and extension list, we do not show the extension file names primarily, but the manufacturer name + type + name.
