@@ -11,7 +11,6 @@
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
     * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
     * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
-* paths are showing the last part, so you can easily find the proper disk image (the disk number is often at the end of the filename). You don't want to resize GUI windows because you can only read the first part of a path... which is the least descriptive.
 * when unknown ROMs are selected, you get a list of mappers to select (or AUTO to guess, which is the default selection)
 
 # Open
@@ -181,3 +180,5 @@
     * The breakpoints that I enter use the symbols from the symbol file, when saving the breakpoints these names should be used, since after a recompile from the program I'm testing these labels could have new addresses.
 * Dir-as-disk support (now missing in the Media -> drives menu)
 * slot display shows also the MSX slot number
+* paths are showing the last part, so you can easily find the proper disk image (the disk number is often at the end of the filename). You don't want to resize GUI windows because you can only read the first part of a path... which is the least descriptive.
+    * [Wouter] Implemented for path for rom and disk images. Let me know if there are more places where this should be applied.
