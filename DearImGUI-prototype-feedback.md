@@ -12,6 +12,7 @@
     * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
     * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
 * when unknown ROMs are selected, you get a list of mappers to select (or AUTO to guess, which is the default selection)
+* when an inserted ROM is not in the softwaredb, at least show also its used (detected or forced) mapper type (besides the file name). OSD-menu also showed "Status: unknown" (as we had a status field anyway).
 
 # Open
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
