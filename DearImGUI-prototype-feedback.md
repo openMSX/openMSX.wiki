@@ -13,6 +13,7 @@
     * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
 * when unknown ROMs are selected, you get a list of mappers to select (or AUTO to guess, which is the default selection)
 * when an inserted ROM is not in the softwaredb, at least show also its used (detected or forced) mapper type (besides the file name). OSD-menu also showed "Status: unknown" (as we had a status field anyway).
+* auto-reset when inserting a ROM (you always need a reset to start it). But it might be a good idea to make a setting (only used in GUI) for this for some specific cases (e.g. you want to 'live' insert an SCC cart in slot 2).
 
 # Open
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
