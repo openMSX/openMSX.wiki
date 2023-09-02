@@ -21,8 +21,6 @@
     * [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX".
 
 # Missing features, ideas
-* Change order of media to what is available on most machines: cartridge slots, tape deck, disk drives, hard drives, laserdisc
-    * Feel free to change the order. But instead of order-of-availability, shouldn't we order them according to most-likely-to-be-needed. I mean so that the most frequently used items are more likely near the top.
 * Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
 * Help menu
     * I had a wild idea to convert our manuals to markdown and then show them in openMSX itself. Unfortunately the 'ImGuiMarkdown' widget I'm currently using is not yet advanced enough for that use case (e.g. links to different sections in the same document aren't supported). We could extend that, but it's probably not the most efficient use of our time. Linking to the existing HTML pages is good enough (external links are already supported, they start the systems default HTML viewer).
@@ -184,3 +182,6 @@
 * slot display shows also the MSX slot number
 * paths are showing the last part, so you can easily find the proper disk image (the disk number is often at the end of the filename). You don't want to resize GUI windows because you can only read the first part of a path... which is the least descriptive.
     * [Wouter] Implemented for path for rom and disk images. Let me know if there are more places where this should be applied.
+* Change order of media to what is available on most machines: cartridge slots, tape deck, disk drives, hard drives, laserdisc
+    * Feel free to change the order. But instead of order-of-availability, shouldn't we order them according to most-likely-to-be-needed. I mean so that the most frequently used items are more likely near the top.
+    * [Manuel] Mostly agreed, so I made a compromise: carts, extensions, disks, tapes and keep the rest as it was.
