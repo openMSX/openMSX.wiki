@@ -15,7 +15,6 @@
 * slot display shows also the MSX slot number
     * [Wouter] Can you make a suggestion for where to show the slot number in the current Gui?
 * when unknown ROMs are selected, you get a list of mappers to select (or AUTO to guess, which is the default selection)
-* Dir-as-disk support (now missing in the Media -> drives menu)
 
 # Open
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
@@ -182,3 +181,4 @@
         3. Have the memory viewer set to the correct address
     * It would be nice if the debugger would save the used symbol files and reload them automatically when openMSX is launched. Specifying them on the CLI could be a sufficient first step for me. Now I created a softlink called 'aaaa.asm' to my sym file just to open it faster in the filebrowser...
     * The breakpoints that I enter use the symbols from the symbol file, when saving the breakpoints these names should be used, since after a recompile from the program I'm testing these labels could have new addresses.
+* Dir-as-disk support (now missing in the Media -> drives menu)
