@@ -9,6 +9,7 @@
   * Contents of a cartridge slot is displayed by the human readable extension name (manufacturer name + type + name) or the human readable name from the softwaredb in case of ROM files
   * In the machine list and extension list, we do not show the extension file names primarily, but the manufacturer name + type + name.
   * In the info about the machines or extensions, don't show the XML keys or Tcl dict keys, but English (e.g. release_year must be Release year, see mapping in OSD-menu).
+  * In the content preview tooltip of the Cartridge Slots, show the softwaredb name if available instead of the filename.
   * The different monitor type options are shown human readable (so not with the underscores etc.)
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
     * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
