@@ -19,6 +19,23 @@
 * auto-reset when inserting a ROM (you always need a reset to start it). But it might be a good idea to make a setting (only used in GUI) for this for some specific cases (e.g. you want to 'live' insert an SCC cart in slot 2).
 * user-friendly (descriptive) preset settings for horizontal_stretch. This is enough for most users... if it's on another value, we can display "Custom: 123". Although this may be tricky to implement in the GUI if you also want the user to be able to tweak it freely.
 
+# Features Catapult has, which we might want to have (and are not implemented yet?)
+* FPS indicator in status bar
+* power button
+* Ren-Sha Turbo control
+* Setting of printer log file
+* MIDI in and out setting (including input and log files, but I guess that is not too useful)
+* Sample in setting (including input file)
+* Z80/R800 CPU frequency setting
+* for extensions, it isn't show yet whether it's working or not (for machines it is) - with the possible error
+
+# Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
+* Tape deck controls with time counter (current/length).
+* Z80/R800 speed setting
+* Disk manipulator GUI
+* Cheat finder GUI
+* Trainer selection GUI
+
 # Open
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
     * I don't know what a good solution could be.
@@ -63,23 +80,6 @@
     * From one session to the next, 'Dear ImGui' is very good in remembering the size, position, docking, ... status of the different windows. Or the width of the columns in a table, etc. This is a very nice feature.
     * Though a disadvantage is that, when you're still developing a new window, so changing the layout, adding new sub-widgets etc, you're typically not testing against the initial state but against the previous saved state.
     * From time to time we should delete our 'imgui.ini' file and tweak the initial parameters of the windows.
-
-# Features Catapult has, which we might want to have (and are not implemented yet?)
-* FPS indicator in status bar
-* power button
-* Ren-Sha Turbo control
-* Setting of printer log file
-* MIDI in and out setting (including input and log files, but I guess that is not too useful)
-* Sample in setting (including input file)
-* Z80/R800 CPU frequency setting
-* for extensions, it isn't show yet whether it's working or not (for machines it is) - with the possible error
-
-# Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
-* Tape deck controls with time counter (current/length).
-* Z80/R800 speed setting
-* Disk manipulator GUI
-* Cheat finder GUI
-* Trainer selection GUI
 
 # Useful, but not necessary for a first release
 * [David] Allow to open multiple debug windows of the same type.
