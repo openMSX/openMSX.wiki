@@ -72,6 +72,7 @@
 * Explicit save/load settings?
 * (As requested by some users): allow users to add a button in a custom buttons panel, define its label and color and a Tcl/console command that must be executed when clicked.
 * Re-implement some of the 'toggle_*' Tcl scripts in ImGui.
+    * [Wouter] Please replace this item with a specific list of toggle_* scripts.
 
 # Tweaking
 * Tweak initial size, position of the windows:
