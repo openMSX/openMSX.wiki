@@ -4,20 +4,22 @@
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * quick overview of all media slots and what's in them
   * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
-  * idea: show in the Media menu also the content of the slots (that drop down list already gives a good overview...) - with limited length to prevent a huge menu item.
+  * idea: show in the Media menu also the content of the slots (that drop down list already gives a good overview...) - with limited length to prevent a huge menu item. I mean: just add the currently inserted file (or humanly readable name) in the menu list behind the slot name. Then just opening the menu gives you already an overview. A similar concept is on the pyQt Catapult and partly also in the wxCatapult.
+  * the current tooltip is a partial solution (and not bad at all, just doesn't give the overview). But please show the softwaredb name for ROMs and also explicitly show (empty) if it's empty.
 * user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), monitor_type options, etc.
   * Contents of a cartridge slot is displayed by the human readable extension name (manufacturer name + type + name) or the human readable name from the softwaredb in case of ROM files
-  * In the machine list and extension list, we do not show the extension file names primarily, but the manufacturer name + type + name.
-  * In the info about the machines or extensions, don't show the XML keys or Tcl dict keys, but English (e.g. release_year must be Release year, see mapping in OSD-menu).
+  * In the machine list and extension list, we do not show the extension file names primarily, but the "manufacturer name + type + name". For machines this is mostly like the filename, but better use meda-data from the meta-data fields in the XML. For extensions this can add a lot of ease.
+  * In the info about the machines or extensions, don't show the XML keys or Tcl dict keys, but English (e.g. release_year must be Release year in the machine selector under Selected Machine).
   * In the content preview tooltip of the Cartridge Slots, show the softwaredb name if available instead of the filename.
   * The different monitor type options are shown human readable (so not with the underscores etc.)
+* makes it easy to find extensions you need (Human readable name (Manufacturer + type + name) and type). For DearImGUI we could add a filter option that is now also for machines (on type) and the readbility overlaps with the above.
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
     * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
     * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
-* when unknown ROMs are selected, you get a list of mappers to select (or AUTO to guess, which is the default selection)
-* when an inserted ROM is not in the softwaredb, at least show also its used (detected or forced) mapper type (besides the file name). OSD-menu also showed "Status: unknown" (as we had a status field anyway).
-* auto-reset when inserting a ROM (you always need a reset to start it). But it might be a good idea to make a setting (only used in GUI) for this for some specific cases (e.g. you want to 'live' insert an SCC cart in slot 2).
-* user-friendly (descriptive) preset settings for horizontal_stretch. This is enough for most users... if it's on another value, we can display "Custom: 123". Although this may be tricky to implement in the GUI if you also want the user to be able to tweak it freely.
+* when unknown ROMs are dropped, you get a list of mappers to select (or AUTO to guess, which is the default selection)
+* when an inserted ROM is not in the softwaredb, OSD-menu also showed "Status: unknown" (as we had a status field anyway).
+* auto-reset when inserting a ROM (you always need a reset to start it). It must be possible to insert a ROM without resetting as well (e.g. you want to 'live' insert an SCC cart in slot 2). This is to support gamers who quickly want to run ROMs by dropping files on openMSX. They may think openMSX isn't properly working if there's no reset and the game is not starting.
+* user-friendly (descriptive) preset settings for horizontal_stretch. This is enough for most users... if it's on another value, we can display "Custom: 123". Although this may be tricky to implement in the GUI if you also want the user to be able to tweak it freely. (Admittedly: this is a bit of a luxury feature, especially if special values are added to the help text.)
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
