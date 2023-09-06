@@ -1,5 +1,6 @@
 # Bugs, to be fixed
 * Some menu items mention keyboard shortcuts (hotkeys), but these are only valid when the default mapping is still in place. If users would choose to change the bindings (or remove some), these hotkeys hints are lying...
+* The info display about machines always shows 0 cartridge slots
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * quick overview of all media slots and what's in them
@@ -26,6 +27,7 @@
 * Sample in setting (including input file)
 * Z80/R800 CPU frequency setting
 * for extensions, it isn't show yet whether it's working or not (for machines it is) - with the possible error
+* direct accessible button to set to 100% speed
 
 # Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
 * Tape deck controls with time counter (current/length).
@@ -71,6 +73,7 @@
 * (As requested by some users): allow users to add a button in a custom buttons panel, define its label and color and a Tcl/console command that must be executed when clicked.
 * Re-implement some of the 'toggle_*' Tcl scripts in ImGui.
     * [Wouter] Please replace this item with a specific list of toggle_* scripts.
+* Speed settings submenu (remove from Misc).
 
 # Tweaking
 * Tweak initial size, position of the windows:
