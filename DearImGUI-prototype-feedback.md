@@ -5,7 +5,7 @@
 * quick overview of all media slots and what's in them
   * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
   * idea: show in the Media menu also the content of the slots (that drop down list already gives a good overview...) - with limited length to prevent a huge menu item. I mean: just add the currently inserted file (or humanly readable name) in the menu list behind the slot name. Then just opening the menu gives you already an overview. A similar concept is on the pyQt Catapult and partly also in the wxCatapult.
-  * the current tooltip is a partial solution (and not bad at all, just doesn't give the overview). But please show the softwaredb name for ROMs and also explicitly show (empty) if it's empty.
+  * the current tooltip is a partial solution (and not bad at all, just doesn't give the overview). But please show the softwaredb name for ROMs.
 * user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), monitor_type options, etc.
   * Contents of a cartridge slot is displayed by the human readable extension name (manufacturer name + type + name) or the human readable name from the softwaredb in case of ROM files
   * In the machine list and extension list, we do not show the extension file names primarily, but the "manufacturer name + type + name". For machines this is mostly like the filename, but better use meda-data from the meta-data fields in the XML. For extensions this can add a lot of ease.
@@ -194,3 +194,4 @@
     * [Manuel] Mostly agreed, so I made a compromise: carts, extensions, disks, tapes and keep the rest as it was.
 * user-friendly (descriptive) preset settings for horizontal_stretch. This is enough for most users... if it's on another value, we can display "Custom: 123". Although this may be tricky to implement in the GUI if you also want the user to be able to tweak it freely. (Admittedly: this is a bit of a luxury feature, especially if special values are added to the help text.)
     * Addressed by improving the help text.
+* Show 'empty' (instead of nothing) when hovering over a cart/disk/cassette in the media menu which has nothing inserted.
