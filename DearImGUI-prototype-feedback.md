@@ -76,6 +76,8 @@
 * Re-implement some of the 'toggle_*' Tcl scripts in ImGui.
     * [Wouter] Please replace this item with a specific list of toggle_* scripts.
 * Speed settings submenu (remove from Misc).
+* Show the currently running software on some useful places, e.g. in the list of instances or in the current machine info.
+* Add a way to reset the layout. (Or better: of one specific window). Apparently it is possible to 'lose' a window and then there's no easy way to get it back.
 
 # Tweaking
 * Tweak initial size, position of the windows:
