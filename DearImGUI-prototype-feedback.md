@@ -19,7 +19,6 @@
 * when unknown ROMs are dropped, you get a list of mappers to select (or AUTO to guess, which is the default selection)
 * when an inserted ROM is not in the softwaredb, OSD-menu also showed "Status: unknown" (as we had a status field anyway).
 * auto-reset when inserting a ROM (you always need a reset to start it). It must be possible to insert a ROM without resetting as well (e.g. you want to 'live' insert an SCC cart in slot 2). This is to support gamers who quickly want to run ROMs by dropping files on openMSX. They may think openMSX isn't properly working if there's no reset and the game is not starting.
-* user-friendly (descriptive) preset settings for horizontal_stretch. This is enough for most users... if it's on another value, we can display "Custom: 123". Although this may be tricky to implement in the GUI if you also want the user to be able to tweak it freely. (Admittedly: this is a bit of a luxury feature, especially if special values are added to the help text.)
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
@@ -193,3 +192,5 @@
 * Change order of media to what is available on most machines: cartridge slots, tape deck, disk drives, hard drives, laserdisc
     * Feel free to change the order. But instead of order-of-availability, shouldn't we order them according to most-likely-to-be-needed. I mean so that the most frequently used items are more likely near the top.
     * [Manuel] Mostly agreed, so I made a compromise: carts, extensions, disks, tapes and keep the rest as it was.
+* user-friendly (descriptive) preset settings for horizontal_stretch. This is enough for most users... if it's on another value, we can display "Custom: 123". Although this may be tricky to implement in the GUI if you also want the user to be able to tweak it freely. (Admittedly: this is a bit of a luxury feature, especially if special values are added to the help text.)
+    * Addressed by improving the help text.
