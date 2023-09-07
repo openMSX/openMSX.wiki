@@ -28,6 +28,13 @@
     * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
 * when unknown ROMs are dropped, you get a list of mappers to select (or AUTO to guess, which is the default selection)
 * auto-reset when inserting a ROM (you always need a reset to start it). It must be possible to insert a ROM without resetting as well (e.g. you want to 'live' insert an SCC cart in slot 2). This is to support gamers who quickly want to run ROMs by dropping files on openMSX. They may think openMSX isn't properly working if there's no reset and the game is not starting.
+* Long paths are showing only the last part, still missing in:
+  * ROM image display in Cartridge Slot window
+  * Tape image path in Tape Deck window
+* Quick access to your software collection using the file_pool paths:
+  * E.g. automatically add a (removable) bookmark to the corresponding file_pool
+* Guesses the currently running software to generate a savestate name automatically. Makes it very easy to quickly create a savestate you can also find back, without any typing.
+  * Put it in the (editable) file name box to create a new savestate?
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
