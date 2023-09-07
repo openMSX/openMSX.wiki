@@ -31,6 +31,7 @@
 * Long paths are showing only the last part, still missing in:
   * ROM image display in Cartridge Slot window
   * Tape image path in Tape Deck window
+  * IPS patch list
 * Quick access to your software collection using the file_pool paths:
   * E.g. automatically add a (removable) bookmark to the corresponding file_pool
 * Guesses the currently running software to generate a savestate name automatically. Makes it very easy to quickly create a savestate you can also find back, without any typing.
