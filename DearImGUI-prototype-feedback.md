@@ -49,7 +49,7 @@
 * direct accessible button to set to 100% speed
 
 # Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
-* Tape deck controls with time counter (current/length).
+* Tape deck controls with time counter (current/length). (Currently only missing is the record functionality.)
 * Z80/R800 speed setting
 * Disk manipulator GUI
 * Cheat finder GUI
