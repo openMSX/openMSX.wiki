@@ -3,6 +3,9 @@
 * The info display about machines always shows 0 cartridge slots
 * There seems to be confusion of paths with backslashes coming from Dear ImGUI and paths with forward slashes that are used in openMSX (Windows specific issue).
 * When expanding paths in the console, the display sometimes gets partly bold or colored in parts. Looks like a bug with the highlighter? Seems to happen with long paths with a space. After the first space, the path is displayed bold.
+  * test 1: carta /tmp/123456789012345678901234567/bla\ **dir/**
+  * test 2: carta /tmp/12345678901234567890123456/bla\ dir/
+  * so in test 1 it shows dir/ in bold and in test 2 it does not. The only difference is one character command line. (The path length isn't important, the total command line length is.)
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * quick overview of all media slots and what's in them
