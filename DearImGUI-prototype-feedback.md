@@ -1,6 +1,7 @@
 # Bugs, to be fixed
 * Some menu items mention keyboard shortcuts (hotkeys), but these are only valid when the default mapping is still in place. If users would choose to change the bindings (or remove some), these hotkeys hints are lying...
 * There seems to be confusion of paths with backslashes coming from Dear ImGUI and paths with forward slashes that are used in openMSX (Windows specific issue).
+    * [Wouter] Fixed, but needs to be verified (I can't do this myself).
 * When expanding paths in the console, the display sometimes gets partly bold or colored in parts. Looks like a bug with the highlighter? Seems to happen with long paths with a space. After the first space, the path is displayed bold.
   * test 1: carta /tmp/123456789012345678901234567/bla\ **dir/**
 ![Schermafdruk van 2023-09-07 21-43-01](https://github.com/openMSX/openMSX/assets/12675978/db55b150-b6ff-42ac-817d-d59caef19639)
