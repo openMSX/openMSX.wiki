@@ -2,14 +2,6 @@
 * Some menu items mention keyboard shortcuts (hotkeys), but these are only valid when the default mapping is still in place. If users would choose to change the bindings (or remove some), these hotkeys hints are lying...
 * There seems to be confusion of paths with backslashes coming from Dear ImGUI and paths with forward slashes that are used in openMSX (Windows specific issue).
     * [Wouter] Fixed, but needs to be verified (I can't do this myself).
-* When expanding paths in the console, the display sometimes gets partly bold or colored in parts. Looks like a bug with the highlighter? Seems to happen with long paths with a space. After the first space, the path is displayed bold.
-  * test 1: carta /tmp/123456789012345678901234567/bla\ **dir/**
-![Schermafdruk van 2023-09-07 21-43-01](https://github.com/openMSX/openMSX/assets/12675978/db55b150-b6ff-42ac-817d-d59caef19639)
-  * test 2: carta /tmp/12345678901234567890123456/bla\ dir/
-![Schermafdruk van 2023-09-07 21-43-20](https://github.com/openMSX/openMSX/assets/12675978/d7bf63dc-2f6c-4e1e-9ac1-8eca6b508bc8)
-  * so in test 1 it shows dir/ in bold and in test 2 it does not. The only difference is one character command line. (The path length isn't important, the total command line length is.)
-  * if there are separate numbers in the path, they get a yellow color (besides getting bold).
-![Schermafdruk van 2023-09-07 21-50-00](https://github.com/openMSX/openMSX/assets/12675978/e6c2b851-0d34-41c2-a071-5443da26abdc)
 
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
@@ -224,3 +216,4 @@
     * Discussed and, if I understood correctly, nothing (more) needs to be done for this.
 * The info display about machines always shows 0 cartridge slots
 * when unknown ROMs are dropped, you get a list of mappers to select (or AUTO to guess, which is the default selection)
+* Long text with multiple colors (syntax highlighting) in the console sometimes appears bold.
