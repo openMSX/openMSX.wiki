@@ -25,7 +25,6 @@
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
     * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
     * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
-* when unknown ROMs are dropped, you get a list of mappers to select (or AUTO to guess, which is the default selection)
 * auto-reset when inserting a ROM (you always need a reset to start it). It must be possible to insert a ROM without resetting as well (e.g. you want to 'live' insert an SCC cart in slot 2). This is to support gamers who quickly want to run ROMs by dropping files on openMSX. They may think openMSX isn't properly working if there's no reset and the game is not starting.
 * Long paths are showing only the last part, still missing in:
   * ROM image display in Cartridge Slot window
@@ -223,3 +222,4 @@
 * when an inserted ROM is not in the softwaredb, OSD-menu also showed "Status: unknown" (as we had a status field anyway).
     * Discussed and, if I understood correctly, nothing (more) needs to be done for this.
 * The info display about machines always shows 0 cartridge slots
+* when unknown ROMs are dropped, you get a list of mappers to select (or AUTO to guess, which is the default selection)
