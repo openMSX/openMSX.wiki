@@ -1,6 +1,5 @@
 # Bugs, to be fixed
 * Some menu items mention keyboard shortcuts (hotkeys), but these are only valid when the default mapping is still in place. If users would choose to change the bindings (or remove some), these hotkeys hints are lying...
-* The info display about machines always shows 0 cartridge slots
 * There seems to be confusion of paths with backslashes coming from Dear ImGUI and paths with forward slashes that are used in openMSX (Windows specific issue).
 * When expanding paths in the console, the display sometimes gets partly bold or colored in parts. Looks like a bug with the highlighter? Seems to happen with long paths with a space. After the first space, the path is displayed bold.
   * test 1: carta /tmp/123456789012345678901234567/bla\ **dir/**
@@ -223,3 +222,4 @@
 * The different monitor type options are shown human readable (so not with the underscores etc.)
 * when an inserted ROM is not in the softwaredb, OSD-menu also showed "Status: unknown" (as we had a status field anyway).
     * Discussed and, if I understood correctly, nothing (more) needs to be done for this.
+* The info display about machines always shows 0 cartridge slots
