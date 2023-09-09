@@ -1,5 +1,4 @@
 # Bugs, to be fixed
-* Some menu items mention keyboard shortcuts (hotkeys), but these are only valid when the default mapping is still in place. If users would choose to change the bindings (or remove some), these hotkeys hints are lying...
 * There seems to be confusion of paths with backslashes coming from Dear ImGUI and paths with forward slashes that are used in openMSX (Windows specific issue).
     * [Wouter] Fixed, but needs to be verified (I can't do this myself).
 
@@ -217,3 +216,4 @@
 * when unknown ROMs are dropped, you get a list of mappers to select (or AUTO to guess, which is the default selection)
 * Long text with multiple colors (syntax highlighting) in the console sometimes appears bold.
 * auto-reset when inserting a ROM (you always need a reset to start it). It must be possible to insert a ROM without resetting as well (e.g. you want to 'live' insert an SCC cart in slot 2). This is to support gamers who quickly want to run ROMs by dropping files on openMSX. They may think openMSX isn't properly working if there's no reset and the game is not starting.
+* Some menu items mention keyboard shortcuts (hotkeys), but these are only valid when the default mapping is still in place. If users would choose to change the bindings (or remove some), these hotkeys hints are lying...
