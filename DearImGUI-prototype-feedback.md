@@ -21,6 +21,10 @@
   * E.g. automatically always show a bookmark to the corresponding file_pool. This also integrates the file pool settings into the file browser.
 * Guesses the currently running software to generate a savestate name automatically. Makes it very easy to quickly create a savestate you can also find back, without any typing.
   * Put it in the (editable) file name box to create a new savestate?
+* Shows media slots that you would expect to be there, but aren't as disabled items in the menu:
+  * (No cassetteport present)
+  * (No diskdrives present)
+  * (No cartridge slots present) - and for this case also the extensions menu is hidden. There is one machine without cartridge slots :)
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
