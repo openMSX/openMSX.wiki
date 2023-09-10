@@ -7,8 +7,6 @@
     * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
 * Quick access to your software collection using the file_pool paths:
   * E.g. automatically always show a bookmark to the corresponding file_pool. This also integrates the file pool settings into the file browser.
-* Guesses the currently running software to generate a savestate name automatically. Makes it very easy to quickly create a savestate you can also find back, without any typing.
-  * Put it in the (editable) file name box to create a new savestate?
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
@@ -224,3 +222,5 @@
   * Contents of a cartridge slot is displayed by the human readable extension name (manufacturer name + type + name) or the human readable name from the softwaredb in case of ROM files
   * In the content preview tooltip of the Cartridge Slots, show the softwaredb name if available instead of the filename.
 * In the slot selection pop up when dropping a ROM on openMSX it shouldn't display "cartX" but "X (slotnr): <what is already in the slot in a humanly displayed way|(empty)>" where X is A, B, C, etc.
+* Guesses the currently running software to generate a savestate name automatically. Makes it very easy to quickly create a savestate you can also find back, without any typing.
+  * Put it in the (editable) file name box to create a new savestate?
