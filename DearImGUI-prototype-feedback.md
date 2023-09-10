@@ -1,4 +1,6 @@
 # Bugs, to be fixed
+* (I know it's not completely finished yet): buttons of the tape deck do not show the status. E.g. play button isn't pressed when playing the tape.
+* Minor: mute button of tape deck has generic help text... which doesn't fit the situation.
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * makes it easy to find extensions you need (Human readable name (Manufacturer + type + name) and type). For DearImGUI we could add a filter option that is now also for machines (on type) and the readbility overlaps with the above.
@@ -10,6 +12,7 @@
   * disk images (also drop pop-up)
   * cassette images (also drop pop-up)
 * In the drive selection pop up when dropping a disk on openMSX it shouldn't display "diskX" but "Drive X: <what is already in the drive in a humanly displayed way|(empty)>" where X is A, B, C, etc.
+* When browsing for media, it shows only short cuts to file pools which actually exist and are non-empty folders and names them according to the file type ("ROM pool" instead of "file pool"). (Currently Dear ImGUI shows also unused file pools, which is not useful and possibly only confusing.)
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
@@ -64,11 +67,20 @@
   * file pools
   * PSG profile
 * Explicit save/load settings?
-* (As requested by some users): allow users to add a button in a custom buttons panel, define its label and color and a Tcl/console command that must be executed when clicked.
-* Re-implement some of the 'toggle_*' Tcl scripts in ImGui.
-    * [Wouter] Please replace this item with a specific list of toggle_* scripts.
+* (As requested by some users): allow users to add a button in a custom buttons panel, define its label and color and a Tcl/console command that must be executed when clicked. See also https://github.com/openMSX/openMSX/issues/115
+* Re-implement some of the 'toggle_*' Tcl scripts in ImGui:
+    * VU-meters (very useful to see which devices are used to play sound)
+    * Music keyboard (for reverse engineering music)
+    * Sprite Locator (if not already present in the debugger)
+    * SCC viewer (view SCC waveforms, debugger?)
+    * FPS viewer (see also remark about toggle_info_panel like functionality or a 'status bar')
+    * raster view (move to debugger?)
+    * VDP busy meter
+    * manual toggle of the NTSC/PAL bit of the VDP
+    * tron tool (move to debugger?)
+    * TAS tools (cursors, frame counter, lag counter - see also TAS mode)
 * Speed settings submenu (remove from Misc).
-* Show the currently running software on some useful places, e.g. in the list of instances or in the current machine info.
+* Show the currently running software ("guess_title" based?) on some useful places, e.g. in the list of instances or in the current machine info.
 * Add a way to reset the layout. (Or better: of one specific window). Apparently it is possible to 'lose' a window and then there's no easy way to get it back.
 
 # Tweaking
