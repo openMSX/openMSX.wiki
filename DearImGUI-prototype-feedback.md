@@ -7,6 +7,11 @@
     * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
 * Quick access to your software collection using the file_pool paths:
   * E.g. automatically always show a bookmark to the corresponding file_pool. This also integrates the file pool settings into the file browser.
+* Shows the filename without paths on places where the path is not so relevant.
+  * e.g.: when showing a ROM that is not in the database, just the filename is presented (e.g. in ROM file drop menu, ROM selection).
+  * disk images (also drop pop-up)
+  * cassette images (also drop pop-up)
+* In the drive selection pop up when dropping a disk on openMSX it shouldn't display "diskX" but "Drive X: <what is already in the drive in a humanly displayed way|(empty)>" where X is A, B, C, etc.
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
