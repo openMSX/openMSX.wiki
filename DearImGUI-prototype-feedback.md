@@ -21,10 +21,6 @@
   * E.g. automatically always show a bookmark to the corresponding file_pool. This also integrates the file pool settings into the file browser.
 * Guesses the currently running software to generate a savestate name automatically. Makes it very easy to quickly create a savestate you can also find back, without any typing.
   * Put it in the (editable) file name box to create a new savestate?
-* Shows media slots that you would expect to be there, but aren't as disabled items in the menu:
-  * (No cassetteport present)
-  * (No diskdrives present)
-  * (No cartridge slots present) - and for this case also the extensions menu is hidden. There is one machine without cartridge slots :)
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
@@ -223,3 +219,7 @@
 * Some menu items mention keyboard shortcuts (hotkeys), but these are only valid when the default mapping is still in place. If users would choose to change the bindings (or remove some), these hotkeys hints are lying...
 * There seems to be confusion of paths with backslashes coming from Dear ImGUI and paths with forward slashes that are used in openMSX (Windows specific issue).
 * In the extension list, we do not show the extension file names primarily, but the "manufacturer name + type + name". This can add a lot of ease.
+* Shows media slots that you would expect to be there, but aren't as disabled items in the menu:
+  * (No cassetteport present)
+  * (No diskdrives present)
+  * (No cartridge slots present) - and for this case also the extensions menu is hidden. There is one machine without cartridge slots :)
