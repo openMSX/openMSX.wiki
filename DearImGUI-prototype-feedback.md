@@ -13,10 +13,6 @@
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
     * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
     * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
-* Long paths are showing only the last part, still missing in:
-  * ROM image display in Cartridge Slot window
-  * Tape image path in Tape Deck window
-  * IPS patch list
 * Quick access to your software collection using the file_pool paths:
   * E.g. automatically always show a bookmark to the corresponding file_pool. This also integrates the file pool settings into the file browser.
 * Guesses the currently running software to generate a savestate name automatically. Makes it very easy to quickly create a savestate you can also find back, without any typing.
@@ -223,3 +219,7 @@
   * (No cassetteport present)
   * (No diskdrives present)
   * (No cartridge slots present) - and for this case also the extensions menu is hidden. There is one machine without cartridge slots :)
+* Long paths are showing only the last part, still missing in:
+  * ROM image display in Cartridge Slot window
+  * Tape image path in Tape Deck window
+  * IPS patch list
