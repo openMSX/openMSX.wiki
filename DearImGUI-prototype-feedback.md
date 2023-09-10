@@ -5,8 +5,6 @@
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
     * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
     * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
-* Quick access to your software collection using the file_pool paths:
-  * E.g. automatically always show a bookmark to the corresponding file_pool. This also integrates the file pool settings into the file browser.
 * Shows the filename without paths on places where the path is not so relevant.
   * e.g.: when showing a ROM that is not in the database, just the filename is presented (e.g. in ROM file drop menu, ROM selection).
   * disk images (also drop pop-up)
@@ -229,3 +227,5 @@
 * In the slot selection pop up when dropping a ROM on openMSX it shouldn't display "cartX" but "X (slotnr): <what is already in the slot in a humanly displayed way|(empty)>" where X is A, B, C, etc.
 * Guesses the currently running software to generate a savestate name automatically. Makes it very easy to quickly create a savestate you can also find back, without any typing.
   * Put it in the (editable) file name box to create a new savestate?
+* Quick access to your software collection using the file_pool paths:
+  * E.g. automatically always show a bookmark to the corresponding file_pool. This also integrates the file pool settings into the file browser.
