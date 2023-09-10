@@ -1,7 +1,6 @@
 # Bugs, to be fixed
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
-* In the slot selection pop up when dropping a ROM on openMSX it shouldn't display "cartX" but "X (slotnr): <what is already in the slot in a humanly displayed way|(empty)>" where X is A, B, C, etc.
 * makes it easy to find extensions you need (Human readable name (Manufacturer + type + name) and type). For DearImGUI we could add a filter option that is now also for machines (on type) and the readbility overlaps with the above.
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
     * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
@@ -224,3 +223,4 @@
 * user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), monitor_type options, etc.
   * Contents of a cartridge slot is displayed by the human readable extension name (manufacturer name + type + name) or the human readable name from the softwaredb in case of ROM files
   * In the content preview tooltip of the Cartridge Slots, show the softwaredb name if available instead of the filename.
+* In the slot selection pop up when dropping a ROM on openMSX it shouldn't display "cartX" but "X (slotnr): <what is already in the slot in a humanly displayed way|(empty)>" where X is A, B, C, etc.
