@@ -1,10 +1,6 @@
 # Bugs, to be fixed
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
-* quick overview of all media slots and what's in them
-  * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
-  * idea: show in the Media menu also the content of the slots (that drop down list already gives a good overview...) - with limited length to prevent a huge menu item. I mean: just add the currently inserted file (or humanly readable name) in the menu list behind the slot name. Then just opening the menu gives you already an overview. A similar concept is on the pyQt Catapult and partly also in the wxCatapult.
-  * the current tooltip is a partial solution (and not bad at all, just doesn't give the overview). But please show the softwaredb name for ROMs.
 * user friendly display of things (see elsewhere on this page), for slots, media (using softwaredb), monitor_type options, etc.
   * Contents of a cartridge slot is displayed by the human readable extension name (manufacturer name + type + name) or the human readable name from the softwaredb in case of ROM files
   * In the content preview tooltip of the Cartridge Slots, show the softwaredb name if available instead of the filename.
@@ -223,3 +219,8 @@
   * ROM image display in Cartridge Slot window
   * Tape image path in Tape Deck window
   * IPS patch list
+* quick overview of all media slots and what's in them
+  * e.g. you can see all cartridge slots and what's in them (either ROMs or extensions) and also a display of I/O only stuff
+  * idea: show in the Media menu also the content of the slots (that drop down list already gives a good overview...) - with limited length to prevent a huge menu item. I mean: just add the currently inserted file (or humanly readable name) in the menu list behind the slot name. Then just opening the menu gives you already an overview. A similar concept is on the pyQt Catapult and partly also in the wxCatapult.
+  * the current tooltip is a partial solution (and not bad at all, just doesn't give the overview). But please show the softwaredb name for ROMs.
+    * [Wouter] Not _really_ solved, but current solution is _good_enough_. And e.g. also blueMSX doesn't have this overview (I think).
