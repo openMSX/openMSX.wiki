@@ -4,8 +4,9 @@
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * makes it easy to find extensions you need (Human readable name (Manufacturer + type + name) and type). For DearImGUI we could add a filter option that is now also for machines (on type) and the readbility overlaps with the above.
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
-    * [Wouter] Agreed. But I won't implement this (I can't test). I can of course help.
-    * [Manuel] Please implement this anyway (or the basics) and I'll test it and fix where necessary... 
+  * this is what it looks like in blueMSX: 
+    ![](https://cdn.discordapp.com/attachments/796136044202426408/1150404064190943303/BlueMSX_Input_Mapping.gif)
+  * (a more schematical approach is fine I think)
 * Shows the filename without paths on places where the path is not so relevant.
   * e.g.: when showing a ROM that is not in the database, just the filename is presented (e.g. in ROM file drop menu, ROM selection).
   * disk images (also drop pop-up)
