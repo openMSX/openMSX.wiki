@@ -22,8 +22,9 @@
 * MIDI in and out setting (including input and log files, but I guess that is not too useful)
 * Sample in setting (including input file)
 * Z80/R800 CPU frequency setting
-* for extensions, it isn't show yet whether it's working or not (for machines it is) - with the possible error
+* for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
 * direct accessible button to set to 100% speed
+* direct button to firmware switch (note: doesn't exist for all MSX machines)
 
 # Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
 * Tape deck controls with time counter (current/length). (Currently only missing is the record functionality.)
