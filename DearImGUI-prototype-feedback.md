@@ -1,5 +1,4 @@
 # Bugs, to be fixed
-* (I know it's not completely finished yet): buttons of the tape deck do not show the status. E.g. play button isn't pressed when playing the tape.
 * Minor: mute button of tape deck has generic help text... which doesn't fit the situation.
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
@@ -241,3 +240,4 @@
   * Put it in the (editable) file name box to create a new savestate?
 * Quick access to your software collection using the file_pool paths:
   * E.g. automatically always show a bookmark to the corresponding file_pool. This also integrates the file pool settings into the file browser.
+* (I know it's not completely finished yet): buttons of the tape deck do not show the status. E.g. play button isn't pressed when playing the tape.
