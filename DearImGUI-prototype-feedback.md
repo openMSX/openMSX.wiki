@@ -13,10 +13,10 @@
   * cassette images (also drop pop-up)
 * In the drive selection pop up when dropping a disk on openMSX it shouldn't display "diskX" but "Drive X: <what is already in the drive in a humanly displayed way|(empty)>" where X is A, B, C, etc.
 * When browsing for media, it shows only short cuts to file pools which actually exist and are non-empty folders and names them according to the file type ("ROM pool" instead of "file pool"). (Currently Dear ImGUI shows also unused file pools, which is not useful and possibly only confusing.)
+* Allows you to toggle the firmware switch from an easily accessible place (not in a huge list of settings ;-))
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
-* power button
 * Ren-Sha Turbo control
 * Setting of printer log file
 * MIDI in and out setting (including input and log files, but I guess that is not too useful)
