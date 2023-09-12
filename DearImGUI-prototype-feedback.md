@@ -7,11 +7,6 @@
   * this is what it looks like in blueMSX: 
     ![](https://cdn.discordapp.com/attachments/796136044202426408/1150404064190943303/BlueMSX_Input_Mapping.gif)
   * (a more schematical approach is fine I think)
-* Shows the filename without paths on places where the path is not so relevant.
-  * e.g.: when showing a ROM that is not in the database, just the filename is presented (e.g. in ROM file drop menu, ROM selection).
-  * disk images (also drop pop-up)
-  * cassette images (also drop pop-up)
-* In the drive selection pop up when dropping a disk on openMSX it shouldn't display "diskX" but "Drive X: <what is already in the drive in a humanly displayed way|(empty)>" where X is A, B, C, etc.
 * When browsing for media, it shows only short cuts to file pools which actually exist and are non-empty folders and names them according to the file type ("ROM pool" instead of "file pool"). (Currently Dear ImGUI shows also unused file pools, which is not useful and possibly only confusing.)
 * Allows you to toggle the firmware switch from an easily accessible place (not in a huge list of settings ;-))
 
@@ -243,3 +238,8 @@
 * Quick access to your software collection using the file_pool paths:
   * E.g. automatically always show a bookmark to the corresponding file_pool. This also integrates the file pool settings into the file browser.
 * (I know it's not completely finished yet): buttons of the tape deck do not show the status. E.g. play button isn't pressed when playing the tape.
+* Shows the filename without paths on places where the path is not so relevant.
+  * e.g.: when showing a ROM that is not in the database, just the filename is presented (e.g. in ROM file drop menu, ROM selection).
+  * disk images (also drop pop-up)
+  * cassette images (also drop pop-up)
+* In the drive selection pop up when dropping a disk on openMSX it shouldn't display "diskX" but "Drive X: <what is already in the drive in a humanly displayed way|(empty)>" where X is A, B, C, etc.
