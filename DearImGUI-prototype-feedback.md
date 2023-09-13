@@ -16,7 +16,6 @@
 * Z80/R800 CPU frequency setting
 * for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
 * direct accessible button to set to 100% speed
-* direct button to firmware switch (note: doesn't exist for all MSX machines)
 
 # Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
 * Tape deck controls with time counter (current/length). (Currently only missing is the record functionality.)
@@ -24,6 +23,12 @@
 * Disk manipulator GUI
 * Cheat finder GUI
 * Trainer selection GUI
+
+# Left-overs before this is ready for main stream
+* About menu
+* Help menu
+* Do we want to keep that "All settings menu"? It contains a lot of complex stuff and is also very technical (no human readable names)
+* Record button of tape deck controls?
 
 # Open
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
