@@ -36,23 +36,15 @@
     * I don't know what a good solution could be.
     * [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX".
 
-# Missing features, ideas
+# Missing features (e.g. stuff that is available on the console or in OSD tools)
 * Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
 * Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
-* Help menu
-    * I had a wild idea to convert our manuals to markdown and then show them in openMSX itself. Unfortunately the 'ImGuiMarkdown' widget I'm currently using is not yet advanced enough for that use case (e.g. links to different sections in the same document aren't supported). We could extend that, but it's probably not the most efficient use of our time. Linking to the existing HTML pages is good enough (external links are already supported, they start the systems default HTML viewer).
-    * The text in the 'about' menu should be replaced with something more meaningful.
-    * Maybe we need a (mini) tutorial on how to use "Dear ImGui", especially the docking part (e.g. search and link to an existing tutorial). Or we could record a small video ourselves where we show how to customize a [debugger layout](https://user-images.githubusercontent.com/6695233/252324472-4307fcd3-4f1c-4d6d-add6-5ed5920af6de.png). That way we bypass the need to program a default layout ourselves.
-        * [Programmatically pre-docking windows](https://github.com/ocornut/imgui/issues/5778) seems possible. There is example code, but it requires using 'unstable' parts of the Dear ImGui API. The main Dear ImGui developer also advises against it.
-* [David] Define multiple "modes" for the GUI. E.g. "beginner" and "advanced". In beginner-mode stuff like the debugger will be hidden from the GUI.
-    * To keep the implementation manageable the advanced mode will be a strict super-sets of the beginner mode. We will only hide items, but keep the layout otherwise identical. That way we don't have to design, and test, multiple GUI's.
-    * The beginner mode should also show some extra labels with info that only beginners might need. These labels should be hidden for advanced users. For instance, an extra label in the media menu that states something like 
-      > "Available media depend on the select MSX machine. For instance most MSX1 do not use disks, while MSX2 or higher all have diskdrives. Change the MSX machine if the media you're looking for isn't present" (Note from Manuel: this isn't even true: there are MSX1's with disk drives and MSX2's without.)
-* [David] Have textfields used for numerical input understand decimal and hexadecimal inputs
+* Debugger:
+  * [David] Have textfields used for numerical input understand decimal and hexadecimal inputs
     * mostly spoiled from other programs, but it would be nice if entering 100 or 0x64 or #64 would be allowed in the memory viewer. I'm even more spoiled and would like it if I could enter '2*12+0x8000' as address...
         * [Wouter] Good idea. And we do already follow this rule a bit, e.g. a breakpoint address can be entered as `0x5f`, `95` or `CHMOD` (when the appropriate symbol file is loaded). It would be good to give a list of locations where we don't yet do this.
-* Add support for missing symbol file formats (HiTech-C, asmsx, VASM).
-* [David] Extra wizard for most common breakpoint conditions. Now you can enter any TCL string, but even a simply dropdown list with some common expressions that you can alter would be nice, stuff like "[reg A] == 0" and the other examples currently in the manual.
+  * Add support for missing symbol file formats (HiTech-C, asmsx, VASM).
+  * [David] Extra wizard for most common breakpoint conditions. Now you can enter any TCL string, but even a simply dropdown list with some common expressions that you can alter would be nice, stuff like "[reg A] == 0" and the other examples currently in the manual.
 * Add (more) tools to the menu:
   * Video recording tool
   * Audio recording tool (channel recorder)
@@ -66,7 +58,6 @@
   * file pools
   * PSG profile
 * Explicit save/load settings?
-* (As requested by some users): allow users to add a button in a custom buttons panel, define its label and color and a Tcl/console command that must be executed when clicked. See also https://github.com/openMSX/openMSX/issues/115
 * Re-implement some of the 'toggle_*' Tcl scripts in ImGui:
     * VU-meters (very useful to see which devices are used to play sound)
     * Music keyboard (for reverse engineering music)
@@ -82,6 +73,18 @@
   * All current settings from the Misc settings menu above the separation line.
 * Show the currently running software ("guess_title" based?) on some useful places, e.g. in the list of instances or in the current machine info.
 * Add a way to reset the layout. (Or better: of one specific window). Apparently it is possible to 'lose' a window and then there's no easy way to get it back. Suggestion from MP83: on a menu item that shows a window (which shows a checkmark when the window is open), add a right-click drop down with an option to restore it to the default position.
+
+# Ideas for new GUI features
+* Help menu
+    * I had a wild idea to convert our manuals to markdown and then show them in openMSX itself. Unfortunately the 'ImGuiMarkdown' widget I'm currently using is not yet advanced enough for that use case (e.g. links to different sections in the same document aren't supported). We could extend that, but it's probably not the most efficient use of our time. Linking to the existing HTML pages is good enough (external links are already supported, they start the systems default HTML viewer).
+    * The text in the 'about' menu should be replaced with something more meaningful.
+    * Maybe we need a (mini) tutorial on how to use "Dear ImGui", especially the docking part (e.g. search and link to an existing tutorial). Or we could record a small video ourselves where we show how to customize a [debugger layout](https://user-images.githubusercontent.com/6695233/252324472-4307fcd3-4f1c-4d6d-add6-5ed5920af6de.png). That way we bypass the need to program a default layout ourselves.
+        * [Programmatically pre-docking windows](https://github.com/ocornut/imgui/issues/5778) seems possible. There is example code, but it requires using 'unstable' parts of the Dear ImGui API. The main Dear ImGui developer also advises against it.
+* [David] Define multiple "modes" for the GUI. E.g. "beginner" and "advanced". In beginner-mode stuff like the debugger will be hidden from the GUI.
+    * To keep the implementation manageable the advanced mode will be a strict super-sets of the beginner mode. We will only hide items, but keep the layout otherwise identical. That way we don't have to design, and test, multiple GUI's.
+    * The beginner mode should also show some extra labels with info that only beginners might need. These labels should be hidden for advanced users. For instance, an extra label in the media menu that states something like 
+      > "Available media depend on the select MSX machine. For instance most MSX1 do not use disks, while MSX2 or higher all have diskdrives. Change the MSX machine if the media you're looking for isn't present" (Note from Manuel: this isn't even true: there are MSX1's with disk drives and MSX2's without.)
+* (As requested by some users): allow users to add a button in a custom buttons panel, define its label and color and a Tcl/console command that must be executed when clicked. See also https://github.com/openMSX/openMSX/issues/115
 
 # Tweaking
 * Tweak initial size, position of the windows:
