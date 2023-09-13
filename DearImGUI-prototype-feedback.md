@@ -1,5 +1,4 @@
 # Bugs, to be fixed
-* Minor: mute button of tape deck has generic help text... which doesn't fit the situation.
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * makes it easy to find extensions you need (Human readable name (Manufacturer + type + name) and type). For DearImGUI we could add a filter option that is now also for machines (on type) and the readbility overlaps with the above.
@@ -246,3 +245,4 @@
 * In the drive selection pop up when dropping a disk on openMSX it shouldn't display "diskX" but "Drive X: <what is already in the drive in a humanly displayed way|(empty)>" where X is A, B, C, etc.
 * Allows you to toggle the firmware switch from an easily accessible place (not in a huge list of settings ;-))
   * Suggestion to add this to the Machine menu, but only if the machine has such a switch.
+* Minor: mute button of tape deck has generic help text... which doesn't fit the situation.
