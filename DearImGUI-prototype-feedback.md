@@ -15,6 +15,7 @@
 * Sample in setting (including input file) for turboR sampling unit
 * Z80/R800 CPU frequency setting
 * for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
+  * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
 * direct accessible button to set to 100% speed
 
 # Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
