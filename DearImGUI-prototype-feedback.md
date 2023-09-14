@@ -1,7 +1,8 @@
 # Bugs, to be fixed
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
-* makes it easy to find extensions you need (Human readable name (Manufacturer + type + name) and type). For DearImGUI we could add a filter option that is now also for machines (on type) and the readbility overlaps with the above.
+* makes it easy to find extensions you need (Human readable name (Manufacturer + type + name) and type). 
+  * We could add a filter option that is now also for machines (on type) with the readability stuff is described
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
   * this is what it looks like in blueMSX: 
     ![](https://cdn.discordapp.com/attachments/796136044202426408/1150404064190943303/BlueMSX_Input_Mapping.gif)
@@ -16,6 +17,7 @@
 * for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
   * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
 * direct accessible button to set to 100% speed
+* Explicit save/load settings and control auto-save of settings.
 
 # Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
@@ -23,6 +25,7 @@
 * Disk manipulator GUI
 * Cheat finder GUI
 * Trainer selection GUI
+* Explicit save/load settings and control auto-save of settings.
 
 # Left-overs before what we have now is ready for main stream
 * About menu
