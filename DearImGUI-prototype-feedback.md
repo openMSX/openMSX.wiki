@@ -13,14 +13,12 @@
 * Setting of printer log file
 * MIDI in and out setting (including input and log files, but I guess that is not too useful)
 * Sample in setting (including input file) for turboR sampling unit
-* Z80/R800 CPU frequency setting
 * for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
   * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
 * direct accessible button to set to 100% speed
 
 # Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
 * Tape deck controls with time counter (current/length). (Currently only missing is the record functionality.)
-* Z80/R800 speed setting
 * Disk manipulator GUI
 * Cheat finder GUI
 * Trainer selection GUI
@@ -255,3 +253,4 @@
 * Minor: mute button of tape deck has generic help text... which doesn't fit the situation.
 * When browsing for media, it shows only short cuts to file pools which actually exist and are non-empty folders and names them according to the file type ("ROM pool" instead of "file pool"). (Currently Dear ImGUI shows also unused file pools, which is not useful and possibly only confusing.)
   * Suggestion to dynamically add bookmarks to the file browsers for the filepool filetypes (ROM/disk/tape) which point to their respective filepool paths for these filetypes, but only if they contain subdirectories or files with extensions that belong to that filetype. Name could be "<human readable filetype> pool <N>" where N is left out when there's only one bookmark to add.
+* Z80/R800 CPU frequency setting
