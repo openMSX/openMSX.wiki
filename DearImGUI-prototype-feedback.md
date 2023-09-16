@@ -32,7 +32,6 @@
 * Help menu
 * Do we want to keep that "All settings menu"? It contains a lot of complex stuff and is also very technical (no human readable names)
 * Record button of tape deck controls?
-* Making it easier to set the CPU frequency in small steps (100kHz?) and reset it back to default.
 
 # Open
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
