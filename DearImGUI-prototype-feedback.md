@@ -1,4 +1,6 @@
 # Bugs, to be fixed
+* When typing in a custom name when saving a replay by typing something over the suggested name, it's still saved by the auto-generated name
+* When trying to save a state or replay with auto-generated name, it overwrites a previous state/replay, without even asking for confirmation. See next section for suggestions on how to improve.
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * makes it easy to find extensions you need (Human readable name (Manufacturer + type + name) and type). 
@@ -9,6 +11,10 @@
   * (a more schematical approach is fine I think)
 * offers a way to change the keyboard mapping mode
   * add this to the Misc settings menu? Or can we even add more settings categories, like "input", in which this item could be put?
+* offered a way to quickly create a new savestate without overwriting the old state: it automatically appended numbers to the filename.
+  * suggest to use the same naming suggestion by adding a 4-digit number to the generated name, until that filename is not used.
+  * if an existing name is selected, better ask the user to confirm before overwriting.
+  * this should also extend to replays of course (although these are not in the OSD menu)
 
 # Minor issues... would be nice to be fixed
 * The text in the reverse bar is positioned a bit strangely (would have expected that it was centered): 
