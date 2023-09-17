@@ -7,6 +7,9 @@
   * this is what it looks like in blueMSX: 
     ![](https://cdn.discordapp.com/attachments/796136044202426408/1150404064190943303/BlueMSX_Input_Mapping.gif)
   * (a more schematical approach is fine I think)
+* offers a way to change the keyboard mapping mode
+  * add this to the Misc settings menu? Or can we even add more settings categories, like "input", in which this item could be put?
+
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
@@ -30,6 +33,7 @@
 * About menu
 * Help menu
 * Do we want to keep that "All settings menu"? It contains a lot of complex stuff and is also very technical (no human readable names)
+* Remove ImGUI Demo window
 
 # Open
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
