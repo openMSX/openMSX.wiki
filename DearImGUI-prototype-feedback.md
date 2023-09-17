@@ -10,6 +10,9 @@
 * offers a way to change the keyboard mapping mode
   * add this to the Misc settings menu? Or can we even add more settings categories, like "input", in which this item could be put?
 
+# Minor issues... would be nice to be fixed
+* The text in the reverse bar is positioned a bit strangely (would have expected that it was centered): 
+![image](https://github.com/openMSX/openMSX/assets/12675978/1c4ab325-bfd5-48f9-bc2d-fcb2253a7312)
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
