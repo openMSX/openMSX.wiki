@@ -19,9 +19,8 @@
 * direct accessible button to set to 100% speed
 * Explicit save/load settings and control auto-save of settings.
 
-# Features the PyQt Catapult has, which we might want to have (and are not implemented yet?)
+# Features the PyQt Catapult has, which we might want to have (and are not implemented yet)
 * FPS indicator in status bar
-* Tape deck controls with time counter (current/length). (Currently only missing is the record functionality.)
 * Disk manipulator GUI
 * Cheat finder GUI
 * Trainer selection GUI
@@ -31,7 +30,6 @@
 * About menu
 * Help menu
 * Do we want to keep that "All settings menu"? It contains a lot of complex stuff and is also very technical (no human readable names)
-* Record button of tape deck controls?
 
 # Open
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
@@ -39,6 +37,7 @@
     * [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX".
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
+* A way to create an insert a new blank empty disk image in the disk menu
 * Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
 * Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
 * Debugger:
