@@ -9,8 +9,6 @@
   * this is what it looks like in blueMSX: 
     ![](https://cdn.discordapp.com/attachments/796136044202426408/1150404064190943303/BlueMSX_Input_Mapping.gif)
   * (a more schematical approach is fine I think)
-* offers a way to change the keyboard mapping mode
-  * add this to the Misc settings menu? Or can we even add more settings categories, like "input", in which this item could be put?
 * offered a way to quickly create a new savestate without overwriting the old state: it automatically appended numbers to the filename.
   * suggest to use the same naming suggestion by adding a 4-digit number to the generated name, until that filename is not used.
   * if an existing name is selected, better ask the user to confirm before overwriting.
@@ -51,6 +49,7 @@
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 * A way to create an insert a new blank empty disk image in the disk menu
+* Make more settings groups into specific Settings sub menus, e.g. "Input settings" (and look for settings that would fit in there).
 * Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
 * Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
 * Debugger:
@@ -270,3 +269,4 @@
 * When browsing for media, it shows only short cuts to file pools which actually exist and are non-empty folders and names them according to the file type ("ROM pool" instead of "file pool"). (Currently Dear ImGUI shows also unused file pools, which is not useful and possibly only confusing.)
   * Suggestion to dynamically add bookmarks to the file browsers for the filepool filetypes (ROM/disk/tape) which point to their respective filepool paths for these filetypes, but only if they contain subdirectories or files with extensions that belong to that filetype. Name could be "<human readable filetype> pool <N>" where N is left out when there's only one bookmark to add.
 * Z80/R800 CPU frequency setting
+* OSD-menu offers a way to change the keyboard mapping mode
