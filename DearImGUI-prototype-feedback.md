@@ -3,8 +3,6 @@
 * When trying to save a state or replay with auto-generated name, it overwrites a previous state/replay, without even asking for confirmation. See next section for suggestions on how to improve.
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
-* makes it easy to find extensions you need (Human readable name (Manufacturer + type + name) and type). 
-  * We could add a filter option that is now also for machines (on type) with the readability stuff is described
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
   * this is what it looks like in blueMSX: 
     ![](https://cdn.discordapp.com/attachments/796136044202426408/1150404064190943303/BlueMSX_Input_Mapping.gif)
@@ -270,3 +268,5 @@
   * Suggestion to dynamically add bookmarks to the file browsers for the filepool filetypes (ROM/disk/tape) which point to their respective filepool paths for these filetypes, but only if they contain subdirectories or files with extensions that belong to that filetype. Name could be "<human readable filetype> pool <N>" where N is left out when there's only one bookmark to add.
 * Z80/R800 CPU frequency setting
 * OSD-menu offers a way to change the keyboard mapping mode
+* makes it easy to find extensions you need (Human readable name (Manufacturer + type + name) and type). 
+  * We could add a filter option that is now also for machines (on type) with the readability stuff is described
