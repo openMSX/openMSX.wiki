@@ -1,5 +1,4 @@
 # Bugs, to be fixed
-* When typing in a custom name when saving a replay by typing something over the suggested name, it's still saved by the auto-generated name
 * When trying to save a state or replay with auto-generated name, it overwrites a previous state/replay, without even asking for confirmation. See next section for suggestions on how to improve.
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
@@ -270,3 +269,4 @@
 * OSD-menu offers a way to change the keyboard mapping mode
 * makes it easy to find extensions you need (Human readable name (Manufacturer + type + name) and type). 
   * We could add a filter option that is now also for machines (on type) with the readability stuff is described
+* When typing in a custom name when saving a replay by typing something over the suggested name, it's still saved by the auto-generated name
