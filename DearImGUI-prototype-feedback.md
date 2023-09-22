@@ -267,7 +267,7 @@
 * When typing in a custom name when saving a replay by typing something over the suggested name, it's still saved by the auto-generated name
 * The text in the reverse bar is positioned a bit strangely (would have expected that it was centered)
 * When trying to save a state or replay with auto-generated name, it overwrites a previous state/replay, without even asking for confirmation. See next section for suggestions on how to improve.
-* offered a way to quickly create a new savestate without overwriting the old state: it automatically appended numbers to the filename.
+* OSD-menu offered a way to quickly create a new savestate without overwriting the old state: it automatically appended numbers to the filename.
   * suggest to use the same naming suggestion by adding a 4-digit number to the generated name, until that filename is not used.
   * if an existing name is selected, better ask the user to confirm before overwriting.
   * this should also extend to replays of course (although these are not in the OSD menu)
