@@ -12,8 +12,6 @@
   * this should also extend to replays of course (although these are not in the OSD menu)
 
 # Minor issues... would be nice to be fixed
-* The text in the reverse bar is positioned a bit strangely (would have expected that it was centered): 
-![image](https://github.com/openMSX/openMSX/assets/12675978/1c4ab325-bfd5-48f9-bc2d-fcb2253a7312)
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
@@ -272,3 +270,4 @@
 * makes it easy to find extensions you need (Human readable name (Manufacturer + type + name) and type). 
   * We could add a filter option that is now also for machines (on type) with the readability stuff is described
 * When typing in a custom name when saving a replay by typing something over the suggested name, it's still saved by the auto-generated name
+* The text in the reverse bar is positioned a bit strangely (would have expected that it was centered)
