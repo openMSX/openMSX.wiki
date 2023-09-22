@@ -27,10 +27,16 @@
 * Explicit save/load settings and control auto-save of settings.
 
 # Left-overs before what we have now is ready for main stream
-* About menu
+* About menu:
+  * Add copyright info
+  * Add license info (GPL2)
+  * Add openMSX logo
+  * Perhaps add build date (may need build system changes)
 * Help menu
+  * Put links to the manuals there, just like PyQt Catapult
 * Do we want to keep that "All settings menu"? It contains a lot of complex stuff and is also very technical (no human readable names). On the other hand, if someone needs an obscure setting, it *can* be found there.
-* Remove ImGUI Demo window
+* ImGUI Demo window
+  * Make more hidden, e.g. don't include it in a release build
 
 # Open
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
