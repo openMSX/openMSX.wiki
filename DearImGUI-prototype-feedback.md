@@ -11,7 +11,11 @@
   * Add copyright info
   * Add license info (GPL2)
   * Add openMSX logo
+    * [Wouter] Good idea, though not required before we merge to master. (But see the load-state code for how to (lazily) load and show an image in ImGui).
   * Perhaps add build date (may need build system changes)
+    * [Wouter] I don't like a build-**date**, instead we can show the build-**revision** (like we already show in the main title-bar).
+      * Having the actual build-date would force a recompile and relink on every build, even if nothing has changed.
+      * It's not very informative, and possibly even misleading (e.g. a recent build of an old version of the code).
 * Help menu
   * Put links to the manuals there, just like PyQt Catapult
 
