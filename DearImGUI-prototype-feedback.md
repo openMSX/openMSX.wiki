@@ -6,8 +6,6 @@
     ![](https://cdn.discordapp.com/attachments/796136044202426408/1150404064190943303/BlueMSX_Input_Mapping.gif)
   * (a more schematical approach is fine I think)
 
-# Minor issues... would be nice to be fixed
-
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
 * Ren-Sha Turbo control
@@ -17,13 +15,6 @@
 * for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
   * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
 * direct accessible button to set to 100% speed
-* Explicit save/load settings and control auto-save of settings.
-
-# Features the PyQt Catapult has, which we might want to have (and are not implemented yet)
-* FPS indicator in status bar
-* Disk manipulator GUI
-* Cheat finder GUI
-* Trainer selection GUI
 * Explicit save/load settings and control auto-save of settings.
 
 # Left-overs before what we have now is ready for main stream
@@ -37,6 +28,19 @@
 * Do we want to keep that "All settings menu"? It contains a lot of complex stuff and is also very technical (no human readable names). On the other hand, if someone needs an obscure setting, it *can* be found there.
 * ImGUI Demo window
   * Make more hidden, e.g. don't include it in a release build
+
+***
+Once the sections above are empty, we can merge the 'imgui' branch into 'master'.
+***
+
+# Minor issues... would be nice to be fixed
+
+# Features the PyQt Catapult has, which we might want to have (and are not implemented yet)
+* FPS indicator in status bar
+* Disk manipulator GUI
+* Cheat finder GUI
+* Trainer selection GUI
+* Explicit save/load settings and control auto-save of settings.
 
 # Open
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
