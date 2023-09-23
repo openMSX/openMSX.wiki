@@ -14,9 +14,6 @@
   * Perhaps add build date (may need build system changes)
 * Help menu
   * Put links to the manuals there, just like PyQt Catapult
-* Do we want to keep that "All settings menu"? It contains a lot of complex stuff and is also very technical (no human readable names). On the other hand, if someone needs an obscure setting, it *can* be found there.
-* ImGUI Demo window
-  * Make more hidden, e.g. don't include it in a release build
 
 ***
 Once the sections above are empty, we can merge the 'imgui' branch into 'master'.
@@ -281,3 +278,6 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
   * suggest to use the same naming suggestion by adding a 4-digit number to the generated name, until that filename is not used.
   * if an existing name is selected, better ask the user to confirm before overwriting.
   * this should also extend to replays of course (although these are not in the OSD menu)
+* Do we want to keep that "All settings menu"? It contains a lot of complex stuff and is also very technical (no human readable names). On the other hand, if someone needs an obscure setting, it *can* be found there.
+* ImGUI Demo window
+  * Make more hidden, e.g. don't include it in a release build
