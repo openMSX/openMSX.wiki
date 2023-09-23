@@ -6,17 +6,6 @@
     ![](https://cdn.discordapp.com/attachments/796136044202426408/1150404064190943303/BlueMSX_Input_Mapping.gif)
   * (a more schematical approach is fine I think)
 
-# Features Catapult has, which we might want to have (and are not implemented yet?)
-* FPS indicator in status bar
-* Ren-Sha Turbo control
-* Setting of printer log file
-* MIDI in and out setting (including input and log files, but I guess that is not too useful)
-* Sample in setting (including input file) for turboR sampling unit
-* for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
-  * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
-* direct accessible button to set to 100% speed
-* Explicit save/load settings and control auto-save of settings.
-
 # Left-overs before what we have now is ready for main stream
 * About menu:
   * Add copyright info
@@ -34,6 +23,17 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 ***
 
 # Minor issues... would be nice to be fixed
+
+# Features Catapult has, which we might want to have (and are not implemented yet?)
+* FPS indicator in status bar
+* Ren-Sha Turbo control
+* Setting of printer log file
+* MIDI in and out setting (including input and log files, but I guess that is not too useful)
+* Sample in setting (including input file) for turboR sampling unit
+* for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
+  * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
+* direct accessible button to set to 100% speed
+* Explicit save/load settings and control auto-save of settings.
 
 # Features the PyQt Catapult has, which we might want to have (and are not implemented yet)
 * FPS indicator in status bar
