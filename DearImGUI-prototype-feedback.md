@@ -8,8 +8,6 @@
 
 # Left-overs before what we have now is ready for main stream
 * About menu:
-  * Add openMSX logo
-    * [Wouter] Good idea, though not required before we merge to master. (But see the load-state code for how to (lazily) load and show an image in ImGui).
 * Help menu
   * Put links to the manuals there, just like PyQt Catapult
     * FAQ
@@ -282,3 +280,4 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 * Do we want to keep that "All settings menu"? It contains a lot of complex stuff and is also very technical (no human readable names). On the other hand, if someone needs an obscure setting, it *can* be found there.
 * ImGUI Demo window
   * Make more hidden, e.g. don't include it in a release build
+* Add openMSX logo in about menu.
