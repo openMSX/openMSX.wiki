@@ -1,6 +1,4 @@
 # Bugs, to be fixed
-* `ImGuiFileDialogFlags_CaseInsensitiveExtention` doesn't seem to have an effect. It only shows files that match the lower case extensions from the filters.
-    * [Wouter] Fixed, I think. Problem is in the upstream ImGuiFileDialog project. I submitted a bug report. But still need to sync with how the bug(?) gets fixed there.
 * MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system:
   ![image](https://github.com/openMSX/openMSX/assets/12675978/6c35f46b-86b7-4e79-b8c2-fb04ab86488f)
   (Manuel: looks fine on my system)
@@ -294,3 +292,5 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 * ImGUI Demo window
   * Make more hidden, e.g. don't include it in a release build
 * Add openMSX logo in about menu.
+* `ImGuiFileDialogFlags_CaseInsensitiveExtention` doesn't seem to have an effect. It only shows files that match the lower case extensions from the filters.
+    * Fixed. Was a bug in the upstream ImGuiFileDialog project. I submitted a bug report. Bug was confirmed, and fixed (in the same way as I proposed).
