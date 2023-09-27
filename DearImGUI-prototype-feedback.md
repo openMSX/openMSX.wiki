@@ -2,12 +2,6 @@
 * MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system:
   ![image](https://github.com/openMSX/openMSX/assets/12675978/6c35f46b-86b7-4e79-b8c2-fb04ab86488f)
   (Manuel: looks fine on my system)
-* Uncaught exception in this scenario: 
-  1) start up fresh openMSX
-  2) open Cartridge Slot A
-  3) select a ROM file (or the current selection), e.g. /tmp/bla.rom
-  4) click Apply and then click OK
-  5) hover on Cartridge Slot A or on Extensions -> Remove -> `Uncaught exception: File "/tmp/bla.rom (1)" not found`
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
@@ -294,3 +288,9 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 * Add openMSX logo in about menu.
 * `ImGuiFileDialogFlags_CaseInsensitiveExtention` doesn't seem to have an effect. It only shows files that match the lower case extensions from the filters.
     * Fixed. Was a bug in the upstream ImGuiFileDialog project. I submitted a bug report. Bug was confirmed, and fixed (in the same way as I proposed).
+* Uncaught exception in this scenario: 
+  1) start up fresh openMSX
+  2) open Cartridge Slot A
+  3) select a ROM file (or the current selection), e.g. /tmp/bla.rom
+  4) click Apply and then click OK
+  5) hover on Cartridge Slot A or on Extensions -> Remove -> `Uncaught exception: File "/tmp/bla.rom (1)" not found`
