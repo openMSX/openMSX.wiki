@@ -3,6 +3,7 @@
 * MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system:
   ![image](https://github.com/openMSX/openMSX/assets/12675978/6c35f46b-86b7-4e79-b8c2-fb04ab86488f)
   (Manuel: looks fine on my system)
+* MP83 reports that openMSX quits/crashes in some scenario where he hovers the "Remove" option in the Extensions menu, after just selecting a cartridge for a slot.
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
