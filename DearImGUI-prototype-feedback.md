@@ -1,4 +1,5 @@
 # Bugs, to be fixed
+* `ImGuiFileDialogFlags_CaseInsensitiveExtention` doesn't seem to have an effect. It only shows files that match the lower case extensions from the filters.
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
