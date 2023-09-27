@@ -11,7 +11,6 @@
   * (a more schematical approach is fine I think)
 
 # Left-overs before what we have now is ready for main stream
-* About menu:
 * Help menu
   * Put links to the manuals there, just like PyQt Catapult
     * FAQ
@@ -23,6 +22,7 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 ***
 
 # Minor issues... would be nice to be fixed
+* (none at the moment)
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
@@ -42,6 +42,9 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 * Trainer selection GUI
 * Explicit save/load settings and control auto-save of settings.
 
+# Features the separate (Qt) debugger has, which we might want to have and are not implemented yet:
+* Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
+
 # Open
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
     * I don't know what a good solution could be.
@@ -54,7 +57,6 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 * Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
 * Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
 * Debugger:
-  * Keyboard shortcuts in the debugger are missing (compared to the separate debugger) - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
   * [David] Have textfields used for numerical input understand decimal and hexadecimal inputs
     * mostly spoiled from other programs, but it would be nice if entering 100 or 0x64 or #64 would be allowed in the memory viewer. I'm even more spoiled and would like it if I could enter '2*12+0x8000' as address...
         * [Wouter] Good idea. And we do already follow this rule a bit, e.g. a breakpoint address can be entered as `0x5f`, `95` or `CHMOD` (when the appropriate symbol file is loaded). It would be good to give a list of locations where we don't yet do this.
@@ -84,8 +86,6 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
     * manual toggle of the NTSC/PAL bit of the VDP
     * tron tool (move to debugger?)
     * TAS tools (cursors, frame counter, lag counter - see also TAS mode)
-* Speed settings submenu (remove from Misc).
-  * All current settings from the Misc settings menu above the separation line.
 * Show the currently running software ("guess_title" based?) on some useful places, e.g. in the list of instances or in the current machine info.
 * Add a way to reset the layout. (Or better: of one specific window). Apparently it is possible to 'lose' a window and then there's no easy way to get it back. Suggestion from MP83: on a menu item that shows a window (which shows a checkmark when the window is open), add a right-click drop down with an option to restore it to the default position.
 
