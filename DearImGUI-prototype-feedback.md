@@ -4,7 +4,12 @@
 * MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system:
   ![image](https://github.com/openMSX/openMSX/assets/12675978/6c35f46b-86b7-4e79-b8c2-fb04ab86488f)
   (Manuel: looks fine on my system)
-* MP83 reports that openMSX quits/crashes in some scenario where he hovers the "Remove" option in the Extensions menu, after just selecting a cartridge for a slot.
+* Uncaught exception in this scenario: 
+  1) start up fresh openMSX
+  2) open Cartridge Slot A
+  3) select a ROM file (or the current selection), e.g. /tmp/bla.rom
+  4) click Apply and then click OK
+  5) hover on Cartridge Slot A or on Extensions -> Remove -> `Uncaught exception: File "/tmp/bla.rom (1)" not found`
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
