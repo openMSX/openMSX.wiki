@@ -1,5 +1,8 @@
 # Bugs, to be fixed
 * `ImGuiFileDialogFlags_CaseInsensitiveExtention` doesn't seem to have an effect. It only shows files that match the lower case extensions from the filters.
+* MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system:
+  ![image](https://github.com/openMSX/openMSX/assets/12675978/6c35f46b-86b7-4e79-b8c2-fb04ab86488f)
+  (Manuel: looks fine on my system)
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
