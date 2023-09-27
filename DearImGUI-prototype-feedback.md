@@ -54,6 +54,7 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 * Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
 * Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
 * Debugger:
+  * Keyboard shortcuts in the debugger are missing (compared to the separate debugger) - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
   * [David] Have textfields used for numerical input understand decimal and hexadecimal inputs
     * mostly spoiled from other programs, but it would be nice if entering 100 or 0x64 or #64 would be allowed in the memory viewer. I'm even more spoiled and would like it if I could enter '2*12+0x8000' as address...
         * [Wouter] Good idea. And we do already follow this rule a bit, e.g. a breakpoint address can be entered as `0x5f`, `95` or `CHMOD` (when the appropriate symbol file is loaded). It would be good to give a list of locations where we don't yet do this.
