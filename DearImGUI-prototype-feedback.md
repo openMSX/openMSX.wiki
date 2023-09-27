@@ -103,6 +103,7 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 * (As requested by some users): allow users to add a button in a custom buttons panel, define its label and color and a Tcl/console command that must be executed when clicked. See also https://github.com/openMSX/openMSX/issues/115
 
 # Tweaking
+* Use proportional fonts where possible and monospaced where needed. Makes the GUI look less technical and thus more friendly.
 * Tweak initial size, position of the windows:
     * From one session to the next, 'Dear ImGui' is very good in remembering the size, position, docking, ... status of the different windows. Or the width of the columns in a table, etc. This is a very nice feature.
     * Though a disadvantage is that, when you're still developing a new window, so changing the layout, adding new sub-widgets etc, you're typically not testing against the initial state but against the previous saved state.
