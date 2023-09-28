@@ -48,6 +48,7 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
     * I don't know what a good solution could be.
     * [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX".
+  * Idea: unhide the cursor when any ImGUI window is open.
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 * Add a way to disable reverse (some people want that, because they use large hard disk images and the extra start-up time is annoying them).
