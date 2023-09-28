@@ -1,5 +1,5 @@
 # Bugs, to be fixed
-* MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system:
+* MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system on one monitor, but not on the other:
   ![image](https://github.com/openMSX/openMSX/assets/12675978/6c35f46b-86b7-4e79-b8c2-fb04ab86488f)
   (Manuel: looks fine on my system)
 
