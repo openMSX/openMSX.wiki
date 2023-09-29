@@ -1,7 +1,5 @@
 # Bugs, to be fixed
-* MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system on one monitor, but not on the other:
-  ![image](https://github.com/openMSX/openMSX/assets/12675978/6c35f46b-86b7-4e79-b8c2-fb04ab86488f)
-  (Manuel: looks fine on my system)
+* (none at the moment)
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
@@ -295,3 +293,7 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
   3) select a ROM file (or the current selection), e.g. /tmp/bla.rom
   4) click Apply and then click OK
   5) hover on Cartridge Slot A or on Extensions -> Remove -> `Uncaught exception: File "/tmp/bla.rom (1)" not found`
+
+# Bugs that we can't or won't fix:
+* MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system on one monitor, but not on the other:
+  ![image](https://github.com/openMSX/openMSX/assets/12675978/6c35f46b-86b7-4e79-b8c2-fb04ab86488f)
