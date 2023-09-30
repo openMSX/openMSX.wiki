@@ -8,11 +8,7 @@
   * (a more schematical approach is fine I think)
 
 # Left-overs before what we have now is ready for main stream
-* Help menu
-  * Put links to the manuals there, just like PyQt Catapult
-    * FAQ
-    * Setup Guide
-    * User's Manual
+* (none at the moment)
 
 ***
 Once the sections above are empty, we can merge the 'imgui' branch into 'master'.
@@ -293,6 +289,11 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
   3) select a ROM file (or the current selection), e.g. /tmp/bla.rom
   4) click Apply and then click OK
   5) hover on Cartridge Slot A or on Extensions -> Remove -> `Uncaught exception: File "/tmp/bla.rom (1)" not found`
+* Help menu
+  * Put links to the manuals there, just like PyQt Catapult
+    * FAQ
+    * Setup Guide
+    * User's Manual
 
 # Bugs that we can't or won't fix:
 * MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system on one monitor, but not on the other:
