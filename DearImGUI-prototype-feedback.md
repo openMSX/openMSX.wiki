@@ -1,5 +1,5 @@
 # Bugs, to be fixed
-* (none at the moment)
+* Can't use host PC joystick, as button0 triggers the toggle/docking of the top menu bar
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
