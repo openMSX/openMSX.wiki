@@ -26,14 +26,14 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 * for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
   * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
 * direct accessible button to set to 100% speed
-* Explicit save/load settings and control auto-save of settings.
+* Explicit save settings as... and load settings
 
 # Features the PyQt Catapult has, which we might want to have (and are not implemented yet)
 * FPS indicator in status bar
 * Disk manipulator GUI
 * Cheat finder GUI
 * Trainer selection GUI
-* Explicit save/load settings and control auto-save of settings.
+* Explicit save settings as... and load settings
 
 # Features the separate (Qt) debugger has, which we might want to have and are not implemented yet:
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
