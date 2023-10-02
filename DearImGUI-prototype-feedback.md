@@ -66,7 +66,7 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
   * iomap
   * Trainer
 * Add special settings:
-  * file pools
+  * file pools: should be quite nice to be able to add locations by using a directory browser. E.g. let the user point to his system ROMs instead of having him copy the ROMs into the 'right' location.
   * PSG profile
 * Explicit save/load settings?
 * Re-implement some of the 'toggle_*' Tcl scripts in ImGui:
