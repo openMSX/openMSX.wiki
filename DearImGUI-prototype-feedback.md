@@ -1,5 +1,5 @@
 # Bugs, to be fixed
-* Can't use host PC joystick, as button0 triggers the toggle/docking of the top menu bar
+* Doesn't build on Dingux (which has OpenGL disabled). Check with mth whether we can enable OpenGL or whether to drop the port.
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
@@ -294,6 +294,7 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
     * FAQ
     * Setup Guide
     * User's Manual
+* Can't use host PC joystick, as button0 triggers the toggle/docking of the top menu bar
 
 # Bugs that we can't or won't fix:
 * MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system on one monitor, but not on the other:
