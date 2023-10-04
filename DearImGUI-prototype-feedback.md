@@ -15,7 +15,7 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 ***
 
 # Minor issues... would be nice to be fixed
-* (none at the moment)
+* Users expect an easy way to go back one folder in the file browser. The 'reset search' button seems to be like it, but it isn't... this causes some confusion.
 
 # Features Catapult has, which we might want to have (and are not implemented yet?)
 * FPS indicator in status bar
