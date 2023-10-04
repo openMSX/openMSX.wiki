@@ -17,7 +17,9 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 # Minor issues... would be nice to be fixed
 * Users expect an easy way to go back one folder in the file browser. The 'reset search' button seems to be like it, but it isn't... this causes some confusion.
 
-# Features Catapult has, which we might want to have (and are not implemented yet?)
+# Features that our other applications have, which we might want to port to ImGUI:
+
+## (wx)Catapult
 * FPS indicator in status bar
 * Ren-Sha Turbo control
 * Setting of printer log file
@@ -27,15 +29,16 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
   * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
 * direct accessible button to set to 100% speed
 * Explicit save settings as... and load settings
+* Create screenshot
 
-# Features the PyQt Catapult has, which we might want to have (and are not implemented yet)
+## PyQt Catapult
 * FPS indicator in status bar
 * Disk manipulator GUI
 * Cheat finder GUI
 * Trainer selection GUI
 * Explicit save settings as... and load settings
 
-# Features the separate (Qt) debugger has, which we might want to have and are not implemented yet:
+## (Qt) debugger:
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
 
 # Open
@@ -45,43 +48,48 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
   * Idea: unhide the cursor when any ImGUI window is open.
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
+## General GUI
+* Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
+* Explicit save/load settings?
+* Show the currently running software ("guess_title" based?) on some useful places, e.g. in the list of instances or in the current machine info.
+* Add a way to reset the layout. (Or better: of one specific window). Apparently it is possible to 'lose' a window and then there's no easy way to get it back. Suggestion from MP83: on a menu item that shows a window (which shows a checkmark when the window is open), add a right-click drop down with an option to restore it to the default position.
+
+## Console functionality that could use a GUI
 * Add a way to disable reverse (some people want that, because they use large hard disk images and the extra start-up time is annoying them).
 * A way to create an insert a new blank empty disk image in the disk menu
-* Make more settings groups into specific Settings sub menus, e.g. "Input settings" (and look for settings that would fit in there).
-* Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
-* Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
-* Debugger:
-  * [David] Have textfields used for numerical input understand decimal and hexadecimal inputs
-    * mostly spoiled from other programs, but it would be nice if entering 100 or 0x64 or #64 would be allowed in the memory viewer. I'm even more spoiled and would like it if I could enter '2*12+0x8000' as address...
-        * [Wouter] Good idea. And we do already follow this rule a bit, e.g. a breakpoint address can be entered as `0x5f`, `95` or `CHMOD` (when the appropriate symbol file is loaded). It would be good to give a list of locations where we don't yet do this.
-  * Add support for missing symbol file formats (HiTech-C, asmsx, VASM).
-  * [David] Extra wizard for most common breakpoint conditions. Now you can enter any TCL string, but even a simply dropdown list with some common expressions that you can alter would be nice, stuff like "[reg A] == 0" and the other examples currently in the manual.
-* Add (more) tools to the menu:
+* For the tools menu:
   * Video recording tool
   * Audio recording tool (channel recorder)
   * (Partial) disk manipulator GUI, e.g. to import files, save as dsk, create empty disk image, etc. - as already present in the PyQt Catapult
-  * TAS tools (see TAS mode)
   * Screen shot
   * slot map
   * iomap
   * Trainer
-* Add special settings:
-  * file pools: should be quite nice to be able to add locations by using a directory browser. E.g. let the user point to his system ROMs instead of having him copy the ROMs into the 'right' location.
-  * PSG profile
-* Explicit save/load settings?
-* Re-implement some of the 'toggle_*' Tcl scripts in ImGui:
-    * VU-meters (very useful to see which devices are used to play sound)
-    * Music keyboard (for reverse engineering music)
-    * Sprite Locator (if not already present in the debugger)
-    * SCC viewer (view SCC waveforms, debugger?)
-    * FPS viewer (see also remark about toggle_info_panel like functionality or a 'status bar')
-    * raster view (move to debugger?)
-    * VDP busy meter
-    * manual toggle of the NTSC/PAL bit of the VDP
-    * tron tool (move to debugger?)
-    * TAS tools (cursors, frame counter, lag counter - see also TAS mode)
-* Show the currently running software ("guess_title" based?) on some useful places, e.g. in the list of instances or in the current machine info.
-* Add a way to reset the layout. (Or better: of one specific window). Apparently it is possible to 'lose' a window and then there's no easy way to get it back. Suggestion from MP83: on a menu item that shows a window (which shows a checkmark when the window is open), add a right-click drop down with an option to restore it to the default position.
+
+## Functionality from OSD scripts
+* Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
+* For the tools menu:
+  * TAS tools (see TAS mode)
+* VU-meters (very useful to see which devices are used to play sound)
+* Music keyboard (for reverse engineering music)
+* Sprite Locator (if not already present in the debugger)
+* SCC viewer (view SCC waveforms, debugger?)
+* FPS viewer (see also remark about toggle_info_panel like functionality or a 'status bar')
+* raster view (move to debugger?)
+* VDP busy meter
+* manual toggle of the NTSC/PAL bit of the VDP
+* tron tool (move to debugger?)
+
+## Debugger
+* [David] Have textfields used for numerical input understand decimal and hexadecimal inputs
+  * mostly spoiled from other programs, but it would be nice if entering 100 or 0x64 or #64 would be allowed in the memory viewer. I'm even more spoiled and would like it if I could enter '2*12+0x8000' as address...
+      * [Wouter] Good idea. And we do already follow this rule a bit, e.g. a breakpoint address can be entered as `0x5f`, `95` or `CHMOD` (when the appropriate symbol file is loaded). It would be good to give a list of locations where we don't yet do this.
+* Add support for missing symbol file formats (HiTech-C, asmsx, VASM).
+* [David] Extra wizard for most common breakpoint conditions. Now you can enter any TCL string, but even a simply dropdown list with some common expressions that you can alter would be nice, stuff like "[reg A] == 0" and the other examples currently in the manual.
+
+## Special settings
+* file pools: should be quite nice to be able to add locations by using a directory browser. E.g. let the user point to his system ROMs instead of having him copy the ROMs into the 'right' location.
+* PSG profile
 
 # Ideas for new GUI features
 * Show date/time in the list of savestates/replays. Even more luxury: show some of the data from the file as well (e.g. current machine time, length (in time, for replays), anything that can help the user to better recognize the file he's selecting.
@@ -118,7 +126,9 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 * [David] Symbols depending on current memory layout/slot selection/active rompage in cartridge. I'm currently working on a bigger project, and several routines have the same address but in different rompages, having the correct symbol name would be nice. At the moment if multiple symbols have the same value you're never sure if you see the correct name. Of course, if there are multiple rompages that have routines at the same address, you are never sure if you display the correct label especially if you have some interslot call routines (Remember the MSX BIOS :RST #30,DB destslot,DW destaddress). But otherwise when stepping through your code that you are debugging using the symbolnames with regards to the current slotlayout should be "close enough".
     * [Wouter] As a prerequisite this requires a symbol file format with information about rom mapper pages.
 
-# Good ideas, but not easily implementable in (the current version of) Dear ImGui
+# Things that will not be implemented for now
+
+## Not easily implementable in (the current version of) Dear ImGui
 * all lists allow a quick select/search by pressing the first letter. E.g. if I press "P" the list scrolls to the first item that starts with "P".
     * [Wouter] I tried, but currently it's not easy to customize ImGui widgets with extra keyboard functionality. There is work being done (in upstream Dear ImGui) to improve this, but it seems it progressing slowly. This [issue](https://github.com/ocornut/imgui/issues/2637) talks about it.
     * The reason why this isn't part of the standard Dear ImGui ListBox/ComboBox is that those widgets don't need to contain (only) text (and also not necessarily sorted). So in general ImGui can't always know what keyboard input should do.
@@ -128,14 +138,14 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
     * Maybe we can instead solve this via examples and documentation. Maybe even a screen-capture-video of how to construct the layout in the previous example image (and ideally more than one example, to show that people can really customize the layout for their specific use case).
       * I don't think this is very easy to set up for most users... Can we help them better? E.g. by some default setups that can be loaded?
 
-# Strong points the OSD menu had, which we will not (or should not) recreate
+## OSD menu stuff
 * long items are automatically scrolled.
     * Was a hack for the OSD infrastructure, would be weird in a 'real' GUI. If a long item isn't readable then point it out specifically, and then we can add scroll bars.
 * shows the current machine, as we're operating on that one (e.g. when changing media, extensions, pluggables etc.)
     * Current machine is shown at the top in the 'Select MSX Machine' (fold open the 'Current machine' tree-node to see all details). Isn't that sufficient? If not then please create a mock-up for how it should look.
       * The only viable solution I see is to put all machine-specific stuff under a single top-level 'machine' menu, containing Media and Connectors (at least). But that's probably going to hinder very common use cases elsewhere. I guess we should skip this.
 
-# Catapult points that we will/can not recreate
+## (wx)Catapult
 * as it uses the native OS file dialog, it also offers to rename files, reorganize folders etc. a bit. This is not supported in the Dear ImGUI file dialog and we will therefore not recreate that functionality.
 
 # Fixed or done.
