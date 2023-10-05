@@ -1,5 +1,5 @@
 # Bugs, to be fixed
-* Doesn't build on Dingux (which has OpenGL disabled). Check with mth whether we can enable OpenGL or whether to drop the port.
+* (none at the moment)
 
 # Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
 * (all important items are implemented)
@@ -144,6 +144,10 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 
 ## (wx)Catapult
 * as it uses the native OS file dialog, it also offers to rename files, reorganize folders etc. a bit. This is not supported in the Dear ImGUI file dialog and we will therefore not recreate that functionality.
+
+## Ports
+* Doesn't build on Dingux (which has OpenGL disabled). We must either support GLES or drop the port.
+* Doesn't build in Android (which has OpenGL disabled). We must either support GLES or drop the port.
 
 # Fixed or done.
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
