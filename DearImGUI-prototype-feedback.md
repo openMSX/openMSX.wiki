@@ -312,11 +312,12 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
     * Setup Guide
     * User's Manual
 * Can't use host PC joystick, as button0 triggers the toggle/docking of the top menu bar
-
-# Bugs that we can't or won't fix:
-* MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system on one monitor, but not on the other:
-  ![image](https://github.com/openMSX/openMSX/assets/12675978/6c35f46b-86b7-4e79-b8c2-fb04ab86488f)
 * contains a user friendly way to reassign the joystick mapping, see e-mail discussion about what this looks like in OSD-menu.
   * this is what it looks like in blueMSX: 
     ![](https://cdn.discordapp.com/attachments/796136044202426408/1150404064190943303/BlueMSX_Input_Mapping.gif)
   * (a more schematical approach is fine I think)
+
+# Bugs that we can't or won't fix:
+* MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system on one monitor, but not on the other:
+  ![image](https://github.com/openMSX/openMSX/assets/12675978/6c35f46b-86b7-4e79-b8c2-fb04ab86488f)
+
