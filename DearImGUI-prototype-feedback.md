@@ -39,10 +39,7 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
 
 # Open
-* [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
-    * I don't know what a good solution could be.
-    * [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX".
-  * Idea: unhide the cursor when any ImGUI window is open.
+* [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX".
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
@@ -316,6 +313,7 @@ Once the sections above are empty, we can merge the 'imgui' branch into 'master'
   * this is what it looks like in blueMSX: 
     ![](https://cdn.discordapp.com/attachments/796136044202426408/1150404064190943303/BlueMSX_Input_Mapping.gif)
   * (a more schematical approach is fine I think)
+* [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
 
 # Bugs that we can't or won't fix:
 * MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system on one monitor, but not on the other:
