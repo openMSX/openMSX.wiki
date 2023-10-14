@@ -1,16 +1,6 @@
 # Bugs, to be fixed
 * (none at the moment)
 
-# Strong points the OSD menu had, which we should recreate in the DearImGUI user interface
-* (all important items are implemented)
-
-# Left-overs before what we have now is ready for main stream
-* (none at the moment)
-
-***
-Once the sections above are empty, we can merge the 'imgui' branch into 'master'.
-***
-
 # Minor issues... would be nice to be fixed
 * Users expect an easy way to go back one folder in the file browser. The 'reset search' button seems to be like it, but it isn't... this causes some confusion.
 
