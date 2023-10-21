@@ -26,7 +26,6 @@
 ## PyQt Catapult
 * FPS indicator in status bar
 * Disk manipulator GUI
-* Cheat finder GUI
 * Explicit save settings as... and load settings
 
 ## (Qt) debugger:
@@ -310,6 +309,7 @@
   * (a more schematical approach is fine I think)
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
 * Trainer selection GUI
+* Cheat finder GUI
 
 # Bugs that we can't or won't fix:
 * MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system on one monitor, but not on the other:
