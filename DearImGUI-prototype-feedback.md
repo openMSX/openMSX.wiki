@@ -41,6 +41,7 @@
 * Explicit save/load settings?
 * Show the currently running software ("guess_title" based?) on some useful places, e.g. in the list of instances or in the current machine info.
 * Add a way to reset the layout. (Or better: of one specific window). Apparently it is possible to 'lose' a window and then there's no easy way to get it back. Suggestion from MP83: on a menu item that shows a window (which shows a checkmark when the window is open), add a right-click drop down with an option to restore it to the default position.
+    * There's already CTRL-TAB to find back windows (can also be used for keyboard navigation between windows).
 
 ## Console functionality that could use a GUI
 * Add a way to disable reverse (some people want that, because they use large hard disk images and the extra start-up time is annoying them).
