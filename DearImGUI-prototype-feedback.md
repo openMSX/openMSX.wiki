@@ -5,7 +5,7 @@
 * Users expect an easy way to go back one folder in the file browser. The 'reset search' button seems to be like it, but it isn't... this causes some confusion.
     * [Wouter] You can go back (=up) one (or more) folder(s) by clicking the buttons of the path itself (top row, e.g. the "/", "home", "/", "wouter", "/", ... button).
     * There's also a "reset to current path" button (top row, in front of the other buttons I just mentioned).
-    * The "Reset search" button reuses the same icon. But in the context it's still clear (at least to me).
+    * The "Reset search" button reuses the same icon. But in the context it's still clear (at least to me). And all buttons have tool-tips.
     * Whatever we change, as long as it's not the native file dialog, it will always take some getting used to.
     * I propose to move this item to the "bugs we can't / won't fix" section (and it's not even a bug).
 
