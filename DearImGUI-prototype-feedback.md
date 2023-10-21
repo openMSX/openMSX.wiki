@@ -22,7 +22,6 @@
 * FPS indicator in status bar
 * Disk manipulator GUI
 * Cheat finder GUI
-* Trainer selection GUI
 * Explicit save settings as... and load settings
 
 ## (Qt) debugger:
@@ -304,6 +303,7 @@
     ![](https://cdn.discordapp.com/attachments/796136044202426408/1150404064190943303/BlueMSX_Input_Mapping.gif)
   * (a more schematical approach is fine I think)
 * [Wouter] ImGui is not usable in fullscreen mode, because there we permanently hide the host cursor.
+* Trainer selection GUI
 
 # Bugs that we can't or won't fix:
 * MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system on one monitor, but not on the other:
