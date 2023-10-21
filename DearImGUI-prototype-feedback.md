@@ -52,7 +52,6 @@
   * Screen shot
   * slot map
   * iomap
-  * Trainer
 
 ## Functionality from OSD scripts
 * Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
