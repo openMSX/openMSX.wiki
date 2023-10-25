@@ -7,6 +7,7 @@
 
 # (Minor) usability issues... would be nice to be fixed
 * Users complain that when they drop a disk image on a machine with 1 drive, that they don't get any feedback that the disk was inserted. The OSD menu always showed a message. Can we do something similar? (The same happens for drops in any other media slot of which only 1 is present, so no pop-up is needed to select the specific slot.)
+* Is it clear (or how do we communicate that) right-click on a setting shows the default and can be used to reset a setting?
 * Users expect an easy way to go back one folder in the file browser. The 'reset search' button seems to be like it, but it isn't... this causes some confusion.
     * [Wouter] You can go back (=up) one (or more) folder(s) by clicking the buttons of the path itself (top row, e.g. the "/", "home", "/", "wouter", "/", ... button).
     * There's also a "reset to current path" button (top row, in front of the other buttons I just mentioned).
@@ -20,11 +21,10 @@
 * FPS indicator in status bar
 * Ren-Sha Turbo control
 * Setting of printer log file
-* MIDI in and out setting (including input and log files, but I guess that is not too useful)
+* MIDI in and out setting (including input and log files, but I guess that is not too useful). TODO: isn't just offering the pluggables good enough already?
 * Sample in setting (including input file) for turboR sampling unit
 * for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
   * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
-* direct accessible button to set to 100% speed
 * Create screenshot
 
 ## PyQt Catapult
@@ -35,7 +35,7 @@
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
 
 # Open
-* [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX".
+* [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX". I think we should make using the GUI without mouse easier/possible as soon as the ImGUI library permits us.
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
