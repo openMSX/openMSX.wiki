@@ -20,13 +20,11 @@
 * for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
   * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
 * direct accessible button to set to 100% speed
-* Explicit save settings as... and load settings
 * Create screenshot
 
 ## PyQt Catapult
 * FPS indicator in status bar
 * Disk manipulator GUI
-* Explicit save settings as... and load settings
 
 ## (Qt) debugger:
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
@@ -37,7 +35,6 @@
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
 * Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
-* Explicit save/load settings?
 * Show the currently running software ("guess_title" based?) on some useful places, e.g. in the list of instances or in the current machine info.
 * Add a way to reset the layout. (Or better: of one specific window). Apparently it is possible to 'lose' a window and then there's no easy way to get it back. Suggestion from MP83: on a menu item that shows a window (which shows a checkmark when the window is open), add a right-click drop down with an option to restore it to the default position.
     * There's already CTRL-TAB to find back windows (can also be used for keyboard navigation between windows).
@@ -131,6 +128,7 @@
 
 ## (wx)Catapult
 * as it uses the native OS file dialog, it also offers to rename files, reorganize folders etc. a bit. This is not supported in the Dear ImGUI file dialog and we will therefore not recreate that functionality.
+* Save settings, explicit save settings as... and load settings, auto-save settings on/of. These are considered too detailed/niche to appear in the GUI.
 
 ## Ports
 * Doesn't build on Dingux (which has OpenGL disabled). We must either support GLES or drop the port.
