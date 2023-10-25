@@ -1,5 +1,9 @@
 # Bugs, to be fixed
-* (none at the moment)
+* The OSD menu can still be called, but it doesn't work properly anymore. There are keybindings for it set in `share/scripts/keybindings.tcl`
+  * Shouldn't we remove the OSD menu code now? (But be careful, there are some things in it that are not strictly OSD menu code, like the quit handler.)
+
+# Issues related to ImGUI that block the release
+* Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
 
 # (Minor) usability issues... would be nice to be fixed
 * Users complain that when they drop a disk image on a machine with 1 drive, that they don't get any feedback that the disk was inserted. The OSD menu always showed a message. Can we do something similar? (The same happens for drops in any other media slot of which only 1 is present, so no pop-up is needed to select the specific slot.)
