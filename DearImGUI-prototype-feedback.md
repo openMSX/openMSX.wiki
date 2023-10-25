@@ -1,7 +1,8 @@
 # Bugs, to be fixed
 * (none at the moment)
 
-# Minor issues... would be nice to be fixed
+# (Minor) usability issues... would be nice to be fixed
+* Users complain that when they drop a disk image on a machine with 1 drive, that they don't get any feedback that the disk was inserted. The OSD menu always showed a message. Can we do something similar? (The same happens for drops in any other media slot of which only 1 is present, so no pop-up is needed to select the specific slot.)
 * Users expect an easy way to go back one folder in the file browser. The 'reset search' button seems to be like it, but it isn't... this causes some confusion.
     * [Wouter] You can go back (=up) one (or more) folder(s) by clicking the buttons of the path itself (top row, e.g. the "/", "home", "/", "wouter", "/", ... button).
     * There's also a "reset to current path" button (top row, in front of the other buttons I just mentioned).
