@@ -1,6 +1,6 @@
 # Bugs, to be fixed
-* The OSD menu can still be called, but it doesn't work properly anymore. There are keybindings for it set in `share/scripts/keybindings.tcl`
-  * Shouldn't we remove the OSD menu code now? (But be careful, there are some things in it that are not strictly OSD menu code, like the quit handler.)
+* TAS mode and (currently unused) quitmenu use generic OSD menu functionality, but the menu control is broken (cursor can't be moved).
+  * We should either replace these things with ImGUI alternatives (and then we can probably also remove *osd_menu.tcl), or make sure the controls work again. The menu stuff itself is still functional, as far as I can see.
 
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
