@@ -6,7 +6,7 @@
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
 
 # (Minor) usability issues... would be nice to be fixed
-* Users complain that when they drop a disk image on a machine with 1 drive, that they don't get any feedback that the disk was inserted. The OSD menu always showed a message. Can we do something similar? (The same happens for drops in any other media slot of which only 1 is present, so no pop-up is needed to select the specific slot.)
+* Users complain that when they drop a disk image on a machine with 1 drive, that they don't get any feedback that the disk was inserted. The OSD menu always showed a message. Can we do something similar? (The same happens for drops in any other media slot of which only 1 is present, so no pop-up is needed to select the specific slot.) An alternative to showing a message: show a pop up showing the current media situation of the running machine (highlighting the dropped item?) and fade it out shortly after.
 * Is it clear (or how do we communicate that) right-click on a setting shows the default and can be used to reset a setting?
 * Users expect an easy way to go back one folder in the file browser. The 'reset search' button seems to be like it, but it isn't... this causes some confusion.
     * [Wouter] You can go back (=up) one (or more) folder(s) by clicking the buttons of the path itself (top row, e.g. the "/", "home", "/", "wouter", "/", ... button).
