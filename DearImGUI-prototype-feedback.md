@@ -1,9 +1,4 @@
 # Bugs, to be fixed
-* Crash: 
-  1. open console
-  1. type s
-  1. press up key (to search backwards), first item is displayed
-  1. press down key (CRASHES)
 * The `screenshot` command used to skip OSD and other things that are not MSXy, but now it includes all ImGUI elements, like the top bar, icons, any open dialogs, etc.
 * TAS mode and (currently unused) quitmenu use generic OSD menu functionality, but the menu control is broken (cursor can't be moved).
   * We should either replace these things with ImGUI alternatives (and then we can probably also remove *osd_menu.tcl), or make sure the controls work again. The menu stuff itself is still functional, as far as I can see.
@@ -321,4 +316,8 @@
 * Cheat finder GUI
 * Add support for missing symbol file formats (HiTech-C, asmsx, VASM).
 * Disk manipulator GUI
-
+* Crash: 
+  1. open console
+  1. type s
+  1. press up key (to search backwards), first item is displayed
+  1. press down key (CRASHES)
