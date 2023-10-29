@@ -51,7 +51,6 @@
 * For the tools menu:
   * Video recording tool
   * Audio recording tool (channel recorder)
-  * (Partial) disk manipulator GUI, e.g. to import files, save as dsk, create empty disk image, etc. - as already present in the PyQt Catapult
   * Screen shot
   * slot map
   * iomap
