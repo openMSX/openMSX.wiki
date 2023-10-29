@@ -1,6 +1,7 @@
 # Bugs, to be fixed
 * TAS mode and (currently unused) quitmenu use generic OSD menu functionality, but the menu control is broken (cursor can't be moved).
   * We should either replace these things with ImGUI alternatives (and then we can probably also remove *osd_menu.tcl), or make sure the controls work again. The menu stuff itself is still functional, as far as I can see.
+* In "Tools > Disk Manipulator > Create new disk image > Select new file" this opens a modal browser window. But that closes the modal disk manipulator window. Should be fixed by properly (hierarchical) nesting on the windows (but this first requires a refactoring of the ImGuiOpenFile class).
 
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
@@ -29,7 +30,6 @@
 
 ## PyQt Catapult
 * FPS indicator in status bar
-* Disk manipulator GUI
 
 ## (Qt) debugger:
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
@@ -138,6 +138,10 @@
 ## Ports
 * Doesn't build on Dingux (which has OpenGL disabled). We must either support GLES or drop the port.
 * Doesn't build in Android (which has OpenGL disabled). We must either support GLES or drop the port.
+
+# Bugs that we can't or won't fix:
+* MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system on one monitor, but not on the other:
+  ![image](https://github.com/openMSX/openMSX/assets/12675978/6c35f46b-86b7-4e79-b8c2-fb04ab86488f)
 
 # Fixed or done.
 * [Manuel] When debug break is active, typing in the console feels very slow. Also when power is off.
@@ -310,8 +314,5 @@
 * Trainer selection GUI
 * Cheat finder GUI
 * Add support for missing symbol file formats (HiTech-C, asmsx, VASM).
-
-# Bugs that we can't or won't fix:
-* MP83 reports that there is some cropping on the left in the sprite viewer on his Windows system on one monitor, but not on the other:
-  ![image](https://github.com/openMSX/openMSX/assets/12675978/6c35f46b-86b7-4e79-b8c2-fb04ab86488f)
+* Disk manipulator GUI
 
