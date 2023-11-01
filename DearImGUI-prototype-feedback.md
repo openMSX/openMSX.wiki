@@ -20,7 +20,6 @@
 
 ## (wx)Catapult
 * FPS indicator in status bar
-* Ren-Sha Turbo control
 * Setting of printer log file
 * MIDI in and out setting (including input and log files, but I guess that is not too useful). TODO: isn't just offering the pluggables good enough already?
 * Sample in setting (including input file) for turboR sampling unit
@@ -321,3 +320,4 @@
   1. press down key (CRASHES)
 * The `screenshot` command used to skip OSD and other things that are not MSXy, but now it includes all ImGUI elements, like the top bar, icons, any open dialogs, etc.
 * In "Tools > Disk Manipulator > Create new disk image > Select new file" this opens a modal browser window. But that closes the modal disk manipulator window. Should be fixed by properly (hierarchical) nesting on the windows (but this first requires a refactoring of the ImGuiOpenFile class).
+* Ren-Sha Turbo control
