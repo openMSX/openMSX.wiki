@@ -1,6 +1,8 @@
 # Bugs, to be fixed
 * TAS mode and (currently unused) quitmenu use generic OSD menu functionality, but the menu control is broken (cursor can't be moved).
   * We should either replace these things with ImGUI alternatives (and then we can probably also remove *osd_menu.tcl), or make sure the controls work again. The menu stuff itself is still functional, as far as I can see.
+  * [Wouter] I think this is fixed: the OSD menu controls work again. Please verify, and if confirmed remove this item.
+    * Orthogonal: we can still port the TAS mode from OSD to ImGui, but that's already covered by another item (and not required for the first release)
 
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
