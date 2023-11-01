@@ -1,8 +1,4 @@
 # Bugs, to be fixed
-* TAS mode and (currently unused) quitmenu use generic OSD menu functionality, but the menu control is broken (cursor can't be moved).
-  * We should either replace these things with ImGUI alternatives (and then we can probably also remove *osd_menu.tcl), or make sure the controls work again. The menu stuff itself is still functional, as far as I can see.
-  * [Wouter] I think this is fixed: the OSD menu controls work again. Please verify, and if confirmed remove this item.
-    * Orthogonal: we can still port the TAS mode from OSD to ImGui, but that's already covered by another item (and not required for the first release)
 
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
@@ -322,3 +318,6 @@
 * In "Tools > Disk Manipulator > Create new disk image > Select new file" this opens a modal browser window. But that closes the modal disk manipulator window. Should be fixed by properly (hierarchical) nesting on the windows (but this first requires a refactoring of the ImGuiOpenFile class).
 * Ren-Sha Turbo control
 * Users complain that when they drop a disk image on a machine with 1 drive, that they don't get any feedback that the disk was inserted. The OSD menu always showed a message. Can we do something similar? (The same happens for drops in any other media slot of which only 1 is present, so no pop-up is needed to select the specific slot.)
+* TAS mode and (currently unused) quitmenu use generic OSD menu functionality, but the menu control is broken (cursor can't be moved).
+  * We should either replace these things with ImGUI alternatives (and then we can probably also remove *osd_menu.tcl), or make sure the controls work again. The menu stuff itself is still functional, as far as I can see.
+  * [Wouter] I think this is fixed: the OSD menu controls work again. Please verify, and if confirmed remove this item.
