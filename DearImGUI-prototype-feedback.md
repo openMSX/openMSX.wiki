@@ -16,9 +16,6 @@
 
 ## (wx)Catapult
 * FPS indicator in status bar
-* Setting of printer log file
-* MIDI in and out setting (including input and log files, but I guess that is not too useful). TODO: isn't just offering the pluggables good enough already?
-* Sample in setting (including input file) for turboR sampling unit
 * for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
   * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
 * Create screenshot
@@ -128,6 +125,9 @@
 ## (wx)Catapult
 * as it uses the native OS file dialog, it also offers to rename files, reorganize folders etc. a bit. This is not supported in the Dear ImGUI file dialog and we will therefore not recreate that functionality.
 * Save settings, explicit save settings as... and load settings, auto-save settings on/of. These are considered too detailed/niche to appear in the GUI.
+* Setting of printer log file
+* MIDI in and out setting (including input and log files, but I guess that is not too useful). TODO: isn't just offering the pluggables good enough already?
+* Sample in setting (including input file) for turboR sampling unit
 
 ## Ports
 * Doesn't build on Dingux (which has OpenGL disabled). We must either support GLES or drop the port.
