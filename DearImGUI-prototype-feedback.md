@@ -22,6 +22,8 @@
 
 ## PyQt Catapult
 * FPS indicator in status bar
+* Shows some info about the selected floppy disk image (size in kB, compressed or not)
+  * Can we add something like that in the Disk Drive X menu near the top?
 
 ## (Qt) debugger:
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
