@@ -26,9 +26,6 @@
 ## (Qt) debugger:
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
 
-# Open
-* [Manuel] Most GUIs can also be operated without mouse. The OSD can also be operated completely without it, as it was kind of started for the Dingoo A320, which doesn't have mouse or touch. I already saw that lots of things can be controlled with keyboard only in ImGUI (TAB, cursor keys, space). Just make use of that? Also, you could show the cursor once the input focus is not "the MSX". I think we should make using the GUI without mouse easier/possible as soon as the ImGUI library permits us.
-
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
 * Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
@@ -106,6 +103,7 @@
 # Things that will not be implemented for now
 
 ## Not easily implementable in (the current version of) Dear ImGui
+* Most GUIs can also be operated without mouse, e.g. the OSD could be operated completely without it. Lots of things can already be controlled with keyboard only in ImGUI (TAB, cursor keys, space). I think we should make using the GUI without mouse easier/possible as soon as the ImGUI library permits us. (Currently not yet.)
 * all lists allow a quick select/search by pressing the first letter. E.g. if I press "P" the list scrolls to the first item that starts with "P".
     * [Wouter] I tried, but currently it's not easy to customize ImGui widgets with extra keyboard functionality. There is work being done (in upstream Dear ImGui) to improve this, but it seems it progressing slowly. This [issue](https://github.com/ocornut/imgui/issues/2637) talks about it.
     * The reason why this isn't part of the standard Dear ImGui ListBox/ComboBox is that those widgets don't need to contain (only) text (and also not necessarily sorted). So in general ImGui can't always know what keyboard input should do.
