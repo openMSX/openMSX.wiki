@@ -28,7 +28,6 @@
 
 ## Console functionality that could use a GUI
 * Add a way to disable reverse (some people want that, because they use large hard disk images and the extra start-up time is annoying them).
-* A way to create an insert a new blank empty disk image in the disk menu
 * For the tools menu:
   * Video recording tool
   * Audio recording tool (channel recorder)
@@ -318,3 +317,4 @@
     * Click the ".." entry at the top of the directory listing.
     * Or you can go back (=up) one (or more) folder(s) by clicking the buttons of the path itself (top row, e.g. the "/", "home", "/", "wouter", "/", ... button).
 * Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
+* A way to create an insert a new blank empty disk image in the disk menu
