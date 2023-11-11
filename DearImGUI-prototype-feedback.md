@@ -16,8 +16,6 @@
 
 ## (wx)Catapult
 * FPS indicator in status bar
-* for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
-  * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
 * Create screenshot
 
 ## PyQt Catapult
@@ -323,3 +321,5 @@
 * TAS mode and (currently unused) quitmenu use generic OSD menu functionality, but the menu control is broken (cursor can't be moved).
   * We should either replace these things with ImGUI alternatives (and then we can probably also remove *osd_menu.tcl), or make sure the controls work again. The menu stuff itself is still functional, as far as I can see.
   * [Wouter] I think this is fixed: the OSD menu controls work again. Please verify, and if confirmed remove this item.
+* for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
+  * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
