@@ -5,12 +5,6 @@
 
 # (Minor) usability issues... would be nice to be fixed
 * Is it clear (or how do we communicate that) right-click on a setting shows the default and can be used to reset a setting?
-* Users expect an easy way to go back one folder in the file browser. The 'reset search' button seems to be like it, but it isn't... this causes some confusion.
-    * [Wouter] You can go back (=up) one (or more) folder(s) by clicking the buttons of the path itself (top row, e.g. the "/", "home", "/", "wouter", "/", ... button).
-    * There's also a "reset to current path" button (top row, in front of the other buttons I just mentioned).
-    * The "Reset search" button reuses the same icon. But in the context it's still clear (at least to me). And all buttons have tool-tips.
-    * Whatever we change, as long as it's not the native file dialog, it will always take some getting used to.
-    * I propose to move this item to the "bugs we can't / won't fix" section (and it's not even a bug).
 
 # Features that our other applications have, which we might want to port to ImGUI:
 
@@ -321,3 +315,6 @@
   * [Wouter] I think this is fixed: the OSD menu controls work again. Please verify, and if confirmed remove this item.
 * for extensions, it isn't shown yet whether it's working or not (for machines it is) - with the possible error
   * Note that for some reason, people really love to run the "Check configurations..." option to find out whether their system ROM set is complete. To tempt people into abandoning Catapult, we should probably create something similar. Probably means that we should really do something for the system ROMs for extensions or create some overview or a check tool in the Tools menu.
+* Users expect an easy way to go back one folder in the file browser. The 'reset search' button seems to be like it, but it isn't... this causes some confusion.
+    * Click the ".." entry at the top of the directory listing.
+    * Or you can go back (=up) one (or more) folder(s) by clicking the buttons of the path itself (top row, e.g. the "/", "home", "/", "wouter", "/", ... button).
