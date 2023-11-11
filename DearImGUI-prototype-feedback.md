@@ -22,7 +22,6 @@
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
-* Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
 * Show the currently running software ("guess_title" based?) on some useful places, e.g. in the list of instances or in the current machine info.
 * Add a way to reset the layout. (Or better: of one specific window). Apparently it is possible to 'lose' a window and then there's no easy way to get it back. Suggestion from MP83: on a menu item that shows a window (which shows a checkmark when the window is open), add a right-click drop down with an option to restore it to the default position.
     * There's already CTRL-TAB to find back windows (can also be used for keyboard navigation between windows).
@@ -318,3 +317,4 @@
 * Users expect an easy way to go back one folder in the file browser. The 'reset search' button seems to be like it, but it isn't... this causes some confusion.
     * Click the ".." entry at the top of the directory listing.
     * Or you can go back (=up) one (or more) folder(s) by clicking the buttons of the path itself (top row, e.g. the "/", "home", "/", "wouter", "/", ... button).
+* Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
