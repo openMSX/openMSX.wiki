@@ -14,8 +14,6 @@
 
 ## PyQt Catapult
 * FPS indicator in status bar
-* Shows some info about the selected floppy disk image (size in kB, compressed or not)
-  * Can we add something like that in the Disk Drive X menu near the top?
 
 ## (Qt) debugger:
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
@@ -318,3 +316,5 @@
     * Or you can go back (=up) one (or more) folder(s) by clicking the buttons of the path itself (top row, e.g. the "/", "home", "/", "wouter", "/", ... button).
 * Not all (even simple) keyboard shortcuts are shown in the menu items. E.g. I have F11 bound to 'toggle mute', but this isn't shown in the menu. 
 * A way to create an insert a new blank empty disk image in the disk menu
+* Shows some info about the selected floppy disk image (size in kB, compressed or not)
+  * Can we add something like that in the Disk Drive X menu near the top?
