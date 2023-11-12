@@ -38,7 +38,6 @@
   * TAS tools (see TAS mode)
 * VU-meters (very useful to see which devices are used to play sound)
 * Music keyboard (for reverse engineering music)
-* Sprite Locator (if not already present in the debugger)
 * SCC viewer (view SCC waveforms, debugger?)
 * FPS viewer (see also remark about toggle_info_panel like functionality or a 'status bar')
 * raster view (move to debugger?)
