@@ -25,7 +25,6 @@
     * There's already CTRL-TAB to find back windows (can also be used for keyboard navigation between windows).
 
 ## Console functionality that could use a GUI
-* Add a way to disable reverse (some people want that, because they use large hard disk images and the extra start-up time is annoying them).
 * For the tools menu:
   * Video recording tool
   * Audio recording tool (channel recorder)
@@ -318,3 +317,4 @@
 * A way to create an insert a new blank empty disk image in the disk menu
 * Shows some info about the selected floppy disk image (size in kB, compressed or not)
   * Can we add something like that in the Disk Drive X menu near the top?
+* Add a way to disable reverse (some people want that, because they use large hard disk images and the extra start-up time is annoying them).
