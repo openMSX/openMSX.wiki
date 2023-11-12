@@ -62,8 +62,6 @@
         * [Programmatically pre-docking windows](https://github.com/ocornut/imgui/issues/5778) seems possible. There is example code, but it requires using 'unstable' parts of the Dear ImGui API. The main Dear ImGui developer also advises against it.
 * [David] Define multiple "modes" for the GUI. E.g. "beginner" and "advanced". In beginner-mode stuff like the debugger will be hidden from the GUI.
     * To keep the implementation manageable the advanced mode will be a strict super-sets of the beginner mode. We will only hide items, but keep the layout otherwise identical. That way we don't have to design, and test, multiple GUI's.
-    * The beginner mode should also show some extra labels with info that only beginners might need. These labels should be hidden for advanced users. For instance, an extra label in the media menu that states something like 
-      > "Available media depend on the select MSX machine. For instance most MSX1 do not use disks, while MSX2 or higher all have diskdrives. Change the MSX machine if the media you're looking for isn't present" (Note from Manuel: this isn't even true: there are MSX1's with disk drives and MSX2's without.)
 * (As requested by some users): allow users to add a button in a custom buttons panel, define its label and color and a Tcl/console command that must be executed when clicked. See also https://github.com/openMSX/openMSX/issues/115
 * First time wizard: wizards/GUI that shows up the first time you start openMSX for setting up:
   * system ROM folder (file pool paths)
