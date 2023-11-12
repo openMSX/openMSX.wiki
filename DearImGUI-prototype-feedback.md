@@ -72,10 +72,7 @@
 
 # Tweaking
 * Use proportional fonts where possible and monospaced where needed. Makes the GUI look less technical and thus more friendly.
-* Tweak initial size, position of the windows:
-    * From one session to the next, 'Dear ImGui' is very good in remembering the size, position, docking, ... status of the different windows. Or the width of the columns in a table, etc. This is a very nice feature.
-    * Though a disadvantage is that, when you're still developing a new window, so changing the layout, adding new sub-widgets etc, you're typically not testing against the initial state but against the previous saved state.
-    * From time to time we should delete our 'imgui.ini' file and tweak the initial parameters of the windows.
+* Tweak initial size, position of the windows
 
 # Useful, but not necessary for a first release
 * [David] Allow to open multiple debug windows of the same type.
