@@ -16,7 +16,7 @@
 * FPS indicator in status bar
 
 ## (Qt) debugger:
-* Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. "
+* Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. " Also mentioned by several other people who use the debugger frequently.
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
@@ -54,6 +54,9 @@
 ## Special settings
 * file pools: should be quite nice to be able to add locations by using a directory browser. E.g. let the user point to his system ROMs instead of having him copy the ROMs into the 'right' location.
 * PSG profile
+
+## Misc
+* For the use case that people would like to disable reverse semi-permanently (e.g. developers who use a large hard disk image, and who don't want to wait for the hash calculation), it should be possible to have reverse not started when starting up. So this links to the `auto_enable_reverse` setting.
 
 # Ideas for new GUI features
 * Show date/time in the list of savestates/replays. Even more luxury: show some of the data from the file as well (e.g. current machine time, length (in time, for replays), anything that can help the user to better recognize the file he's selecting.
