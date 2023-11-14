@@ -72,6 +72,7 @@
     * do you want raw screenshots or monitor-emulated-screenshots by default?
     * do you want typing via keyboard or via keyboard buffer by default? (Although this might be a bit tricky to explain.)
     * joystick mapping setup
+# Debugger: support for mirroring in the tables in the tile viewer
 
 # Tweaking
 * Use proportional fonts where possible and monospaced where needed. Makes the GUI look less technical and thus more friendly.
