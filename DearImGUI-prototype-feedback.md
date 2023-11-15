@@ -1,4 +1,5 @@
 # Bugs, to be fixed
+* [giuseve reported a hang-up with diskmanipulator](https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=70) unclear how to reproduce so far.
 
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
