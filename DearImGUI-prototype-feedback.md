@@ -1,11 +1,15 @@
 # Bugs, to be fixed
 * [giuseve reported a hang-up with diskmanipulator](https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=70) unclear how to reproduce so far.
+* Debugger: "scroll to address" doesn't actually scroll to the address if you put a symbol there.
 
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
 
 # (Minor) usability issues... would be nice to be fixed
 * Is it clear (or how do we communicate that) right-click on a setting shows the default and can be used to reset a setting?
+* Not everyone likes the pop-up when dropping a file. MP83 would like a way to shut it up (like he did for the Configure messages).
+* Debugger: scrollbar behaviour in the memory viewer is annoying. People expect (like in most applications) that clicking on the bar part (not the slider itself) would let the scroll go up 1 page. 
+* It would be nice if the openMSX window itself is also placed on the same place as last time, just like all the ImGUI windows.
 
 # Features that our other applications have, which we might want to port to ImGUI:
 
@@ -18,6 +22,7 @@
 
 ## (Qt) debugger:
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. " Also mentioned by several other people who use the debugger frequently.
+* ImGUI Debugger: breakpoints aren't saved between sessions like with the old debugger.
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
