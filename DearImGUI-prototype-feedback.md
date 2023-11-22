@@ -1,5 +1,4 @@
 # Bugs, to be fixed
-* [giuseve reported a hang-up with diskmanipulator](https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=70) unclear how to reproduce so far.
 * Debugger: "scroll to address" doesn't actually scroll to the address if you put a symbol there.
 * Santi reported: I had the breakpoints window open, clicked on "add" to create a new breakpoint, and selected the "address" field. Then I pasted the address I wanted via CMD+V (in Mac). The result that the address was pasted BOTH into the breakpoint place, but ALSO in the MSX side (I had BASIC open, and the address showed up there).
 
@@ -11,6 +10,8 @@
 * Not everyone likes the pop-up when dropping a file. MP83 would like a way to shut it up (like he did for the Configure messages).
 * Debugger: scrollbar behaviour in the memory viewer is annoying. People expect (like in most applications) that clicking on the bar part (not the slider itself) would let the scroll go up 1 page. 
 * It would be nice if the openMSX window itself is also placed on the same place as last time, just like all the ImGUI windows.
+* Importing a large folder (with overwrite) in a large (4GB) disk image takes a long time. A progress indication would be very useful. WAS:  [giuseve reported a hang-up with diskmanipulator](https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=70) unclear how to reproduce so far.
+* Z-index issues: In the situation you see in [this image](https://photos.app.goo.gl/oXJJkyyVNjtn8u1N7), the popup window appears in the foreground (windows order is 1-2-3). But if I close it and try to open a new image, the window order changes to 2-3-1 with the popup in the background 
 
 # Features that our other applications have, which we might want to port to ImGUI:
 
@@ -80,7 +81,8 @@
     * do you want raw screenshots or monitor-emulated-screenshots by default?
     * do you want typing via keyboard or via keyboard buffer by default? (Although this might be a bit tricky to explain.)
     * joystick mapping setup
-# Debugger: support for mirroring in the tables in the tile viewer
+* Debugger: support for mirroring in the tables in the tile viewer
+* Giuseve suggests to have the right panel of the diskmanipulator have the same functionality as the file browser: "it would be very useful to have the icons in the green circle also in the red one" https://photos.google.com/share/AF1QipM3KtToBO8gCMRWp_ZFcMh3GZXlJKBuzdBDk7v69EMHvKyyJ9nG0YF6IgHmnNndzw?key=R2hEaEpzc1pZTnMxUW9MeVFfeVRKY2RsRTBwMHlR
 
 # Tweaking
 * Use proportional fonts where possible and monospaced where needed. Makes the GUI look less technical and thus more friendly.
