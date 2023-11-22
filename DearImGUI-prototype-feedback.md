@@ -5,6 +5,9 @@
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
 
+# ImGui issues in the issue tracker:
+* see https://github.com/openMSX/openMSX/labels/imgui
+
 # (Minor) usability issues... would be nice to be fixed
 * Is it clear (or how do we communicate that) right-click on a setting shows the default and can be used to reset a setting?
 * Not everyone likes the pop-up when dropping a file. MP83 would like a way to shut it up (like he did for the Configure messages).
