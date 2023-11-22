@@ -14,7 +14,7 @@
 * Debugger: scrollbar behaviour in the memory viewer is annoying. People expect (like in most applications) that clicking on the bar part (not the slider itself) would let the scroll go up 1 page. 
 * It would be nice if the openMSX window itself is also placed on the same place as last time, just like all the ImGUI windows.
 * Importing a large folder (with overwrite) in a large (4GB) disk image takes a long time. A progress indication would be very useful. WAS:  [giuseve reported a hang-up with diskmanipulator](https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=70) unclear how to reproduce so far.
-* Z-index issues: In the situation you see in [this image](https://photos.app.goo.gl/oXJJkyyVNjtn8u1N7), the popup window appears in the foreground (windows order is 1-2-3). But if I close it and try to open a new image, the window order changes to 2-3-1 with the popup in the background 
+* Z-index issues: In the situation you see in [this image](https://photos.app.goo.gl/oXJJkyyVNjtn8u1N7), the popup window appears in the foreground (windows order is 1-2-3). But if I close it and try to open a new image, the window order changes to 2-3-1 with the popup in the background. Might be duplicate of [#1557](https://github.com/openMSX/openMSX/issues/1557).
 
 # Features that our other applications have, which we might want to port to ImGUI:
 
