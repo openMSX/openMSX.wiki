@@ -1,6 +1,8 @@
 # Bugs, to be fixed
 * Debugger: "scroll to address" doesn't actually scroll to the address if you put a symbol there.
 * Santi reported: I had the breakpoints window open, clicked on "add" to create a new breakpoint, and selected the "address" field. Then I pasted the address I wanted via CMD+V (in Mac). The result that the address was pasted BOTH into the breakpoint place, but ALSO in the MSX side (I had BASIC open, and the address showed up there).
+    * This will be fixed in the future when we have context-dependent keybindings. Maybe we should group/move all these duplicates together?
+    * This specific problem shows up on Mac and not on Linux/Windows because: on Mac we bind "META+V" (CMD+V) to the type-clipboard-content command, while on Linux/Window we bind this to "CTRL+META+V" (CTRL+WIN+V) to avoid clash with the regular "CTRL+V" (paste) key binding.
 
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
