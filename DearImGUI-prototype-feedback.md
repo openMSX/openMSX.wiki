@@ -1,6 +1,4 @@
 # Bugs, to be fixed
-* Debugger: "scroll to address" doesn't actually scroll to the address if you put a symbol there.
-    * This should be fixed now (it works for me). But please verify.
 * Santi reported: I had the breakpoints window open, clicked on "add" to create a new breakpoint, and selected the "address" field. Then I pasted the address I wanted via CMD+V (in Mac). The result that the address was pasted BOTH into the breakpoint place, but ALSO in the MSX side (I had BASIC open, and the address showed up there).
     * This will be fixed in the future when we have context-dependent keybindings. Maybe we should group/move all these duplicates together?
     * This specific problem shows up on Mac and not on Linux/Windows because: on Mac we bind "META+V" (CMD+V) to the type-clipboard-content command, while on Linux/Window we bind this to "CTRL+META+V" (CTRL+WIN+V) to avoid clash with the regular "CTRL+V" (paste) key binding.
@@ -333,3 +331,4 @@
 * Shows some info about the selected floppy disk image (size in kB, compressed or not)
   * Can we add something like that in the Disk Drive X menu near the top?
 * Add a way to disable reverse (some people want that, because they use large hard disk images and the extra start-up time is annoying them).
+* Debugger: "scroll to address" doesn't actually scroll to the address if you put a symbol there.
