@@ -32,6 +32,7 @@
 * ImGUI Debugger: breakpoints aren't saved between sessions like with the old debugger.
 * With the old debugger you can let the memory view follow the address in HL, but that doesn't work with the new debugger. It's not even possible now to jump to an address.
 * ImGUI Debugger lacks the register hover that shows binary, decimal and separate 8-bit values that the old debugger has
+* ImGUI Debugger lacks the display of X, Y and Color and VRAM-address and byte-value (of the pixel under the cursor) which the old debugger has.
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
