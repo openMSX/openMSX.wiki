@@ -32,7 +32,6 @@
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. " Also mentioned by several other people who use the debugger frequently.
 * ImGUI Debugger: breakpoints aren't saved between sessions like with the old debugger.
 * With the old debugger you can let the memory view follow the address in HL, but that doesn't work with the new debugger. It's not even possible now to jump to an address.
-* ImGUI Debugger lacks the register hover that shows binary, decimal and separate 8-bit values that the old debugger has
 * ImGUI Debugger lacks the display of X, Y and Color and VRAM-address and byte-value (of the pixel under the cursor) which the old debugger has.
 * ImGUI Debugger lacks possibility of editing a debuggable (e.g. by editing the text at the right side in the physical VRAM debuggable viewer, you can edit the text on the screen).
 
@@ -336,3 +335,4 @@
   * Can we add something like that in the Disk Drive X menu near the top?
 * Add a way to disable reverse (some people want that, because they use large hard disk images and the extra start-up time is annoying them).
 * Debugger: "scroll to address" doesn't actually scroll to the address if you put a symbol there.
+* ImGUI Debugger lacks the register hover that shows binary, decimal and separate 8-bit values that the old debugger has
