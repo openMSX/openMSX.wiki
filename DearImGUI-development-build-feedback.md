@@ -34,6 +34,7 @@
 * With the old debugger you can let the memory view follow the address in HL, but that doesn't work with the new debugger. It's not even possible now to jump to an address.
 * ImGUI Debugger lacks the display of X, Y and Color and VRAM-address and byte-value (of the pixel under the cursor) which the old debugger has.
 * ImGUI Debugger lacks possibility of editing a debuggable (e.g. by editing the text at the right side in the physical VRAM debuggable viewer, you can edit the text on the screen).
+* the old debugger had the possibility to differentiate between a code label and a constant or variable, through the symbol manager. The new ImGUI Debugger doesn't. See also https://www.msx.org/forum/msx-talk/openmsx/the-best-3-tricks-for-openmsx-debugger-so-far?page=1#comment-454094
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
