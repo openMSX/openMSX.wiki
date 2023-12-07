@@ -32,7 +32,6 @@
 * With the old debugger you can let the memory view follow the address in HL, but that doesn't work with the new debugger. It's not even possible now to jump to an address.
 * ImGUI Debugger lacks the display of X, Y and Color and VRAM-address and byte-value (of the pixel under the cursor) which the old debugger has.
 * ImGUI Debugger lacks possibility of editing a debuggable (e.g. by editing the text at the right side in the physical VRAM debuggable viewer, you can edit the text on the screen).
-* the old debugger had the possibility to differentiate between a code label and a constant or variable, through the symbol manager. The new ImGUI Debugger doesn't. See also https://www.msx.org/forum/msx-talk/openmsx/the-best-3-tricks-for-openmsx-debugger-so-far?page=1#comment-454094
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
@@ -130,6 +129,11 @@
 * Setting of printer log file
 * MIDI in and out setting (including input and log files, but I guess that is not too useful). TODO: isn't just offering the pluggables good enough already?
 * Sample in setting (including input file) for turboR sampling unit
+
+## Other
+* the old debugger had the possibility to differentiate between a code label and a constant or variable, through the symbol manager. The new ImGUI Debugger doesn't. See also https://www.msx.org/forum/msx-talk/openmsx/the-best-3-tricks-for-openmsx-debugger-so-far?page=1#comment-454094
+    * This isn't true. It only **appeared** this was possible in the old debugger, but it doesn't actually work. See post in same MRC thread for more details.
+    * We could implement this in the future, but to be practically usable it first needs a symbol file format which contains this information, and an assembler that can produce that file format.
 
 ## Ports
 * Doesn't build on Dingux (which has OpenGL disabled). We must either support GLES or drop the port.
