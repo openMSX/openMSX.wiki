@@ -14,7 +14,6 @@
 * Is it clear (or how do we communicate that) right-click on a setting shows the default and can be used to reset a setting?
 * Not everyone likes the pop-up when dropping a file. MP83 would like a way to shut it up (like he did for the Configure messages).
 * Debugger: scrollbar behaviour in the memory viewer is annoying. People expect (like in most applications) that clicking on the bar part (not the slider itself) would let the scroll go up 1 page. 
-* It would be nice if the openMSX window itself is also placed on the same place as last time, just like all the ImGUI windows.
 * Importing a large folder (with overwrite) in a large (4GB) disk image takes a long time. A progress indication would be very useful. WAS:  [giuseve reported a hang-up with diskmanipulator](https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=70) unclear how to reproduce so far.
 * Z-index issues: In the situation you see in [this image](https://photos.app.goo.gl/oXJJkyyVNjtn8u1N7), the popup window appears in the foreground (windows order is 1-2-3). But if I close it and try to open a new image, the window order changes to 2-3-1 with the popup in the background. Might be duplicate of [#1557](https://github.com/openMSX/openMSX/issues/1557).
 * In the file browser, it would be best to put ".." at the top, instead of part of the sort ordered items. People expect it there, but a folder named "- FILES" now appears higher.
@@ -337,3 +336,4 @@
 * Add a way to disable reverse (some people want that, because they use large hard disk images and the extra start-up time is annoying them).
 * Debugger: "scroll to address" doesn't actually scroll to the address if you put a symbol there.
 * ImGUI Debugger lacks the register hover that shows binary, decimal and separate 8-bit values that the old debugger has
+* It would be nice if the openMSX window itself is also placed on the same place as last time, just like all the ImGUI windows.
