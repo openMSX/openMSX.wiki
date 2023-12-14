@@ -101,6 +101,7 @@
 * [David] Some compilers can create not only a symbol file but a file that contains both input source and the addresses + bytes code generated. Use this as input for the disassembler would make debugging much eassier since this file will include the correct labels, the comments etc etc. Only problem is that one address can run over multiple ascii lines..
 * [David] Symbols depending on current memory layout/slot selection/active rompage in cartridge. I'm currently working on a bigger project, and several routines have the same address but in different rompages, having the correct symbol name would be nice. At the moment if multiple symbols have the same value you're never sure if you see the correct name. Of course, if there are multiple rompages that have routines at the same address, you are never sure if you display the correct label especially if you have some interslot call routines (Remember the MSX BIOS :RST #30,DB destslot,DW destaddress). But otherwise when stepping through your code that you are debugging using the symbolnames with regards to the current slotlayout should be "close enough".
     * [Wouter] As a prerequisite this requires a symbol file format with information about rom mapper pages.
+* Debugger: visual profiler (e.g. based on the Tcl script by Grauw). See also https://msx.org/forum/msx-talk/development/measure-time-between-end-of-function-and-interrupt?page=1 for instance.
 
 # Things that will not be implemented for now
 
