@@ -22,7 +22,6 @@
 
 ## (wx)Catapult
 * FPS indicator in status bar
-* Create screenshot
 
 ## PyQt Catapult
 * FPS indicator in status bar
@@ -40,9 +39,7 @@
 
 ## Console functionality that could use a GUI
 * For the tools menu:
-  * Video recording tool
   * Audio recording tool (channel recorder)
-  * Screen shot
   * slot map
   * iomap
 
@@ -342,3 +339,4 @@
 * It would be nice if the openMSX window itself is also placed on the same place as last time, just like all the ImGUI windows.
 * ImGUI Debugger: breakpoints aren't saved between sessions like with the old debugger. The breakpoint list still shows the break points, but there is no break done. To reproduce: create a breakpoint on adress 1 and boot the MSX. It will break. Then stop openMSX and start openMSX. The breakpoint still shows on 1, but no break is executed.
 * ImGUI Debugger lacks the display of X, Y and Color and VRAM-address and byte-value (of the pixel under the cursor) which the old debugger has.
+* Create screenshot
