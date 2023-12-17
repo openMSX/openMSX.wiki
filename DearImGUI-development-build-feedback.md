@@ -31,8 +31,6 @@
 
 ## (Qt) debugger:
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. " Also mentioned by several other people who use the debugger frequently.
-* With the old debugger you can let the memory view follow the address in HL, but that doesn't work with the new debugger. It's not even possible now to jump to an address.
-* ImGUI Debugger lacks possibility of editing a debuggable (e.g. by editing the text at the right side in the physical VRAM debuggable viewer, you can edit the text on the screen).
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
