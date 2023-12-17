@@ -18,6 +18,12 @@
 * Z-index issues: In the situation you see in [this image](https://photos.app.goo.gl/oXJJkyyVNjtn8u1N7), the popup window appears in the foreground (windows order is 1-2-3). But if I close it and try to open a new image, the window order changes to 2-3-1 with the popup in the background. Might be duplicate of [#1557](https://github.com/openMSX/openMSX/issues/1557).
 * In the file browser, it would be best to put ".." at the top, instead of part of the sort ordered items. People expect it there, but a folder named "- FILES" now appears higher.
 
+## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
+* The address input field should also accept symbol names, and even expressions like [reg HL].
+* The hex-values can be edited, but the ASCII values cannot.
+* The settings are not saved, see https://github.com/openMSX/openMSX/issues/1556
+* Could use better keyboard navigation, see https://github.com/openMSX/openMSX/issues/1560
+
 # Features that our other applications have, which we might want to port to ImGUI:
 
 ## (wx,PyQt)Catapult
