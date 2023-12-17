@@ -20,10 +20,7 @@
 
 # Features that our other applications have, which we might want to port to ImGUI:
 
-## (wx)Catapult
-* FPS indicator in status bar
-
-## PyQt Catapult
+## (wx,PyQt)Catapult
 * FPS indicator in status bar
 
 ## (Qt) debugger:
