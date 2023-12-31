@@ -87,10 +87,6 @@
 * Debugger: support for mirroring in the tables in the tile viewer
 * Giuseve suggests to have the right panel of the diskmanipulator have the same functionality as the file browser: "it would be very useful to have the icons in the green circle also in the red one" https://photos.google.com/share/AF1QipM3KtToBO8gCMRWp_ZFcMh3GZXlJKBuzdBDk7v69EMHvKyyJ9nG0YF6IgHmnNndzw?key=R2hEaEpzc1pZTnMxUW9MeVFfeVRKY2RsRTBwMHlR
 
-# Tweaking
-* Use proportional fonts where possible and monospaced where needed. Makes the GUI look less technical and thus more friendly.
-* Tweak initial size, position of the windows
-
 # Useful, but not necessary for a first release
 * [David] Allow to open multiple debug windows of the same type.
     * [Wouter] Already possible for the hex viewers, not yet for stuff like disassembly view, etc.
@@ -341,3 +337,4 @@
 * ImGUI Debugger: breakpoints aren't saved between sessions like with the old debugger. The breakpoint list still shows the break points, but there is no break done. To reproduce: create a breakpoint on adress 1 and boot the MSX. It will break. Then stop openMSX and start openMSX. The breakpoint still shows on 1, but no break is executed.
 * ImGUI Debugger lacks the display of X, Y and Color and VRAM-address and byte-value (of the pixel under the cursor) which the old debugger has.
 * Create screenshot
+* Use proportional fonts where possible and monospaced where needed. Makes the GUI look less technical and thus more friendly.
