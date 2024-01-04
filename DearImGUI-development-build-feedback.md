@@ -3,6 +3,7 @@
     * This will be fixed in the future when we have context-dependent keybindings. Maybe we should group/move all these duplicates together?
     * This specific problem shows up on Mac and not on Linux/Windows because: on Mac we bind "META+V" (CMD+V) to the type-clipboard-content command, while on Linux/Window we bind this to "CTRL+META+V" (CTRL+WIN+V) to avoid clash with the regular "CTRL+V" (paste) key binding.
 * Pasting doesn't work anymore on Windows (CTRL+META+V). Works fine on Linux. Other bindings with "GUI" seem to work, like CTRL+GUI+F6. So it seems Windows is catching the CTRL+GUI+V binding itself before openMSX gets to see it.
+* Crash if you do: `debug set_watchpoint write_mem 0xc806 {} {poke 0xc806 0xFF}`, then in BASIC do a `POKE &HC806,12` and rewind a few times: `openmsx: src/ReverseManager.cc:891: void openmsx::ReverseManager::replayNextEvent(): Assertion ``replayIndex < history.events.size()' failed.`
 
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
@@ -19,6 +20,7 @@
 * In the file browser, it would be best to put ".." at the top, instead of part of the sort ordered items. People expect it there, but a folder named "- FILES" now appears higher.
 * Briqunullus: After clicking anything in the menu, the MSX loses focus and doesn't respond to the keyboard anymore. Need to click inside the MSX window in order to continue typing. I would not expect that.
 * When starting openMSX, the focus is not initially on the main openMSX window. Hotkeys don't work, typing in the MSX doesn't work, until you click on the main window. That's annoying, because that wasn't the case before we went to ImGUI.
+* Vera font is not having all required characters for our extensions. Let's replace it with DejaVu.
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
 * The address input field should also accept symbol names, and even expressions like [reg HL].
@@ -32,6 +34,7 @@
 * FPS indicator in status bar
 
 ## (Qt) debugger:
+* Run-To function is missing in ImGUI debugger toolbar
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. " Also mentioned by several other people who use the debugger frequently.
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
