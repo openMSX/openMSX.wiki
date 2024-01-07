@@ -20,7 +20,6 @@
 * In the file browser, it would be best to put ".." at the top, instead of part of the sort ordered items. People expect it there, but a folder named "- FILES" now appears higher.
 * Briqunullus: After clicking anything in the menu, the MSX loses focus and doesn't respond to the keyboard anymore. Need to click inside the MSX window in order to continue typing. I would not expect that.
 * When starting openMSX, the focus is not initially on the main openMSX window. Hotkeys don't work, typing in the MSX doesn't work, until you click on the main window. That's annoying, because that wasn't the case before we went to ImGUI.
-* Vera font is not having all required characters for our extensions. Let's replace it with DejaVu.
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
 * The address input field should also accept symbol names, and even expressions like [reg HL].
@@ -341,3 +340,4 @@
 * Create screenshot
 * Use proportional fonts where possible and monospaced where needed. Makes the GUI look less technical and thus more friendly.
 * Run-To function is missing in ImGUI debugger toolbar
+* Vera font is not having all required characters for our extensions. Let's replace it with DejaVu.
