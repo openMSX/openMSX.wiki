@@ -34,7 +34,6 @@
 * FPS indicator in status bar
 
 ## (Qt) debugger:
-* Run-To function is missing in ImGUI debugger toolbar
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. " Also mentioned by several other people who use the debugger frequently.
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
@@ -341,3 +340,4 @@
 * ImGUI Debugger lacks the display of X, Y and Color and VRAM-address and byte-value (of the pixel under the cursor) which the old debugger has.
 * Create screenshot
 * Use proportional fonts where possible and monospaced where needed. Makes the GUI look less technical and thus more friendly.
+* Run-To function is missing in ImGUI debugger toolbar
