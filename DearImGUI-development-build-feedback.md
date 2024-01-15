@@ -34,6 +34,7 @@
 
 ## (Qt) debugger:
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. " Also mentioned by several other people who use the debugger frequently.
+* Display of changed values in another color (red), after some execution.
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
@@ -85,7 +86,11 @@
     * do you want raw screenshots or monitor-emulated-screenshots by default?
     * do you want typing via keyboard or via keyboard buffer by default? (Although this might be a bit tricky to explain.)
     * joystick mapping setup
-* Debugger: support for mirroring in the tables in the tile viewer
+* Debugger: 
+  * support for mirroring in the tables in the tile viewer
+  * Symbol auto-completion in breakpoint/watchpoint addition.
+  * Registers could have tooltips to show symbols associated with their values.
+  * Auto-reload symbol files after builds (i.e. some mechanisms to make it easy to update the symbols whilst developing) - for the last 3 items see also https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=79#comment-456317
 * Giuseve suggests to have the right panel of the diskmanipulator have the same functionality as the file browser: "it would be very useful to have the icons in the green circle also in the red one" https://photos.google.com/share/AF1QipM3KtToBO8gCMRWp_ZFcMh3GZXlJKBuzdBDk7v69EMHvKyyJ9nG0YF6IgHmnNndzw?key=R2hEaEpzc1pZTnMxUW9MeVFfeVRKY2RsRTBwMHlR
 
 # Useful, but not necessary for a first release
