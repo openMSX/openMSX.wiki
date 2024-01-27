@@ -3,7 +3,8 @@
     * This will be fixed in the future when we have context-dependent keybindings. Maybe we should group/move all these duplicates together?
     * This specific problem shows up on Mac and not on Linux/Windows because: on Mac we bind "META+V" (CMD+V) to the type-clipboard-content command, while on Linux/Window we bind this to "CTRL+META+V" (CTRL+WIN+V) to avoid clash with the regular "CTRL+V" (paste) key binding.
 * Pasting doesn't work anymore on Windows (CTRL+META+V). Works fine on Linux. Other bindings with "GUI" seem to work, like CTRL+GUI+F6. So it seems Windows is catching the CTRL+GUI+V binding itself before openMSX gets to see it.
-* Crash if you do: `debug set_watchpoint write_mem 0xc806 {} {poke 0xc806 0xFF}`, then in BASIC do a `POKE &HC806,12` and rewind a few times: `openmsx: src/ReverseManager.cc:891: void openmsx::ReverseManager::replayNextEvent(): Assertion ``replayIndex < history.events.size()' failed.`
+* If you use the default hotkey to save a state (ALT-F8), and the default pop-up is coming over the openMSX window ("screen saved to xxx.png"), the release of the ALT (MSX: Code) key isn't received in the emulated MSX and this causes the MSX Code key to be stuck pressed (until you press it again). Looks like the keyboard is totally going haywire... See a.o. https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=81 (and the preceding pages, reported by ro)
+
 
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
@@ -23,6 +24,7 @@
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
 * The address input field should also accept symbol names, and even expressions like [reg HL].
+* Linking the view to an address should have some common values (like the old debugger) for quicker use: https://www.msx.org/comment/reply/55683/456664
 * The hex-values can be edited, but the ASCII values cannot.
 * The settings are not saved, see https://github.com/openMSX/openMSX/issues/1556
 * Could use better keyboard navigation, see https://github.com/openMSX/openMSX/issues/1560
@@ -346,3 +348,4 @@
 * Use proportional fonts where possible and monospaced where needed. Makes the GUI look less technical and thus more friendly.
 * Run-To function is missing in ImGUI debugger toolbar
 * Vera font is not having all required characters for our extensions. Let's replace it with DejaVu.
+* Crash if you do: `debug set_watchpoint write_mem 0xc806 {} {poke 0xc806 0xFF}`, then in BASIC do a `POKE &HC806,12` and rewind a few times: `openmsx: src/ReverseManager.cc:891: void openmsx::ReverseManager::replayNextEvent(): Assertion ``replayIndex < history.events.size()' failed.`
