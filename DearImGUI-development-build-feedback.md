@@ -24,10 +24,7 @@
 * When starting openMSX, the focus is not initially on the main openMSX window. Hotkeys don't work, typing in the MSX doesn't work, until you click on the main window. That's annoying, because that wasn't the case before we went to ImGUI.
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
-* The address input field should also accept symbol names, and even expressions like [reg HL].
-* Linking the view to an address should have some common values (like the old debugger) for quicker use: https://www.msx.org/comment/reply/55683/456664
 * The hex-values can be edited, but the ASCII values cannot.
-* The settings are not saved, see https://github.com/openMSX/openMSX/issues/1556
 * Could use better keyboard navigation, see https://github.com/openMSX/openMSX/issues/1560
 
 # Features that our other applications have, which we might want to port to ImGUI:
@@ -350,3 +347,6 @@
 * Run-To function is missing in ImGUI debugger toolbar
 * Vera font is not having all required characters for our extensions. Let's replace it with DejaVu.
 * Crash if you do: `debug set_watchpoint write_mem 0xc806 {} {poke 0xc806 0xFF}`, then in BASIC do a `POKE &HC806,12` and rewind a few times: `openmsx: src/ReverseManager.cc:891: void openmsx::ReverseManager::replayNextEvent(): Assertion ``replayIndex < history.events.size()' failed.`
+* HexViewer: The address input field should also accept symbol names, and even expressions like [reg HL].
+* HexViewer: Linking the view to an address should have some common values (like the old debugger) for quicker use: https://www.msx.org/comment/reply/55683/456664
+* HexViewer: The settings are not saved, see https://github.com/openMSX/openMSX/issues/1556
