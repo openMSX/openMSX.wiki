@@ -4,8 +4,6 @@
     * This specific problem shows up on Mac and not on Linux/Windows because: on Mac we bind "META+V" (CMD+V) to the type-clipboard-content command, while on Linux/Window we bind this to "CTRL+META+V" (CTRL+WIN+V) to avoid clash with the regular "CTRL+V" (paste) key binding.
 * Pasting doesn't work anymore on Windows (CTRL+META+V). Works fine on Linux. Other bindings with "GUI" seem to work, like CTRL+GUI+F6. So it seems Windows is catching the CTRL+GUI+V binding itself before openMSX gets to see it.
 * If you use the default hotkey to save a state (ALT-F8), and the default pop-up is coming over the openMSX window ("screen saved to xxx.png"), the release of the ALT (MSX: Code) key isn't received in the emulated MSX and this causes the MSX Code key to be stuck pressed (until you press it again). Looks like the keyboard is totally going haywire... See a.o. https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=81 (and the preceding pages, reported by ro)
-* If you have a joystick setup configured, then later start up openMSX without joystick connected, openMSX crashes. (At least on Windows. On Linux, openMSX doesn't crash until you plug out the joystick whilst openMSX is running.)
-
 
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
@@ -350,3 +348,4 @@
 * HexViewer: The address input field should also accept symbol names, and even expressions like [reg HL].
 * HexViewer: Linking the view to an address should have some common values (like the old debugger) for quicker use: https://www.msx.org/comment/reply/55683/456664
 * HexViewer: The settings are not saved, see https://github.com/openMSX/openMSX/issues/1556
+* If you have a joystick setup configured, then later start up openMSX without joystick connected, openMSX crashes. (At least on Windows. On Linux, openMSX doesn't crash until you plug out the joystick whilst openMSX is running.)
