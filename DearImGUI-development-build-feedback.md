@@ -31,7 +31,7 @@
 * FPS indicator in status bar
 
 ## (Qt) debugger:
-* Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12). Link memory to registers. " Also mentioned by several other people who use the debugger frequently.
+* Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12)." Also mentioned by several other people who use the debugger frequently.
 * Display of changed values in another color (red), after some execution.
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
