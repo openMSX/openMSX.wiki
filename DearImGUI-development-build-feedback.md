@@ -20,6 +20,8 @@
 * In the file browser, it would be best to put ".." at the top, instead of part of the sort ordered items. People expect it there, but a folder named "- FILES" now appears higher.
 * Briqunullus: After clicking anything in the menu, the MSX loses focus and doesn't respond to the keyboard anymore. Need to click inside the MSX window in order to continue typing. I would not expect that.
 * When starting openMSX, the focus is not initially on the main openMSX window. Hotkeys don't work, typing in the MSX doesn't work, until you click on the main window. That's annoying, because that wasn't the case before we went to ImGUI.
+* When opening a combobox, it would be much easier to use if the list box is scrolled to the currently selected item (e.g. using `ImGui::SetItemDefaultFocus()`?)
+* When using the console and giving a command that triggers an info event (e.g. `screenshot`), the focus is removed from the console, which is very annoying. Even happens when the settings explicitly say to not change focus (e.g. use the new top-left display in the main window).
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
 * The hex-values can be edited, but the ASCII values cannot.
