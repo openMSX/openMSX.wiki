@@ -95,6 +95,7 @@
   * Auto-reload symbol files after builds (i.e. some mechanisms to make it easy to update the symbols whilst developing) - for the last 3 items see also https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=79#comment-456317
   * Add the possibility to add symbols via the GUI. E.g. to just simply give a name to an address from the disassembly view.
 * Giuseve suggests to have the right panel of the diskmanipulator have the same functionality as the file browser: "it would be very useful to have the icons in the green circle also in the red one" https://photos.google.com/share/AF1QipM3KtToBO8gCMRWp_ZFcMh3GZXlJKBuzdBDk7v69EMHvKyyJ9nG0YF6IgHmnNndzw?key=R2hEaEpzc1pZTnMxUW9MeVFfeVRKY2RsRTBwMHlR
+* Show "Recent" also when selecting machines, to quickly switch between recent machine types.
 
 # Useful, but not necessary for a first release
 * [David] Allow to open multiple debug windows of the same type.
