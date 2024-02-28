@@ -26,6 +26,7 @@
 * The list of machines in the Machine Selector is of fixed height, even when making the window higher. Would be better to make the list grow when the window grows. (Also: by default, it should be a bit wider, so that most machine names display fine.)
 * The ROM/disk recent items (in the window) doesn't contain items that were inserted via drag and drop. Would be useful to have these there as well.
 * Using the scroll wheel in the machine list scrolls half a page, instead of entry by entry. That makes it harder to fine select with the scroll wheel. How is this step determined? E.e. memory view scrolls per 0050h (5 lines), disassembly per instruction (1 line).
+* (Minor) When running (most) MSX software, it is impossible to disable "follow PC" in the disassembly view, because it's jumping all around and you can't get the menu to disable it. Workaround: pause emulation first.
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
 * The hex-values can be edited, but the ASCII values cannot.
