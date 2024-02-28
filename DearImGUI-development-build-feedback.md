@@ -99,6 +99,7 @@
   * Add the possibility to add symbols via the GUI. E.g. to just simply give a name to an address from the disassembly view.
 * Giuseve suggests to have the right panel of the diskmanipulator have the same functionality as the file browser: "it would be very useful to have the icons in the green circle also in the red one" https://photos.google.com/share/AF1QipM3KtToBO8gCMRWp_ZFcMh3GZXlJKBuzdBDk7v69EMHvKyyJ9nG0YF6IgHmnNndzw?key=R2hEaEpzc1pZTnMxUW9MeVFfeVRKY2RsRTBwMHlR
 * Show "Recent" also when selecting machines, to quickly switch between recent machine types.
+* Being able to close all debugger windows at once and reopen them in the layout as they were closed with.
 
 # Useful, but not necessary for a first release
 * [David] Allow to open multiple debug windows of the same type.
