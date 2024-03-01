@@ -29,6 +29,7 @@
     * The disassembly view scrolls by 5 bytes (not 5 lines). This is because of a hack: scrolling in the disassembly view works as-if the view always contains 65536 lines. Only when actually drawing the view we 'contract' multiple-byte instructions onto a single line. The techincal underlying reason for this hack is that this way we don't need to disassemble the whole 64k address space to know how many lines there are in the view. Additionally when some part of the address space is changing (e.g. we write to RAM, or a bank is switched), **even** is those changes are not in the visible part of the view, you don't want the current disassembly view to shift around (but that would be the case if the view was based on lines). So in summary: the disassembly view scrolls to a specific address, not to a specific line.
     * So the scroll wheel always scrolls in units of 5. Can we close this item? 
 * (Minor) When running (most) MSX software, it is impossible to disable "follow PC" in the disassembly view, because it's jumping all around and you can't get the menu to disable it. Workaround: pause emulation first.
+    * Yep, that's the workaround. And that's sufficient, no?
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
 * The hex-values can be edited, but the ASCII values cannot.
