@@ -5,6 +5,11 @@
 * Pasting doesn't work anymore on Windows (CTRL+META+V). Works fine on Linux. Other bindings with "GUI" seem to work, like CTRL+GUI+F6. So it seems Windows is catching the CTRL+GUI+V binding itself before openMSX gets to see it.
 * If you use the default hotkey to save a state (ALT-F8), and the default pop-up is coming over the openMSX window ("screen saved to xxx.png"), the release of the ALT (MSX: Code) key isn't received in the emulated MSX and this causes the MSX Code key to be stuck pressed (until you press it again). Looks like the keyboard is totally going haywire... See a.o. https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=81 (and the preceding pages, reported by ro)
 * When going to Media -> Extensions -> Recent and then back to -> Insert, the menu collapses back to the Media submenu. Similarly when first going over "Select style" and then "Restore layout", the menu closes.
+    * Seems to be an upstream Dear ImGui issue. I've opened a bug report: https://github.com/ocornut/imgui/issues/7359
+    * Or it could be related to this: https://github.com/ocornut/imgui/issues/7325
+    * It _seems_ like a relatively recent upstream regression. I hope it will also be fixed soon.
+
+
 
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
