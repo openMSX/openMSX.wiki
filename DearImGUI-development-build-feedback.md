@@ -47,6 +47,7 @@
 ## (Qt) debugger:
 * Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12)." Also mentioned by several other people who use the debugger frequently.
 * Display of changed values in another color (red), after some execution.
+* In the old debugger one could autocomplete symbol names when creating new breakpoints. This is missing in the new one.
 
 # Missing features (e.g. stuff that is available on the console or in OSD tools)
 ## General GUI
