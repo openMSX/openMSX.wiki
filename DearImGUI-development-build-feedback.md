@@ -37,7 +37,6 @@
     * Yep, that's the workaround. And that's sufficient, no?
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
-* The hex-values can be edited, but the ASCII values cannot.
 * Could use better keyboard navigation, see https://github.com/openMSX/openMSX/issues/1560
 
 # Features that our other applications have, which we might want to port to ImGUI:
@@ -369,3 +368,5 @@
 * If you have a joystick setup configured, then later start up openMSX without joystick connected, openMSX crashes. (At least on Windows. On Linux, openMSX doesn't crash until you plug out the joystick whilst openMSX is running.)
 * When using the console and giving a command that triggers an info event (e.g. `screenshot`), the focus is removed from the console, which is very annoying. Even happens when the settings explicitly say to not change focus (e.g. use the new top-left display in the main window).
 * The list of machines in the Machine Selector is of fixed height, even when making the window higher. Would be better to make the list grow when the window grows. (Also: by default, it should be a bit wider, so that most machine names display fine.)
+* Hex editor: the hex-values can be edited, but the ASCII values cannot.
+
