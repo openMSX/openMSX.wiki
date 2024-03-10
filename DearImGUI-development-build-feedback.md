@@ -26,8 +26,6 @@
 * In the file browser, it would be best to put ".." at the top, instead of part of the sort ordered items. People expect it there, but a folder named "- FILES" now appears higher.
 * Briqunullus: After clicking anything in the menu, the MSX loses focus and doesn't respond to the keyboard anymore. Need to click inside the MSX window in order to continue typing. I would not expect that.
   * For instance, after selecting a disk to insert from the disk menu, after pressing OK, the window disappears, but there is no focus on the MSX, e.g. if you want then to type `FILES`
-* When starting openMSX, the focus is not initially on the main openMSX window. Hotkeys don't work, typing in the MSX doesn't work, until you click on the main window. That's annoying, because that wasn't the case before we went to ImGUI.
-    * I can't reproduce this. Might this have been fixed in the mean time?
 * When opening a combobox, it would be much easier to use if the list box is scrolled to the currently selected item (e.g. using `ImGui::SetItemDefaultFocus()`?)
 * The ROM/disk recent items (in the window) doesn't contain items that were inserted via drag and drop. Would be useful to have these there as well.
 * Using the scroll wheel in the machine list scrolls half a page, instead of entry by entry. That makes it harder to fine select with the scroll wheel. How is this step determined? E.e. memory view scrolls per 0050h (5 lines), disassembly per instruction (1 line).
@@ -371,4 +369,4 @@
 * When using the console and giving a command that triggers an info event (e.g. `screenshot`), the focus is removed from the console, which is very annoying. Even happens when the settings explicitly say to not change focus (e.g. use the new top-left display in the main window).
 * The list of machines in the Machine Selector is of fixed height, even when making the window higher. Would be better to make the list grow when the window grows. (Also: by default, it should be a bit wider, so that most machine names display fine.)
 * Hex editor: the hex-values can be edited, but the ASCII values cannot.
-
+* When starting openMSX, the focus is not initially on the main openMSX window. Hotkeys don't work, typing in the MSX doesn't work, until you click on the main window. That's annoying, because that wasn't the case before we went to ImGUI.
