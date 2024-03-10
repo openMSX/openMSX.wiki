@@ -25,6 +25,7 @@
 * Z-index issues: In the situation you see in [this image](https://photos.app.goo.gl/oXJJkyyVNjtn8u1N7), the popup window appears in the foreground (windows order is 1-2-3). But if I close it and try to open a new image, the window order changes to 2-3-1 with the popup in the background. Might be duplicate of [#1557](https://github.com/openMSX/openMSX/issues/1557).
 * In the file browser, it would be best to put ".." at the top, instead of part of the sort ordered items. People expect it there, but a folder named "- FILES" now appears higher.
 * Briqunullus: After clicking anything in the menu, the MSX loses focus and doesn't respond to the keyboard anymore. Need to click inside the MSX window in order to continue typing. I would not expect that.
+  * For instance, after selecting a disk to insert from the disk menu, after pressing OK, the window disappears, but there is no focus on the MSX, e.g. if you want then to type `FILES`
 * When starting openMSX, the focus is not initially on the main openMSX window. Hotkeys don't work, typing in the MSX doesn't work, until you click on the main window. That's annoying, because that wasn't the case before we went to ImGUI.
     * I can't reproduce this. Might this have been fixed in the mean time?
 * When opening a combobox, it would be much easier to use if the list box is scrolled to the currently selected item (e.g. using `ImGui::SetItemDefaultFocus()`?)
