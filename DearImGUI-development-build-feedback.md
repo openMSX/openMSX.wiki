@@ -28,6 +28,7 @@
     * So the scroll wheel always scrolls in units of 5. Can we close this item? 
 * (Minor) When running (most) MSX software, it is impossible to disable "follow PC" in the disassembly view, because it's jumping all around and you can't get the menu to disable it. Workaround: pause emulation first.
     * Yep, that's the workaround. And that's sufficient, no?
+* When using the console 'step_back', the 'current instruction bar' in the disassembly view is updated properly, but the view isn't scrolling to keep that bar into view, unlike the toolbar step-back button.
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
 * Could use better keyboard navigation, see https://github.com/openMSX/openMSX/issues/1560
