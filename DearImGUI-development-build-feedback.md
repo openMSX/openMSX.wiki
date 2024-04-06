@@ -29,6 +29,7 @@
 * (Minor) When running (most) MSX software, it is impossible to disable "follow PC" in the disassembly view, because it's jumping all around and you can't get the menu to disable it. Workaround: pause emulation first.
     * Yep, that's the workaround. And that's sufficient, no?
 * When using the console 'step_back', the 'current instruction bar' in the disassembly view is updated properly, but the view isn't scrolling to keep that bar into view, unlike the toolbar step-back button.
+* Make it possible to enable breakpoints directly from the Symbol Manager window, by clicking on a symbol. For now, you have to manually type the name of the symbol in the Breakpoints window. Maybe it could just be: if you click on a symbol in the Symbol Manager window, the Disassembly window jumps to that location. From the Disassembly window, you can set a breakpoint or view the code the existing way. 
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
 * Could use better keyboard navigation, see https://github.com/openMSX/openMSX/issues/1560
