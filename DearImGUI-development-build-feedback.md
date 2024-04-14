@@ -370,3 +370,4 @@
     * Seems to be an upstream Dear ImGui issue. I've opened a bug report: https://github.com/ocornut/imgui/issues/7359
     * Or it could be related to this: https://github.com/ocornut/imgui/issues/7325
     * It _seems_ like a relatively recent upstream regression. I hope it will also be fixed soon.
+* In the file browser, it would be best to put ".." at the top, instead of part of the sort ordered items. People expect it there, but a folder named "- FILES" now appears higher.
