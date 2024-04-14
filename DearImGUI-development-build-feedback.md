@@ -371,3 +371,4 @@
     * Or it could be related to this: https://github.com/ocornut/imgui/issues/7325
     * It _seems_ like a relatively recent upstream regression. I hope it will also be fixed soon.
 * In the file browser, it would be best to put ".." at the top, instead of part of the sort ordered items. People expect it there, but a folder named "- FILES" now appears higher.
+* For the use case that people would like to disable reverse semi-permanently (e.g. developers who use a large hard disk image, and who don't want to wait for the hash calculation), it should be possible to have reverse not started when starting up. So this links to the `auto_enable_reverse` setting.
