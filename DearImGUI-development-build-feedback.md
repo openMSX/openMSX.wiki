@@ -14,23 +14,23 @@
 # (Minor) usability issues... would be nice to be fixed
 * Is it clear (or how do we communicate that) right-click on a setting shows the default and can be used to reset a setting?
 * Not everyone likes the pop-up when dropping a file. MP83 would like a way to shut it up (like he did for the Configure messages).
-* Debugger: scrollbar behaviour in the memory viewer is annoying. People expect (like in most applications) that clicking on the bar part (not the slider itself) would let the scroll go up 1 page. 
 * Importing a large folder (with overwrite) in a large (4GB) disk image takes a long time. A progress indication would be very useful. WAS:  [giuseve reported a hang-up with diskmanipulator](https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=70) unclear how to reproduce so far.
 * Z-index issues: In the situation you see in [this image](https://photos.app.goo.gl/oXJJkyyVNjtn8u1N7), the popup window appears in the foreground (windows order is 1-2-3). But if I close it and try to open a new image, the window order changes to 2-3-1 with the popup in the background. Might be duplicate of [#1557](https://github.com/openMSX/openMSX/issues/1557).
-* In the file browser, it would be best to put ".." at the top, instead of part of the sort ordered items. People expect it there, but a folder named "- FILES" now appears higher.
 * Briqunullus: After clicking anything in the menu, the MSX loses focus and doesn't respond to the keyboard anymore. Need to click inside the MSX window in order to continue typing. I would not expect that.
   * For instance, after selecting a disk to insert from the disk menu, after pressing OK, the window disappears, but there is no focus on the MSX, e.g. if you want then to type `FILES`
 * When opening a combobox, it would be much easier to use if the list box is scrolled to the currently selected item (e.g. using `ImGui::SetItemDefaultFocus()`?)
 * The ROM/disk recent items (in the window) doesn't contain items that were inserted via drag and drop. Would be useful to have these there as well.
-* Using the scroll wheel in the machine list scrolls half a page, instead of entry by entry. That makes it harder to fine select with the scroll wheel. How is this step determined? E.e. memory view scrolls per 0050h (5 lines), disassembly per instruction (1 line).
-    * Both machine list and memory view scroll by 5 lines. But because (by default) the machine view only shows 10 items, it's indeed _also_ scrolling by half a page (since recently it's possible to vertically enlarge the machine list).
-    * The disassembly view scrolls by 5 bytes (not 5 lines). This is because of a hack: scrolling in the disassembly view works as-if the view always contains 65536 lines. Only when actually drawing the view we 'contract' multiple-byte instructions onto a single line. The techincal underlying reason for this hack is that this way we don't need to disassemble the whole 64k address space to know how many lines there are in the view. Additionally when some part of the address space is changing (e.g. we write to RAM, or a bank is switched), **even** is those changes are not in the visible part of the view, you don't want the current disassembly view to shift around (but that would be the case if the view was based on lines). So in summary: the disassembly view scrolls to a specific address, not to a specific line.
-    * So the scroll wheel always scrolls in units of 5. Can we close this item? 
+* Using the scroll wheel in the machine list scrolls 5 lines (which happens to be half a page), instead of entry by entry. That makes it harder to fine select with the scroll wheel.
 * (Minor) When running (most) MSX software, it is impossible to disable "follow PC" in the disassembly view, because it's jumping all around and you can't get the menu to disable it. Workaround: pause emulation first.
     * Yep, that's the workaround. And that's sufficient, no?
 * When using the console 'step_back', the 'current instruction bar' in the disassembly view is updated properly, but the view isn't scrolling to keep that bar into view, unlike the toolbar step-back button.
-* Make it possible to enable breakpoints directly from the Symbol Manager window, by clicking on a symbol. For now, you have to manually type the name of the symbol in the Breakpoints window. Maybe it could just be: if you click on a symbol in the Symbol Manager window, the Disassembly window jumps to that location. From the Disassembly window, you can set a breakpoint or view the code the existing way. 
-* It might be better to not remember the search string in the file browser dialog, because for a next use of the dialog, you'd always have to manually clear the search box. I suspect that when using the filter option, you are looking for a specific file. But next time you use the dialog, you may have a totally different goal, and then remembering the filter can be really in the way/annoying.
+* Debugger:
+  * scrollbar behaviour in the memory viewer is annoying. People expect (like in most applications) that clicking on the bar part (not the slider itself) would let the scroll go up 1 page. 
+  * Make it possible to enable breakpoints directly from the Symbol Manager window, by clicking on a symbol. For now, you have to manually type the name of the symbol in the Breakpoints window. Maybe it could just be: if you click on a symbol in the Symbol Manager window, the Disassembly window jumps to that location. From the Disassembly window, you can set a breakpoint or view the code the existing way. 
+* FileBrowser dialog:
+  * The icon to filter looks like a search icon (magnifying glass) instead of a filter icon (funnel), which is misleading. It's a filter indeed.
+  * The icon to clear the filter is identical to the icon to go to the root directory. Confusing.
+  * It would make it easier to find files if you could just start typing file names (currently it only matches the first character)
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
 * Could use better keyboard navigation, see https://github.com/openMSX/openMSX/issues/1560
