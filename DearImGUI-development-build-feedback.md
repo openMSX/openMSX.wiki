@@ -32,7 +32,7 @@
   * The icon to filter looks like a search icon (magnifying glass) instead of a filter icon (funnel), which is misleading. It's a filter indeed. See upsteream issue: https://github.com/aiekick/ImGuiFileDialog/issues/181
   * The icon to clear the filter is identical to the icon to go to the root directory. Confusing. See upstream issue: https://github.com/aiekick/ImGuiFileDialog/issues/182
   * It would make it easier to find files if you could just start typing file names (currently it only matches the first character). See upstream issue: https://github.com/aiekick/ImGuiFileDialog/issues/183
-* Apply/OK confusion in media dialogs. I keep pressing OK, without hitting Apply. Perhaps OK should be changed to "Close"? Or even just remove "OK" altogether, as you can already close it with the cross icon on the top right?
+* Apply/OK confusion in media dialogs. The idea is that OK does Apply+Close. Works when inserting, but not when ejecting media. So, Eject+OK doesn't eject. Eject+Apply does.
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
 * Could use better keyboard navigation, see https://github.com/openMSX/openMSX/issues/1560
