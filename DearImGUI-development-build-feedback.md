@@ -29,13 +29,19 @@
   * scrollbar behaviour in the memory viewer is annoying. People expect (like in most applications) that clicking on the bar part (not the slider itself) would let the scroll go up 1 page. 
   * Make it possible to enable breakpoints directly from the Symbol Manager window, by clicking on a symbol. For now, you have to manually type the name of the symbol in the Breakpoints window. Maybe it could just be: if you click on a symbol in the Symbol Manager window, the Disassembly window jumps to that location. From the Disassembly window, you can set a breakpoint or view the code the existing way. 
 * FileBrowser dialog:
-  * The icon to filter looks like a search icon (magnifying glass) instead of a filter icon (funnel), which is misleading. It's a filter indeed.
-  * The icon to clear the filter is identical to the icon to go to the root directory. Confusing.
-  * It would make it easier to find files if you could just start typing file names (currently it only matches the first character)
+  * The icon to filter looks like a search icon (magnifying glass) instead of a filter icon (funnel), which is misleading. It's a filter indeed. See upsteream issue: https://github.com/aiekick/ImGuiFileDialog/issues/181
+  * The icon to clear the filter is identical to the icon to go to the root directory. Confusing. See upstream issue: https://github.com/aiekick/ImGuiFileDialog/issues/182
+  * It would make it easier to find files if you could just start typing file names (currently it only matches the first character). See upstream issue: https://github.com/aiekick/ImGuiFileDialog/issues/183
+* Apply/OK confusion in media dialogs. I keep pressing OK, without hitting Apply. Perhaps OK should be changed to "Close"? Or even just remove "OK" altogether, as you can already close it with the cross icon on the top right?
 
 ## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
 * Could use better keyboard navigation, see https://github.com/openMSX/openMSX/issues/1560
 * Add possibility to copy selected data to the clipboard.
+* It's hard to spot the location of the cursor:
+  ![image](https://github.com/openMSX/openMSX/assets/12675978/f0f8d13a-5ae4-4ef5-81e3-6dafd91cc75b)
+  Suggestion to highlight it by using invert: 
+  ![image](https://github.com/openMSX/openMSX/assets/12675978/dab8050b-3116-42cf-979a-978de88ceb86)
+
 
 # Features that our other applications have, which we might want to port to ImGUI:
 
@@ -43,7 +49,8 @@
 * FPS indicator in status bar
 
 ## (Qt) debugger:
-* Keyboard shortcuts - as reported by Zipper on Discord: "Like CTRL-B for setting a breakpoint, stepping through disassembly with keys (F7 - F12)." Also mentioned by several other people who use the debugger frequently.
+* Some missing shortcuts:
+  * Toggle break point at current address (CTRL-B in old debugger?)
 * Display of changed values in another color (red), after some execution.
 * In the old debugger one could autocomplete symbol names when creating new breakpoints. This is missing in the new one.
 * In the old debugger you could save a session and the session name would show up in the window title, making it easy to see which windows belong to which openMSX (debugger) instance by looking at the title bar with the session name. (For use cases with multiple openMSX instances running in parallel.)
@@ -96,6 +103,7 @@
     * do you want typing via keyboard or via keyboard buffer by default? (Although this might be a bit tricky to explain.)
     * joystick mapping setup
 * Debugger: 
+  * Add a way to quickly jump to a symbol from symbol manager to disassembly view (e.g. double click on symbol manager's symbol to open disassembly view at that address). (Suggested by inchl on MRC feedback thread page 103.)
   * support for mirroring in the tables in the tile viewer
   * Symbol auto-completion in breakpoint/watchpoint addition.
   * Registers could have tooltips to show symbols associated with their values.
