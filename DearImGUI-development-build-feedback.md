@@ -2,28 +2,15 @@
 * Santi reported: I had the breakpoints window open, clicked on "add" to create a new breakpoint, and selected the "address" field. Then I pasted the address I wanted via CMD+V (in Mac). The result that the address was pasted BOTH into the breakpoint place, but ALSO in the MSX side (I had BASIC open, and the address showed up there).
     * This will be fixed in the future when we have context-dependent keybindings. Maybe we should group/move all these duplicates together?
     * This specific problem shows up on Mac and not on Linux/Windows because: on Mac we bind "META+V" (CMD+V) to the type-clipboard-content command, while on Linux/Window we bind this to "CTRL+META+V" (CTRL+WIN+V) to avoid clash with the regular "CTRL+V" (paste) key binding.
-* Pasting doesn't work anymore on Windows (CTRL+META+V). Works fine on Linux. Other bindings with "GUI" seem to work, like CTRL+GUI+F6. So it seems Windows is catching the CTRL+GUI+V binding itself before openMSX gets to see it.
-* If you use the default hotkey to save a state (ALT-F8), and the default pop-up is coming over the openMSX window ("screen saved to xxx.png"), the release of the ALT (MSX: Code) key isn't received in the emulated MSX and this causes the MSX Code key to be stuck pressed (until you press it again). Looks like the keyboard is totally going haywire... See a.o. https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=81 (and the preceding pages, reported by ro)
-* PgUp/PgDn in the console isn't working anymore. It did work a while ago, but apparently this got broken (something with wrong focus?)
 
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
+* See also https://github.com/openMSX/openMSX/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Release+20.0+%28ImGUI+first+release%29%22
 
 # ImGui issues in the issue tracker:
-* see https://github.com/openMSX/openMSX/labels/imgui
+* see https://github.com/openMSX/openMSX/labels/imgui (Any issue duplicated with this list will be removed from this list...)
 
 # (Minor) usability issues... would be nice to be fixed
-* Is it clear (or how do we communicate that) right-click on a setting shows the default and can be used to reset a setting?
-* Not everyone likes the pop-up when dropping a file. MP83 would like a way to shut it up (like he did for the Configure messages).
-* Importing a large folder (with overwrite) in a large (4GB) disk image takes a long time. A progress indication would be very useful. WAS:  [giuseve reported a hang-up with diskmanipulator](https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=70) unclear how to reproduce so far.
-* Z-index issues: In the situation you see in [this image](https://photos.app.goo.gl/oXJJkyyVNjtn8u1N7), the popup window appears in the foreground (windows order is 1-2-3). But if I close it and try to open a new image, the window order changes to 2-3-1 with the popup in the background. Might be duplicate of [#1557](https://github.com/openMSX/openMSX/issues/1557).
-* Briqunullus: After clicking anything in the menu, the MSX loses focus and doesn't respond to the keyboard anymore. Need to click inside the MSX window in order to continue typing. I would not expect that.
-  * For instance, after selecting a disk to insert from the disk menu, after pressing OK, the window disappears, but there is no focus on the MSX, e.g. if you want then to type `FILES`
-* When opening a combobox, it would be much easier to use if the list box is scrolled to the currently selected item (e.g. using `ImGui::SetItemDefaultFocus()`?)
-* The ROM/disk recent items (in the window) doesn't contain items that were inserted via drag and drop. Would be useful to have these there as well.
-* Using the scroll wheel in the machine list scrolls 5 lines (which happens to be half a page), instead of entry by entry. That makes it harder to fine select with the scroll wheel.
-* (Minor) When running (most) MSX software, it is impossible to disable "follow PC" in the disassembly view, because it's jumping all around and you can't get the menu to disable it. Workaround: pause emulation first.
-    * Yep, that's the workaround. And that's sufficient, no?
 * When using the console 'step_back', the 'current instruction bar' in the disassembly view is updated properly, but the view isn't scrolling to keep that bar into view, unlike the toolbar step-back button.
 * Debugger:
   * scrollbar behaviour in the memory viewer is annoying. People expect (like in most applications) that clicking on the bar part (not the slider itself) would let the scroll go up 1 page. 
