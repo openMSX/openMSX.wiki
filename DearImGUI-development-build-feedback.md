@@ -1,8 +1,3 @@
-# Bugs, to be fixed
-* Santi reported: I had the breakpoints window open, clicked on "add" to create a new breakpoint, and selected the "address" field. Then I pasted the address I wanted via CMD+V (in Mac). The result that the address was pasted BOTH into the breakpoint place, but ALSO in the MSX side (I had BASIC open, and the address showed up there).
-    * This will be fixed in the future when we have context-dependent keybindings. Maybe we should group/move all these duplicates together?
-    * This specific problem shows up on Mac and not on Linux/Windows because: on Mac we bind "META+V" (CMD+V) to the type-clipboard-content command, while on Linux/Window we bind this to "CTRL+META+V" (CTRL+WIN+V) to avoid clash with the regular "CTRL+V" (paste) key binding.
-
 # Issues related to ImGUI that block the release
 * Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
 * See also https://github.com/openMSX/openMSX/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Release+20.0+%28ImGUI+first+release%29%22
@@ -13,7 +8,6 @@
 # (Minor) usability issues... would be nice to be fixed
 * When using the console 'step_back', the 'current instruction bar' in the disassembly view is updated properly, but the view isn't scrolling to keep that bar into view, unlike the toolbar step-back button.
 * Debugger:
-  * scrollbar behaviour in the memory viewer is annoying. People expect (like in most applications) that clicking on the bar part (not the slider itself) would let the scroll go up 1 page. 
   * Make it possible to enable breakpoints directly from the Symbol Manager window, by clicking on a symbol. For now, you have to manually type the name of the symbol in the Breakpoints window. Maybe it could just be: if you click on a symbol in the Symbol Manager window, the Disassembly window jumps to that location. From the Disassembly window, you can set a breakpoint or view the code the existing way. 
 * FileBrowser dialog:
   * The icon to filter looks like a search icon (magnifying glass) instead of a filter icon (funnel), which is misleading. It's a filter indeed. See upsteream issue: https://github.com/aiekick/ImGuiFileDialog/issues/181
@@ -368,3 +362,7 @@
     * It _seems_ like a relatively recent upstream regression. I hope it will also be fixed soon.
 * In the file browser, it would be best to put ".." at the top, instead of part of the sort ordered items. People expect it there, but a folder named "- FILES" now appears higher.
 * For the use case that people would like to disable reverse semi-permanently (e.g. developers who use a large hard disk image, and who don't want to wait for the hash calculation), it should be possible to have reverse not started when starting up. So this links to the `auto_enable_reverse` setting.
+* Santi reported: I had the breakpoints window open, clicked on "add" to create a new breakpoint, and selected the "address" field. Then I pasted the address I wanted via CMD+V (in Mac). The result that the address was pasted BOTH into the breakpoint place, but ALSO in the MSX side (I had BASIC open, and the address showed up there).
+    * This will be fixed in the future when we have context-dependent keybindings. Maybe we should group/move all these duplicates together?
+    * This specific problem shows up on Mac and not on Linux/Windows because: on Mac we bind "META+V" (CMD+V) to the type-clipboard-content command, while on Linux/Window we bind this to "CTRL+META+V" (CTRL+WIN+V) to avoid clash with the regular "CTRL+V" (paste) key binding.
+* Debugger: scrollbar behaviour in the memory viewer is annoying. People expect (like in most applications) that clicking on the bar part (not the slider itself) would let the scroll go up 1 page. 
