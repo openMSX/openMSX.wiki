@@ -5,48 +5,7 @@
 # ImGui issues in the issue tracker:
 * see https://github.com/openMSX/openMSX/labels/imgui (Any issue duplicated with this list will be removed from this list...)
 
-# (Minor) usability issues... would be nice to be fixed
-* When using the console 'step_back', the 'current instruction bar' in the disassembly view is updated properly, but the view isn't scrolling to keep that bar into view, unlike the toolbar step-back button.
-* Debugger:
-  * Make it possible to enable breakpoints directly from the Symbol Manager window, by clicking on a symbol. For now, you have to manually type the name of the symbol in the Breakpoints window. Maybe it could just be: if you click on a symbol in the Symbol Manager window, the Disassembly window jumps to that location. From the Disassembly window, you can set a breakpoint or view the code the existing way. 
-* FileBrowser dialog:
-  * The icon to filter looks like a search icon (magnifying glass) instead of a filter icon (funnel), which is misleading. It's a filter indeed. See upsteream issue: https://github.com/aiekick/ImGuiFileDialog/issues/181
-  * The icon to clear the filter is identical to the icon to go to the root directory. Confusing. See upstream issue: https://github.com/aiekick/ImGuiFileDialog/issues/182
-  * It would make it easier to find files if you could just start typing file names (currently it only matches the first character). See upstream issue: https://github.com/aiekick/ImGuiFileDialog/issues/183
-* Apply/OK confusion in media dialogs. The idea is that OK does Apply+Close. Works when inserting, but not when ejecting media. So, Eject+OK doesn't eject. Eject+Apply does.
-
-## Hex viewer/editor (implemented via [imgui_memory_editor](https://github.com/ocornut/imgui_club))
-* Could use better keyboard navigation, see https://github.com/openMSX/openMSX/issues/1560
-* Add possibility to copy selected data to the clipboard.
-* It's hard to spot the location of the cursor:
-  ![image](https://github.com/openMSX/openMSX/assets/12675978/f0f8d13a-5ae4-4ef5-81e3-6dafd91cc75b)
-  Suggestion to highlight it by using invert: 
-  ![image](https://github.com/openMSX/openMSX/assets/12675978/dab8050b-3116-42cf-979a-978de88ceb86)
-
-
-# Features that our other applications have, which we might want to port to ImGUI:
-
-## (wx,PyQt)Catapult
-* FPS indicator in status bar
-
-## (Qt) debugger:
-* Some missing shortcuts:
-  * Toggle break point at current address (CTRL-B in old debugger?)
-* Display of changed values in another color (red), after some execution.
-* In the old debugger one could autocomplete symbol names when creating new breakpoints. This is missing in the new one.
-* In the old debugger you could save a session and the session name would show up in the window title, making it easy to see which windows belong to which openMSX (debugger) instance by looking at the title bar with the session name. (For use cases with multiple openMSX instances running in parallel.)
-
-# Missing features (e.g. stuff that is available on the console or in OSD tools)
-## General GUI
-* Show the currently running software ("guess_title" based?) on some useful places, e.g. in the list of instances or in the current machine info.
-* Add a way to reset the layout. (Or better: of one specific window). Apparently it is possible to 'lose' a window and then there's no easy way to get it back. Suggestion from MP83: on a menu item that shows a window (which shows a checkmark when the window is open), add a right-click drop down with an option to restore it to the default position.
-    * There's already CTRL-TAB to find back windows (can also be used for keyboard navigation between windows).
-
-## Console functionality that could use a GUI
-* For the tools menu:
-  * Audio recording tool (channel recorder)
-  * slot map
-  * iomap
+# Missing features (e.g. stuff that is available in OSD tools)
 
 ## Functionality from OSD scripts
 * Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
@@ -84,9 +43,7 @@
     * do you want typing via keyboard or via keyboard buffer by default? (Although this might be a bit tricky to explain.)
     * joystick mapping setup
 * Debugger: 
-  * Add a way to quickly jump to a symbol from symbol manager to disassembly view (e.g. double click on symbol manager's symbol to open disassembly view at that address). (Suggested by inchl on MRC feedback thread page 103.)
   * support for mirroring in the tables in the tile viewer
-  * Symbol auto-completion in breakpoint/watchpoint addition.
   * Registers could have tooltips to show symbols associated with their values.
   * Auto-reload symbol files after builds (i.e. some mechanisms to make it easy to update the symbols whilst developing) - for the last 3 items see also https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=79#comment-456317
   * Add the possibility to add symbols via the GUI. E.g. to just simply give a name to an address from the disassembly view.
@@ -366,3 +323,5 @@
     * This will be fixed in the future when we have context-dependent keybindings. Maybe we should group/move all these duplicates together?
     * This specific problem shows up on Mac and not on Linux/Windows because: on Mac we bind "META+V" (CMD+V) to the type-clipboard-content command, while on Linux/Window we bind this to "CTRL+META+V" (CTRL+WIN+V) to avoid clash with the regular "CTRL+V" (paste) key binding.
 * Debugger: scrollbar behaviour in the memory viewer is annoying. People expect (like in most applications) that clicking on the bar part (not the slider itself) would let the scroll go up 1 page. 
+* In the old debugger you could save a session and the session name would show up in the window title, making it easy to see which windows belong to which openMSX (debugger) instance by looking at the title bar with the session name. (For use cases with multiple openMSX instances running in parallel.)
+  Solved by adding a "Notes" tool that can be used to label stuff
