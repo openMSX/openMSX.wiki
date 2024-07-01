@@ -1,67 +1,12 @@
 # Issues related to ImGUI that block the release
-* Most of the manuals (especially the User Manual) need to be updated/expanded to describe the ImGUI controls.
 * See also https://github.com/openMSX/openMSX/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Release+20.0+%28ImGUI+first+release%29%22
 
 # ImGui issues in the issue tracker:
 * see https://github.com/openMSX/openMSX/labels/imgui (Any issue duplicated with this list will be removed from this list...)
 
-# Missing features (e.g. stuff that is available in OSD tools)
-
-## Functionality from OSD scripts
-* For the tools menu:
-  * TAS tools (see TAS mode)
-* VU-meters (very useful to see which devices are used to play sound)
-* Music keyboard (for reverse engineering music)
-* SCC viewer (view SCC waveforms, debugger?)
-* raster view (move to debugger?)
-* VDP busy meter
-* manual toggle of the NTSC/PAL bit of the VDP
-* tron tool (move to debugger?)
-
-## Debugger
-* [David] Extra wizard for most common breakpoint conditions. Now you can enter any TCL string, but even a simply dropdown list with some common expressions that you can alter would be nice, stuff like "[reg A] == 0" and the other examples currently in the manual.
-* An ImGUI version of a profiler, like the script here: https://github.com/MartinezTorres/openMSX_profiler
-
-## Special settings
-* file pools: should be quite nice to be able to add locations by using a directory browser. E.g. let the user point to his system ROMs instead of having him copy the ROMs into the 'right' location.
-* PSG profile
-
-# Ideas for new GUI features
-* Show date/time in the list of savestates/replays. Even more luxury: show some of the data from the file as well (e.g. current machine time, length (in time, for replays), anything that can help the user to better recognize the file he's selecting.
-* Help menu
-    * Maybe we need a (mini) tutorial on how to use "Dear ImGui", especially the docking part (e.g. search and link to an existing tutorial). Or we could record a small video ourselves where we show how to customize a [debugger layout](https://user-images.githubusercontent.com/6695233/252324472-4307fcd3-4f1c-4d6d-add6-5ed5920af6de.png). That way we bypass the need to program a default layout ourselves.
-        * [Programmatically pre-docking windows](https://github.com/ocornut/imgui/issues/5778) seems possible. There is example code, but it requires using 'unstable' parts of the Dear ImGui API. The main Dear ImGui developer also advises against it.
-* [David] Define multiple "modes" for the GUI. E.g. "beginner" and "advanced". In beginner-mode stuff like the debugger will be hidden from the GUI.
-    * To keep the implementation manageable the advanced mode will be a strict super-sets of the beginner mode. We will only hide items, but keep the layout otherwise identical. That way we don't have to design, and test, multiple GUI's.
-* (As requested by some users): allow users to add a button in a custom buttons panel, define its label and color and a Tcl/console command that must be executed when clicked. See also https://github.com/openMSX/openMSX/issues/115
-* First time wizard: wizards/GUI that shows up the first time you start openMSX for setting up:
-  * system ROM folder (file pool paths)
-  * preferences:
-    * do you want raw screenshots or monitor-emulated-screenshots by default?
-    * do you want typing via keyboard or via keyboard buffer by default? (Although this might be a bit tricky to explain.)
-    * joystick mapping setup
-* Debugger: 
-  * Registers could have tooltips to show symbols associated with their values.
-  * Auto-reload symbol files after builds (i.e. some mechanisms to make it easy to update the symbols whilst developing) - for the last 3 items see also https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=79#comment-456317
-  * Add the possibility to add symbols via the GUI. E.g. to just simply give a name to an address from the disassembly view.
-* Giuseve suggests to have the right panel of the diskmanipulator have the same functionality as the file browser: "it would be very useful to have the icons in the green circle also in the red one" https://photos.google.com/share/AF1QipM3KtToBO8gCMRWp_ZFcMh3GZXlJKBuzdBDk7v69EMHvKyyJ9nG0YF6IgHmnNndzw?key=R2hEaEpzc1pZTnMxUW9MeVFfeVRKY2RsRTBwMHlR
-* Show "Recent" also when selecting machines, to quickly switch between recent machine types.
-* Being able to close all debugger windows at once and reopen them in the layout as they were closed with.
-
-# Useful, but not necessary for a first release
-* [David] Allow to open multiple debug windows of the same type.
-    * [Wouter] Already possible for the hex viewers, not yet for stuff like disassembly view, etc.
-* Add support for translation of the GUI to other languages. E.g. Spanish or Japanese would probably be interesting for many users.
-* Add real VU-meters for audio chips (based on the actual sound output). Or even a scope-display. The GUI is fast enough for it.
-* [David] Some compilers can create not only a symbol file but a file that contains both input source and the addresses + bytes code generated. Use this as input for the disassembler would make debugging much eassier since this file will include the correct labels, the comments etc etc. Only problem is that one address can run over multiple ascii lines..
-* [David] Symbols depending on current memory layout/slot selection/active rompage in cartridge. I'm currently working on a bigger project, and several routines have the same address but in different rompages, having the correct symbol name would be nice. At the moment if multiple symbols have the same value you're never sure if you see the correct name. Of course, if there are multiple rompages that have routines at the same address, you are never sure if you display the correct label especially if you have some interslot call routines (Remember the MSX BIOS :RST #30,DB destslot,DW destaddress). But otherwise when stepping through your code that you are debugging using the symbolnames with regards to the current slotlayout should be "close enough".
-    * [Wouter] As a prerequisite this requires a symbol file format with information about rom mapper pages.
-* Debugger: visual profiler (e.g. based on the Tcl script by Grauw). See also https://msx.org/forum/msx-talk/development/measure-time-between-end-of-function-and-interrupt?page=1 for instance.
-
 # Things that will not be implemented for now
 
 ## Not easily implementable in (the current version of) Dear ImGui
-* Most GUIs can also be operated without mouse, e.g. the OSD could be operated completely without it (and it could be operated with the host controller!). Lots of things can already be controlled with keyboard only in ImGUI (TAB, cursor keys, space). I think we should make using the GUI without mouse easier/possible as soon as the ImGUI library permits us. (Currently not yet.)
 * all lists allow a quick select/search by pressing the first letter. E.g. if I press "P" the list scrolls to the first item that starts with "P".
     * [Wouter] I tried, but currently it's not easy to customize ImGui widgets with extra keyboard functionality. There is work being done (in upstream Dear ImGui) to improve this, but it seems it progressing slowly. This [issue](https://github.com/ocornut/imgui/issues/2637) talks about it.
     * The reason why this isn't part of the standard Dear ImGui ListBox/ComboBox is that those widgets don't need to contain (only) text (and also not necessarily sorted). So in general ImGui can't always know what keyboard input should do.
