@@ -41,7 +41,6 @@
     * do you want typing via keyboard or via keyboard buffer by default? (Although this might be a bit tricky to explain.)
     * joystick mapping setup
 * Debugger: 
-  * support for mirroring in the tables in the tile viewer
   * Registers could have tooltips to show symbols associated with their values.
   * Auto-reload symbol files after builds (i.e. some mechanisms to make it easy to update the symbols whilst developing) - for the last 3 items see also https://www.msx.org/forum/msx-talk/openmsx/please-help-testing-upcoming-openmsx-release?page=79#comment-456317
   * Add the possibility to add symbols via the GUI. E.g. to just simply give a name to an address from the disassembly view.
@@ -325,3 +324,4 @@
   Solved by adding a "Notes" tool that can be used to label stuff
 * Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?) -> this is the new status bar.
   * FPS viewer (see also remark about toggle_info_panel like functionality or a 'status bar') -> also in status bar
+* Debugger: support for mirroring in the tables in the tile viewer
