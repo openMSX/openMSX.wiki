@@ -13,7 +13,6 @@
 * VU-meters (very useful to see which devices are used to play sound)
 * Music keyboard (for reverse engineering music)
 * SCC viewer (view SCC waveforms, debugger?)
-* FPS viewer (see also remark about toggle_info_panel like functionality or a 'status bar')
 * raster view (move to debugger?)
 * VDP busy meter
 * manual toggle of the NTSC/PAL bit of the VDP
@@ -325,3 +324,4 @@
 * In the old debugger you could save a session and the session name would show up in the window title, making it easy to see which windows belong to which openMSX (debugger) instance by looking at the title bar with the session name. (For use cases with multiple openMSX instances running in parallel.)
   Solved by adding a "Notes" tool that can be used to label stuff
 * Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?) -> this is the new status bar.
+  * FPS viewer (see also remark about toggle_info_panel like functionality or a 'status bar') -> also in status bar
