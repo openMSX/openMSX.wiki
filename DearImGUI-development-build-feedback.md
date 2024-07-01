@@ -8,7 +8,6 @@
 # Missing features (e.g. stuff that is available in OSD tools)
 
 ## Functionality from OSD scripts
-* Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?)
 * For the tools menu:
   * TAS tools (see TAS mode)
 * VU-meters (very useful to see which devices are used to play sound)
@@ -325,3 +324,4 @@
 * Debugger: scrollbar behaviour in the memory viewer is annoying. People expect (like in most applications) that clicking on the bar part (not the slider itself) would let the scroll go up 1 page. 
 * In the old debugger you could save a session and the session name would show up in the window title, making it easy to see which windows belong to which openMSX (debugger) instance by looking at the title bar with the session name. (For use cases with multiple openMSX instances running in parallel.)
   Solved by adding a "Notes" tool that can be used to label stuff
+* Make an ImGUI version of the toggle_info_panel OSD script. This shows some useful info about the currently running machine. Or show this somewhere else in some kind of status bar? (Or under the Machine menu entry?) -> this is the new status bar.
