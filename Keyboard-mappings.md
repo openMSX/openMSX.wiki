@@ -180,6 +180,10 @@ A mapping set is a file with a mapping (the same Tcl dict as the setting), e.g. 
 3. Mapping sets (5.): with steps 2 and 3 the use cases above work from the console.
 4. The GUI (4.).
 5. KEY mode by name (2.), and the existing host key settings in it.
+   * What it loses: the position semantics of the current KEY mode (host `q` presses the matrix position of Q on an international keyboard, which a game written for an international MSX checks, also on an AZERTY MSX). `POSITIONAL` mode covers that use, by host scancode.
+   * Keys whose keycap the host keyboard doesn't have need a fallback by position. Of the 136 key names in the keyboard_info files, 57 are special keys and 47 are on a US host keyboard; the other 32 are 2 to 6 keys per layout (e.g. Japanese: `AT`, `CARET`, `COLON`, `YEN`, `BLANK`; French: `COLON`, `DOLLAR`, `HASH`, `LESS`, `RIGHT_PAREN`, `U_GRAVE`), plus the keys of the video machines (`SUPER_IMPOSE`, `VIDEO`, `COMPUTER`). Which ones the host has depends on the host layout (a German host keyboard has `ß` and `ü`).
+   * What it gains: matching layouts work (a French host keyboard on a French MSX); the default mapping can contain the letters, digits and symbols too, so that the mapping setting is the complete mapping in KEY mode (no built-in table); CTRL+letter in `CHARACTER` mode can use the same mapping by name.
+   * History: KEY mode is the key-to-key mapping that openMSX had before `CHARACTER` mode was added (commit ec1470a67, 2008); `POSITIONAL` mode was added as "a much improved version of the KEY mode" (commit 3d708249e, 2020).
 
 # Required changes in the current code
 (State of the branch `WIP-keyboard-stuff`.)
